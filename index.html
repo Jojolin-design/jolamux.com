@@ -3,155 +3,169 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Jo Lam Portfolio</title>
-<meta name="description" content="Jo Lam (Xu Lin) — Product Design Lead specializing in AI-assisted data analytics and complex enterprise software design.">
+<title>Jo Lam — Portfolio</title>
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;0,800;1,700;1,800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="pg-index">
 
 <header class="site-header">
   <div class="header-inner">
-    <a class="logo" href="index.html" aria-label="JOLAMUX — home"><img src="assets/logo.png" alt="JOLAMUX" width="262" height="61"></a>
+    <a class="logo" href="#" aria-label="JOLAMUX — home"><img src="assets/logo.png" alt="JOLAMUX" width="262" height="61"></a>
     <nav class="main-nav" aria-label="Main">
-      <a href="index.html" class="active" aria-current="page">Home</a><span class="sep" aria-hidden="true">|</span>
-      <a href="uxui.html">UX/UI</a><span class="sep" aria-hidden="true">|</span>
-      <a href="ar.html">AR</a><span class="sep" aria-hidden="true">|</span>
-      <a href="infographics.html">Infographics</a><span class="sep" aria-hidden="true">|</span>
-      <a href="about.html">About</a>
+      <a href="#" class="active" aria-current="page">Home</a><span class="sep" aria-hidden="true">|</span>
+      <a href="uxui.html" title="UX/UI case studies">UX/UI</a><span class="sep" aria-hidden="true">|</span>
+      <a href="ar.html" title="Augmented Reality case studies">AR</a><span class="sep" aria-hidden="true">|</span>
+      <a href="infographics.html" title="Infographics gallery">Infographics</a><span class="sep" aria-hidden="true">|</span>
+      <a href="about.html" title="About Jo Lam">About</a>
+      <span class="nav-underline" aria-hidden="true"></span>
     </nav>
   </div>
 </header>
 
-<main>
+<main class="wrap">
 
-  <!-- Welcome -->
-  <section class="welcome">
-    <div class="welcome-text">
-    <h1>Welcome to the world of Jo Lam</h1>
-    <p class="intro">Welcome to Jo Lam (Xu Lin)'s portfolio. I'm a product designer based in San Francisco, specializing in AI-assisted data analytics and complex enterprise software design.</p>
-    <p class="intro">My work focuses on designing intelligent systems that help people understand, explore, and act on data. I'm particularly interested in bridging the gap between humans and AI-driven analytics agents—translating complex machine capabilities into intuitive workflows that support human judgment and decision-making.</p>
-    <div class="more-text" id="welcome-more">
-      <p class="intro">I believe data analytics should be accessible beyond technical experts. By humanizing complex software and designing thoughtful human-AI collaboration models, I aim to make data-driven insights more approachable, transparent, and actionable for organizations and individuals alike.</p>
+  <!-- Hello and Welcome -->
+  <section class="hero" aria-labelledby="welcome-h">
+    <div>
+      <h1 id="welcome-h">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.6 5.2c-1.4 2.3-1.4 5.1 0 7.4"/><path d="M20.4 5.2c1.4 2.3 1.4 5.1 0 7.4"/><g transform="translate(2.4 2.4) scale(0.8)"><path d="M18 11V6.5a1.5 1.5 0 0 0-3 0V11m0-5.5v-2a1.5 1.5 0 0 0-3 0V11m0-7.5a1.5 1.5 0 0 0-3 0V12m6-1a1.5 1.5 0 0 1 3 0v2c0 4-2.5 7-6.5 7S6 17.5 4.8 13.6l-1-3.1c-.3-1 .8-1.9 1.7-1.3L7 10.5V6"/></g></svg>
+        Hello and Welcome!
+      </h1>
+      <p>Welcome to Jo Lam (Xu Lin)'s portfolio. I'm a product designer based in San Francisco, specializing in AI-assisted data analytics and complex enterprise software design.</p>
+      <p>My work focuses on designing intelligent systems that help people understand, explore, and act on data. I'm particularly interested in bridging the gap between humans and AI-driven analytics agents—translating complex machine capabilities into intuitive workflows that support human judgment and decision-making.</p>
+      <div class="more-text" id="heroMore" aria-hidden="true">
+        <div class="more-text-inner">
+          <p>I believe data analytics should be accessible beyond technical experts. By humanizing complex software and designing thoughtful human-AI collaboration models, I aim to make data-driven insights more approachable, transparent, and actionable for organizations and individuals alike.</p>
+        </div>
+      </div>
+      <button class="see-more" id="seeMoreBtn" type="button" aria-expanded="false" aria-controls="heroMore">See more</button><br>
+      <a class="btn" href="assets/Jo_Lam_Resume-2026.pdf" download="Jo_Lam_Resume-2026.pdf">Jo's Resume</a>
     </div>
-    <button class="see-more" id="see-more-btn" aria-expanded="false" aria-controls="welcome-more">See more</button>
-    <div class="welcome-actions">
-      <a class="btn btn-primary" href="assets/Jo_Lam_Resume-2026.pdf" download>Download Jo's Resume</a>
-      <a class="btn btn-outline" href="#contact">Let's Connect</a>
+    <div class="hero-art">
+      <img src="assets/hero.png" alt="Data Analytics UX Design — illustration of Jo at a standing desk with dashboards, datasets, and a small robot assistant" width="1431" height="758">
     </div>
-    </div>
-    <img class="hero-img" src="assets/hero.png" alt="Data Analytics UX Design">
   </section>
+
+  <hr class="divider">
 
   <!-- Jo's Story -->
-  <section class="story">
-    <h2>Jo's Story</h2>
-    <div class="carousel" id="story-carousel">
-      <div class="car-stage">
-      <div class="carousel-track">
-        <figure class="slide">
-          <img src="assets/story-1.png" alt="Jo Lam's Story - UX Designer in San Francisco">
-          <figcaption>Once upon a time, I was an ambitious young designer in China</figcaption>
-        </figure>
-        <figure class="slide">
-          <img src="assets/story-2.png" alt="Visual Communication Design Background">
-          <figcaption>I came to the U.S. for graduate school in 2011</figcaption>
-        </figure>
-        <figure class="slide">
-          <img src="assets/story-3.png" alt="Career at Alibaba as Senior UI Designer">
-          <figcaption>I joined Workday in 2013</figcaption>
-        </figure>
-        <figure class="slide">
-          <img src="assets/story-4.png" alt="Moving to the United States and Indianapolis">
-          <figcaption>I moved to New York City in 2019</figcaption>
-        </figure>
-        <figure class="slide">
-          <img src="assets/story-5.png" alt="Studying at Indiana University and Moving to California">
-          <figcaption>In 2019, I moved to San Francisco to join Airbnb</figcaption>
-        </figure>
-        <figure class="slide">
-          <img src="assets/story-6.png" alt="Augmented Mixed Reality and Voice UI Design">
-          <figcaption>In 2020, I joined Meta</figcaption>
-        </figure>
-        <figure class="slide">
-          <img src="assets/story-7.png" alt="Big Data Analytics UX Design">
-          <figcaption>In 2023, I became a first-time mom</figcaption>
-        </figure>
-        <figure class="slide">
-          <img src="assets/story-8.png" alt="Product Design Lead at Meta">
-          <figcaption>In 2024, I became a proud mom of two</figcaption>
-        </figure>
-        <figure class="slide">
-          <img src="assets/story-9.png" alt="AI and Design Process Transformation">
-          <figcaption>I decided to become an AI design leader in 2025</figcaption>
-        </figure>
-        <figure class="slide">
-          <img src="assets/story-10.png" alt="Travel Experiences and Cultural Exploration">
-          <figcaption>Welcome to the world of Jo Lam</figcaption>
-        </figure>
+  <section id="story" aria-labelledby="story-h">
+    <h2 class="section-title" id="story-h">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4h6a4 4 0 0 1 4 4v12a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v12a3 3 0 0 1 3-3h7z"/></svg>
+      Jo's Story
+    </h2>
+
+    <div class="carousel" id="storyCarousel">
+      <div class="carousel-viewport">
+        <div class="carousel-track" id="carTrack">
+          <figure class="slide"><img src="assets/story-1.png" alt="Jo Lam's Story - UX Designer in San Francisco" loading="lazy"><figcaption><span>Hi there, I'm Xu Lin — you can call me Jo. I'm an UX designer living in San Francisco.</span><span class="count">1 / 10</span></figcaption></figure>
+          <figure class="slide"><img src="assets/story-2.png" alt="Visual Communication Design Background" loading="lazy"><figcaption><span>Visual Communication Design background</span><span class="count">2 / 10</span></figcaption></figure>
+          <figure class="slide"><img src="assets/story-3.png" alt="Career at Alibaba as Senior UI Designer" loading="lazy"><figcaption><span>Career at Alibaba as Senior UI Designer</span><span class="count">3 / 10</span></figcaption></figure>
+          <figure class="slide"><img src="assets/story-4.png" alt="Moving to the United States and Indianapolis" loading="lazy"><figcaption><span>Moving to the United States — Indianapolis</span><span class="count">4 / 10</span></figcaption></figure>
+          <figure class="slide"><img src="assets/story-5.png" alt="Studying at Indiana University and Moving to California" loading="lazy"><figcaption><span>Studying at Indiana University, then moving to California</span><span class="count">5 / 10</span></figcaption></figure>
+          <figure class="slide"><img src="assets/story-6.png" alt="Augmented Mixed Reality and Voice UI Design" loading="lazy"><figcaption><span>Augmented / mixed reality and voice UI design</span><span class="count">6 / 10</span></figcaption></figure>
+          <figure class="slide"><img src="assets/story-7.png" alt="Big Data Analytics UX Design" loading="lazy"><figcaption><span>Big data analytics UX design</span><span class="count">7 / 10</span></figcaption></figure>
+          <figure class="slide tall"><img src="assets/story-8.png" alt="Product Design Lead at Meta" loading="lazy"><figcaption><span>Product Design Lead at Meta</span><span class="count">8 / 10</span></figcaption></figure>
+          <figure class="slide tall"><img src="assets/story-9.png" alt="AI and Design Process Transformation" loading="lazy"><figcaption><span>AI and design process transformation</span><span class="count">9 / 10</span></figcaption></figure>
+          <figure class="slide"><img src="assets/story-10.png" alt="Travel Experiences and Cultural Exploration" loading="lazy"><figcaption><span>Travel experiences and cultural exploration</span><span class="count">10 / 10</span></figcaption></figure>
+        </div>
       </div>
-      <button class="carousel-btn prev" aria-label="Previous slide">&#8249;</button>
-      <button class="carousel-btn next" aria-label="Next slide">&#8250;</button>
-      </div>
-      <div class="carousel-dots"></div>
+      <button class="car-btn prev" id="carPrev" aria-label="Previous story slide">‹</button>
+      <button class="car-btn next" id="carNext" aria-label="Next story slide">›</button>
     </div>
+    <div class="dots" id="carDots" role="tablist" aria-label="Story slides"></div>
   </section>
 
+  <hr class="divider">
+
   <!-- Jo's Work -->
-  <section class="work">
-    <h2>Jo's Work</h2>
+  <section aria-labelledby="work-h">
+    <h2 class="section-title" id="work-h">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22a10 10 0 1 1 10-10c0 4.9-3.6 5-5.5 5H15a2.5 2.5 0 0 0-1.7 4.1c.3.4.2.9-.3.9Z"/><circle cx="13.5" cy="6.5" r="1.15" fill="currentColor" stroke="none"/><circle cx="17.5" cy="10.5" r="1.15" fill="currentColor" stroke="none"/><circle cx="8.5" cy="7.5" r="1.15" fill="currentColor" stroke="none"/><circle cx="6.5" cy="12.5" r="1.15" fill="currentColor" stroke="none"/></svg>
+      Jo's Work
+    </h2>
     <div class="work-grid">
       <a class="work-card" href="uxui.html">
         <span class="thumb"><img src="assets/work-uxui.png" alt="UX/UI Design Work — hand-drawn wireframe of a data dashboard" loading="lazy"></span>
-        <span class="label"><span class="label-top"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M2 20h20"/></svg>UX / UI</span><span class="go">9 case studies →</span></span>
+        <span class="label">
+          <span class="label-top"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M2 20h20"/></svg>UX / UI</span>
+          <span class="go">9 case studies →</span>
+        </span>
       </a>
       <a class="work-card" href="ar.html">
         <span class="thumb"><img src="assets/work-ar.png" alt="Augmented Reality Design Work — illustration of a person wearing an AR headset" loading="lazy"></span>
-        <span class="label"><span class="label-top"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>Augmented Reality</span><span class="go">4 case studies →</span></span>
+        <span class="label">
+          <span class="label-top"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>Augmented Reality</span>
+          <span class="go">4 case studies →</span>
+        </span>
       </a>
       <a class="work-card" href="infographics.html">
         <span class="thumb"><img src="assets/work-infographics.png" alt="Infographics Design Work — diagram of connected charts, icons and media" loading="lazy"></span>
-        <span class="label"><span class="label-top"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9 17 7M7 17l-2.1 2.1"/></svg>Infographics</span><span class="go">39 pieces →</span></span>
+        <span class="label">
+          <span class="label-top"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9 17 7M7 17l-2.1 2.1"/></svg>Infographics</span>
+          <span class="go">39 pieces →</span>
+        </span>
       </a>
     </div>
   </section>
 
+  <hr class="divider">
+
   <!-- Jo's Travel -->
-  <section class="travel">
-    <h2>Jo's Travel</h2>
-    <p>Jo Lam's travel log: 100+ cities in 6 continents. Jo Lam has traveled to over 100 cities in 6 continents over the years. From Asia to the Americas, from Europe to Oceania, she has explored diverse cultures and landscapes.</p>
-    <img class="travel-img" src="assets/travel-map.png" alt="Jo's Travel Map">
+  <section class="travel" aria-labelledby="travel-h">
+    <h2 class="section-title" id="travel-h">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>
+      Jo's Travel
+    </h2>
+    <p class="lede">I love traveling—exploring the world, connecting with people, and experiencing different cultures. Here's a glimpse of my journey.</p>
+    <div class="travel-map">
+      <img src="assets/travel-map.png" alt="Jo's Travel Map — world map dotted with blue pins across North and South America, Europe, the Middle East, and Asia" loading="lazy" width="2940" height="1404">
+    </div>
   </section>
 
-  <!-- Contact -->
-  <section class="contact" id="contact">
-    <h2>Say hello to Jo</h2>
-    <p>Say hello and get in touch. I love connecting with people — let's chat about AI, data analytics, design or anything you're passionate about!</p>
-    <img class="contact-img" src="assets/contact.png" alt="Contact Jo Lam">
-    <div class="contact-links">
-      <a class="btn btn-primary" href="mailto:jolamdesign@gmail.com">jolamdesign@gmail.com</a>
-      <a class="btn btn-outline" href="https://www.linkedin.com/in/jo-lam-8103883b" target="_blank" rel="noopener">LinkedIn</a>
+  <hr class="divider">
+
+  <!-- Say hello -->
+  <section aria-labelledby="contact-h">
+    <h2 class="section-title" id="contact-h">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+      Say hello to Jo
+    </h2>
+    <div class="contact-grid">
+      <div class="contact-art">
+        <img src="assets/contact.png" alt="Contact Jo Lam — illustration reimagining the Creation of Adam, with an envelope sparking between two reaching hands" loading="lazy">
+        <div class="mail-line">jo.lamhsu@gmail.com</div>
+      </div>
+      <form id="helloForm">
+        <div class="field">
+          <label for="f-email">Email</label>
+          <input id="f-email" name="email" type="email" required placeholder="your.email@example.com" autocomplete="email">
+        </div>
+        <div class="field">
+          <label for="f-name">Name</label>
+          <input id="f-name" name="name" type="text" required placeholder="Your name" autocomplete="name">
+        </div>
+        <div class="field">
+          <label for="f-msg">Message to Jo</label>
+          <textarea id="f-msg" name="message" required placeholder="Write your message here..."></textarea>
+        </div>
+        <button class="submit" id="submitBtn" type="submit" disabled>Submit</button>
+      </form>
     </div>
-    <!-- NOTE: GitHub Pages is static, so this form needs a form handler (e.g. Formspree) to actually send. Wire the action URL once the form endpoint is chosen. -->
-    <form class="contact-form" action="#" method="post">
-      <label>Name
-        <input type="text" name="name" required>
-      </label>
-      <label>Email
-        <input type="email" name="email" required>
-      </label>
-      <label>Message to Jo
-        <textarea name="message" rows="5" required></textarea>
-      </label>
-      <button class="btn btn-primary" type="submit" disabled>Submit</button>
-    </form>
   </section>
 
 </main>
 
-<footer class="site-footer">
-  <p>&copy;2027 www.jolamux.com All Rights Reserved</p>
-</footer>
+<footer>©2027 www.jolamux.com All Rights Reserved</footer>
 
+<button class="to-top" id="toTop" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.3-2 5-2 5s3.7-.5 5-2c.7-.9.7-2.1-.1-3-.8-.8-2-.9-2.9 0z"/><path d="M12 15l-3-3a22 22 0 0 1 2-4A12.7 12.7 0 0 1 22 2c0 2.7-.8 7.5-6 11a22.4 22.4 0 0 1-4 2z"/><path d="M9 12 4.5 10.5C6 7 8.5 4.5 12 3.5L13.5 8M12 15l1.5 4.5c2-1.5 4.5-4 6-6.5"/></svg>
+</button>
 <script src="script.js"></script>
 </body>
 </html>

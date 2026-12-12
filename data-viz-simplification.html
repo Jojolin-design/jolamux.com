@@ -1,235 +1,330 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<meta name="color-scheme" content="light" />
-<meta name="description" content="Data Visualization Simplification — UX/UI case study by Jo Lam: simplifying the drag-and-drop data visualization UI, providing scaffolding to shorten the user&rsquo;s learning curve and enable self-learning and self-service." />
-<link rel="icon" href="data:," />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Data Visualization Simplification — Jo Lam Portfolio</title>
+<meta name="description" content="Data Visualization Simplification — UX/UI case study by Jo Lam: simplifying the drag-and-drop data visualization UI, providing scaffolding to shorten the user&rsquo;s learning curve and enable self-learning and self-service.">
+<link rel="icon" href="assets/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;0,800;1,700;1,800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="pg-data-viz-simplification">
 
 <header class="site-header">
-  <div class="header-inner">
-    <a class="logo" href="index.html" aria-label="JOLAMUX — home"><img src="assets/logo.png" alt="JOLAMUX" width="262" height="61"></a>
-    <nav class="main-nav" aria-label="Main">
-      <a href="index.html">Home</a><span class="sep" aria-hidden="true">|</span>
-      <a href="uxui.html" class="active" aria-current="page">UX/UI</a><span class="sep" aria-hidden="true">|</span>
-      <a href="ar.html">AR</a><span class="sep" aria-hidden="true">|</span>
-      <a href="infographics.html">Infographics</a><span class="sep" aria-hidden="true">|</span>
-      <a href="about.html">About</a>
-    </nav>
-  </div>
+  <a class="logo" href="index.html" aria-label="JOLAMUX — back to homepage"><img src="assets/logo.png" alt="JOLAMUX" width="262" height="61"></a>
+  <nav class="main-nav" aria-label="Main" id="mainNav">
+    <span class="nav-item"><a href="index.html" data-nav="0">Home</a></span>
+    <span class="nav-item"><span class="sep" aria-hidden="true">|</span><a href="uxui.html" data-nav="1" aria-current="page">UX/UI</a></span>
+    <span class="nav-item"><span class="sep" aria-hidden="true">|</span><a href="ar.html" data-nav="2">AR</a></span>
+    <span class="nav-item"><span class="sep" aria-hidden="true">|</span><a href="infographics.html" data-nav="3">Infographics</a></span>
+    <span class="nav-item"><span class="sep" aria-hidden="true">|</span><a href="about.html" data-nav="4">About</a></span>
+    <span class="nav-indicator" id="navIndicator" aria-hidden="true"></span>
+  </nav>
 </header>
 
-<main class="wrap">
+<main>
+  <div class="container crumb-wrap">
+    <nav class="crumb" aria-label="Breadcrumb">
+      <a href="uxui.html">UX/UI</a>
+      <span aria-hidden="true">&gt;</span>
+      <span aria-current="page">Data Visualization Simplification</span>
+    </nav>
+  </div>
 
-  <section class="detail" aria-labelledby="p5-h">
-    <div class="back-row"><a class="back-btn" href="uxui.html">← Back to all UX/UI projects</a></div>
-    <p class="crumb"><a href="uxui.html">UX/UI</a> &gt; <b>Data Visualization Simplification</b></p>
-
-    <div class="detail-hero">
-      <div>
-        <img class="proj-logo" src="assets/data-viz-simplification/p5-logo.png" alt="Data Visualization Logo">
-        <h1 id="p5-h" tabindex="-1">Data Visualization Simplification</h1>
-        <p class="lede">Project summary of how I utilized various methods to simplify the drag-and-drop based, ad-hoc interactive data analytics UI, provided better onboarding experience for novice users, shortened their learning curves, and enabled self-learning and self-service.</p>
+  <section class="container hero" aria-labelledby="page-title">
+    <div class="hero-flex">
+      <div class="hero-left">
+        <div class="hero-logo"><img src="assets/data-viz-simplification/p5-logo.png" alt="Data Visualization Logo" width="220" height="75"></div>
+        <h1 id="page-title">Data Visualization Simplification</h1>
+        <p>Project summary of how I utilized various methods to simplify the drag-and-drop based, ad-hoc interactive data analytics UI, provided better onboarding experience for novice users, shortened their learning curves, and enabled self-learning and self-service.</p>
       </div>
-      <figure class="proj-art">
-        <img src="assets/data-viz-simplification/hero.jpg" alt="Data Visualization Interface">
-      </figure>
-    </div>
-
-    <h2>Persona &amp; Case Studies</h2>
-    <h3>Personas and Use Cases</h3>
-    <p>As a starting point, even it&rsquo;s an existing product, it&rsquo;s essential to revisit who the target audiences are. Understanding the personas and their use cases helped me better define the real design problems.</p>
-    <div class="carousel" data-carousel data-dots>
-      <div class="car-stage">
-        <div class="carousel-track">
-          <figure class="slide"><img src="assets/data-viz-simplification/persona-1.jpg" alt="User Personas"></figure>
-          <figure class="slide"><img src="assets/data-viz-simplification/persona-2.jpg" alt="Use Cases Analysis"></figure>
-        </div>
-        <button class="carousel-btn prev" aria-label="Previous slide">&#8249;</button>
-        <button class="carousel-btn next" aria-label="Next slide">&#8250;</button>
+      <div class="hero-right">
+        <img src="assets/data-viz-simplification/hero.jpg" alt="Data Visualization Interface" width="1920" height="1413">
       </div>
-      <div class="carousel-dots"></div>
     </div>
-
-    <h2>Design Problem</h2>
-    <h3>Two Major UX Pain Points</h3>
-    <p>With the help of my usability researcher, we identified two major UX pain points from our annual UxR benchmark study:</p>
-    <ol class="issues">
-      <li>The drag &amp; drop interaction paradigm is unclear.</li>
-      <li>The UI controls and workflows are complex.</li>
-    </ol>
-    <div class="carousel" data-carousel data-dots>
-      <div class="car-stage">
-        <div class="carousel-track">
-          <figure class="slide"><img src="assets/data-viz-simplification/problem-1.jpg" alt="Data Visualization Interface"></figure>
-          <figure class="slide"><img src="assets/data-viz-simplification/problem-2.jpg" alt="UX Pain Points Diagram"></figure>
-        </div>
-        <button class="carousel-btn prev" aria-label="Previous slide">&#8249;</button>
-        <button class="carousel-btn next" aria-label="Next slide">&#8250;</button>
-      </div>
-      <div class="carousel-dots"></div>
-    </div>
-
-    <h2>Design Process &amp; Stakeholders</h2>
-    <div class="carousel" data-carousel data-dots>
-      <div class="car-stage">
-        <div class="carousel-track">
-          <figure class="slide"><img src="assets/data-viz-simplification/design-process.png" alt="Design Process Diagram"></figure>
-          <figure class="slide"><img src="assets/data-viz-simplification/stakeholders.png" alt="Stakeholders Diagram"></figure>
-        </div>
-        <button class="carousel-btn prev" aria-label="Previous slide">&#8249;</button>
-        <button class="carousel-btn next" aria-label="Next slide">&#8250;</button>
-      </div>
-      <div class="carousel-dots"></div>
-    </div>
-
-    <h2>Ideation Sketching</h2>
-    <p>I like exploring design solutions by ideation sketching, using pen-and-paper sketching and whiteboarding to quickly visualize different possibilities.</p>
-    <div class="carousel" data-carousel data-thumbs>
-      <div class="car-stage">
-        <div class="carousel-track">
-          <figure class="slide"><img src="assets/data-viz-simplification/ideation-01.jpg" alt="Ideation Sketch 1"></figure>
-          <figure class="slide"><img src="assets/data-viz-simplification/ideation-02.jpg" alt="Ideation Sketch 2"></figure>
-          <figure class="slide"><img src="assets/data-viz-simplification/ideation-03.jpg" alt="Ideation Sketch 3"></figure>
-          <figure class="slide"><img src="assets/data-viz-simplification/ideation-04.jpg" alt="Ideation Sketch 4"></figure>
-          <figure class="slide"><img src="assets/data-viz-simplification/ideation-05.jpg" alt="Ideation Sketch 5"></figure>
-          <figure class="slide"><img src="assets/data-viz-simplification/ideation-06.jpg" alt="Ideation Sketch 6"></figure>
-          <figure class="slide"><img src="assets/data-viz-simplification/ideation-07.jpg" alt="Ideation Sketch 7"></figure>
-        </div>
-        <button class="carousel-btn prev" aria-label="Previous slide">&#8249;</button>
-        <button class="carousel-btn next" aria-label="Next slide">&#8250;</button>
-      </div>
-      <div class="carousel-thumbs"></div>
-    </div>
-
-    <h2>1. Streamline Workflows &amp; UI</h2>
-    <p>In order to simplify the complexity of interactions, I redistributed the UI controls based on product&rsquo;s personas, and made different UI panels on-demand.</p>
-    <figure class="sketch-fig">
-      <img src="assets/data-viz-simplification/streamline-lead.jpg" alt="Streamlined Workflows &amp; UI">
-    </figure>
-    <div class="carousel" data-carousel data-thumbs>
-      <div class="car-stage">
-        <div class="carousel-track">
-          <figure class="slide"><img src="assets/data-viz-simplification/streamline-01.jpg" alt="Workflow Detail 1"></figure>
-          <figure class="slide"><img src="assets/data-viz-simplification/streamline-02.jpg" alt="Workflow Detail 2"></figure>
-          <figure class="slide"><img src="assets/data-viz-simplification/streamline-03.jpg" alt="Workflow Detail 3"></figure>
-          <figure class="slide"><img src="assets/data-viz-simplification/streamline-04.jpg" alt="Workflow Detail 4"></figure>
-          <figure class="slide"><img src="assets/data-viz-simplification/streamline-05.jpg" alt="Workflow Detail 5"></figure>
-          <figure class="slide"><img src="assets/data-viz-simplification/streamline-06.jpg" alt="Workflow Detail 6"></figure>
-          <figure class="slide"><img src="assets/data-viz-simplification/streamline-07.jpg" alt="Workflow Detail 7"></figure>
-          <figure class="slide"><img src="assets/data-viz-simplification/streamline-08.jpg" alt="Workflow Detail 8"></figure>
-          <figure class="slide"><img src="assets/data-viz-simplification/streamline-09.jpg" alt="Workflow Detail 9"></figure>
-          <figure class="slide"><img src="assets/data-viz-simplification/streamline-10.jpg" alt="Workflow Detail 10"></figure>
-        </div>
-        <button class="carousel-btn prev" aria-label="Previous slide">&#8249;</button>
-        <button class="carousel-btn next" aria-label="Next slide">&#8250;</button>
-      </div>
-      <div class="carousel-thumbs"></div>
-    </div>
-
-    <h2>2. Reskin UI to Reduce Visual Complexity</h2>
-    <div class="carousel" data-carousel data-thumbs>
-      <div class="car-stage">
-        <div class="carousel-track">
-          <figure class="slide"><img src="assets/data-viz-simplification/reskin-01.jpg" alt="Reskin UI Design 1"></figure>
-          <figure class="slide"><img src="assets/data-viz-simplification/reskin-02.jpg" alt="Reskin UI Design 2"></figure>
-          <figure class="slide"><img src="assets/data-viz-simplification/reskin-03.jpg" alt="Reskin UI Design 3"></figure>
-          <figure class="slide"><img src="assets/data-viz-simplification/reskin-04.jpg" alt="Reskin UI Design 4"></figure>
-          <figure class="slide"><img src="assets/data-viz-simplification/reskin-05.jpg" alt="Reskin UI Design 5"></figure>
-          <figure class="slide"><img src="assets/data-viz-simplification/reskin-06.jpg" alt="Reskin UI Design 6"></figure>
-          <figure class="slide"><img src="assets/data-viz-simplification/reskin-07.jpg" alt="Reskin UI Design 7"></figure>
-        </div>
-        <button class="carousel-btn prev" aria-label="Previous slide">&#8249;</button>
-        <button class="carousel-btn next" aria-label="Next slide">&#8250;</button>
-      </div>
-      <div class="carousel-thumbs"></div>
-    </div>
-
-    <h2>3. Enhance Affordance &amp; Visual Feedback</h2>
-    <p>In order to increase self-learnability and provide scaffolding to novice users, I enhanced the affordance of the UI, and visual feedback from interactions.</p>
-    <div class="carousel" data-carousel data-thumbs>
-      <div class="car-stage">
-        <div class="carousel-track">
-          <figure class="slide"><img src="assets/data-viz-simplification/affordance-01.jpg" alt="Affordance &amp; Visual Feedback 1"></figure>
-          <figure class="slide"><img src="assets/data-viz-simplification/affordance-02.jpg" alt="Affordance &amp; Visual Feedback 2"></figure>
-          <figure class="slide"><img src="assets/data-viz-simplification/affordance-03.jpg" alt="Affordance &amp; Visual Feedback 3"></figure>
-          <figure class="slide"><img src="assets/data-viz-simplification/affordance-04.jpg" alt="Affordance &amp; Visual Feedback 4"></figure>
-          <figure class="slide"><img src="assets/data-viz-simplification/affordance-05.jpg" alt="Affordance &amp; Visual Feedback 5"></figure>
-          <figure class="slide"><img src="assets/data-viz-simplification/affordance-06.jpg" alt="Affordance &amp; Visual Feedback 6"></figure>
-        </div>
-        <button class="carousel-btn prev" aria-label="Previous slide">&#8249;</button>
-        <button class="carousel-btn next" aria-label="Next slide">&#8250;</button>
-      </div>
-      <div class="carousel-thumbs"></div>
-    </div>
-
-    <h2>4. Provide On-board Education &amp; In-App Help</h2>
-    <p>Last but not least, I created the data visualization recipe infographic, chart templates, provided contextual in-app helps for scaffolding.</p>
-    <figure class="sketch-fig">
-      <img src="assets/data-viz-simplification/onboard-lead.jpg" alt="Data Visualization Recipe Infographic">
-    </figure>
-    <div class="carousel" data-carousel data-thumbs>
-      <div class="car-stage">
-        <div class="carousel-track">
-          <figure class="slide"><img src="assets/data-viz-simplification/onboard-01.jpg" alt="Chart Templates"></figure>
-          <figure class="slide"><img src="assets/data-viz-simplification/onboard-02.jpg" alt="In-App Help"></figure>
-          <figure class="slide"><img src="assets/data-viz-simplification/onboard-03.jpg" alt="On-board Education"></figure>
-          <figure class="slide"><img src="assets/data-viz-simplification/onboard-04.jpg" alt="In-App Help"></figure>
-          <figure class="slide"><img src="assets/data-viz-simplification/onboard-05.jpg" alt="In-App Help"></figure>
-        </div>
-        <button class="carousel-btn prev" aria-label="Previous slide">&#8249;</button>
-        <button class="carousel-btn next" aria-label="Next slide">&#8250;</button>
-      </div>
-      <div class="carousel-thumbs"></div>
-    </div>
-
-    <h2>Final Design</h2>
-    <p>The final design showcasing the simplified data visualization interface with enhanced user experience and intuitive drag-and-drop functionality.</p>
-    <div class="carousel" data-carousel data-thumbs>
-      <div class="car-stage">
-        <div class="carousel-track">
-          <figure class="slide"><img src="assets/data-viz-simplification/hero.jpg" alt="Final Design - Discovery Board"></figure>
-          <figure class="slide"><img src="assets/data-viz-simplification/final-02.jpg" alt="Final Design - New Visualization"></figure>
-          <figure class="slide"><img src="assets/data-viz-simplification/final-03.jpg" alt="Final Design - Complete Dashboard"></figure>
-          <figure class="slide"><img src="assets/data-viz-simplification/final-04.jpg" alt="Final Design - Enhanced UI"></figure>
-          <figure class="slide"><img src="assets/data-viz-simplification/final-05.jpg" alt="Final Design - Simplified Workflows"></figure>
-          <figure class="slide"><img src="assets/data-viz-simplification/final-06.jpg" alt="Final Design - Reskin UI"></figure>
-          <figure class="slide"><img src="assets/data-viz-simplification/final-07.jpg" alt="Final Design - Enhanced Affordance"></figure>
-          <figure class="slide"><img src="assets/data-viz-simplification/final-08.jpg" alt="Final Design - On-board Education"></figure>
-        </div>
-        <button class="carousel-btn prev" aria-label="Previous slide">&#8249;</button>
-        <button class="carousel-btn next" aria-label="Next slide">&#8250;</button>
-      </div>
-      <div class="carousel-thumbs"></div>
-    </div>
-
-    <div class="back-row"><a class="back-btn" href="uxui.html">← Back to all UX/UI projects</a></div>
   </section>
 
+  <div class="container"><div class="divider"></div></div>
+
+  <section class="container block" aria-labelledby="persona-h">
+    <div class="sec-head">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+      <h2 id="persona-h">Persona &amp; Case Studies</h2>
+    </div>
+    <div class="text-wrap mb8">
+      <h3>Personas and Use Cases</h3>
+      <p>As a starting point, even it&rsquo;s an existing product, it&rsquo;s essential to revisit who the target audiences are. Understanding the personas and their use cases helped me better define the real design problems.</p>
+    </div>
+    <div class="carousel narrow" data-carousel="dots" role="region" aria-roledescription="carousel" aria-label="Persona and use cases slides">
+      <div class="car-stage">
+      <div class="car-viewport">
+        <div class="car-track">
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="1 of 2"><img src="assets/data-viz-simplification/persona-1.jpg" alt="User Personas" width="773" height="329" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="2 of 2"><img src="assets/data-viz-simplification/persona-2.jpg" alt="Use Cases Analysis" width="971" height="459" loading="lazy"></div>
+        </div>
+      </div>
+      <button class="car-btn prev" type="button" aria-label="Previous slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+      <button class="car-btn next" type="button" aria-label="Next slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+      </div>
+      <div class="car-dots"></div>
+    </div>
+
+  </section>
+
+  <div class="container"><div class="divider"></div></div>
+
+  <section class="container block" aria-labelledby="problem-h">
+    <div class="sec-head">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg>
+      <h2 id="problem-h">Design Problem</h2>
+    </div>
+    <div class="text-wrap mb8">
+      <h3>Two Major UX Pain Points</h3>
+      <p class="mb4">With the help of my usability researcher, we identified two major UX pain points from our annual UxR benchmark study:</p>
+      <ol class="issues">
+        <li>The drag &amp; drop interaction paradigm is unclear.</li>
+        <li>The UI controls and workflows are complex.</li>
+      </ol>
+    </div>
+    <div class="carousel narrow" data-carousel="dots" role="region" aria-roledescription="carousel" aria-label="Design problem slides">
+      <div class="car-stage">
+      <div class="car-viewport">
+        <div class="car-track">
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="1 of 2"><img src="assets/data-viz-simplification/problem-1.jpg" alt="Data Visualization Interface" width="1024" height="563" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="2 of 2"><img src="assets/data-viz-simplification/problem-2.jpg" alt="UX Pain Points Diagram" width="948" height="337" loading="lazy"></div>
+        </div>
+      </div>
+      <button class="car-btn prev" type="button" aria-label="Previous slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+      <button class="car-btn next" type="button" aria-label="Next slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+      </div>
+      <div class="car-dots"></div>
+    </div>
+
+  </section>
+
+  <div class="container"><div class="divider"></div></div>
+
+  <section class="container block" aria-labelledby="process-h">
+    <div class="sec-head mb8">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="8" height="8" x="3" y="3" rx="2"/><path d="M7 11v4a2 2 0 0 0 2 2h4"/><rect width="8" height="8" x="13" y="13" rx="2"/></svg>
+      <h2 id="process-h">Design Process &amp; Stakeholders</h2>
+    </div>
+    <div class="carousel narrow" data-carousel="dots" role="region" aria-roledescription="carousel" aria-label="Design process and stakeholders slides">
+      <div class="car-stage">
+      <div class="car-viewport">
+        <div class="car-track">
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="1 of 2"><img src="assets/data-viz-simplification/design-process.png" alt="Design Process Diagram" width="1600" height="900" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="2 of 2"><img src="assets/data-viz-simplification/stakeholders.png" alt="Stakeholders Diagram" width="1600" height="900" loading="lazy"></div>
+        </div>
+      </div>
+      <button class="car-btn prev" type="button" aria-label="Previous slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+      <button class="car-btn next" type="button" aria-label="Next slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+      </div>
+      <div class="car-dots"></div>
+    </div>
+
+  </section>
+
+  <div class="container"><div class="divider"></div></div>
+
+  <section class="container block" aria-labelledby="ideation-h">
+    <div class="sec-head">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"/><path d="m15 5 4 4"/></svg>
+      <h2 id="ideation-h">Ideation Sketching</h2>
+    </div>
+    <div class="text-wrap mb8">
+      <p>I like exploring design solutions by ideation sketching, using pen-and-paper sketching and whiteboarding to quickly visualize different possibilities.</p>
+    </div>
+    <div class="carousel w80 with-thumbs inset" data-carousel="thumbs" role="region" aria-roledescription="carousel" aria-label="Ideation sketch slides">
+      <div class="car-stage">
+      <div class="car-viewport">
+        <div class="car-track">
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="1 of 7"><img src="assets/data-viz-simplification/ideation-01.jpg" alt="Ideation Sketch 1" width="800" height="576" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="2 of 7"><img src="assets/data-viz-simplification/ideation-02.jpg" alt="Ideation Sketch 2" width="800" height="576" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="3 of 7"><img src="assets/data-viz-simplification/ideation-03.jpg" alt="Ideation Sketch 3" width="800" height="576" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="4 of 7"><img src="assets/data-viz-simplification/ideation-04.jpg" alt="Ideation Sketch 4" width="800" height="576" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="5 of 7"><img src="assets/data-viz-simplification/ideation-05.jpg" alt="Ideation Sketch 5" width="800" height="576" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="6 of 7"><img src="assets/data-viz-simplification/ideation-06.jpg" alt="Ideation Sketch 6" width="800" height="576" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="7 of 7"><img src="assets/data-viz-simplification/ideation-07.jpg" alt="Ideation Sketch 7" width="800" height="576" loading="lazy"></div>
+        </div>
+      </div>
+      <button class="car-btn prev" type="button" aria-label="Previous slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+      <button class="car-btn next" type="button" aria-label="Next slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+      </div>
+      <div class="car-thumbs"></div>
+    </div>
+
+  </section>
+
+  <div class="container"><div class="divider"></div></div>
+
+  <section class="container block" aria-labelledby="streamline-h">
+    <div class="sec-head">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+      <h2 id="streamline-h">1. Streamline Workflows &amp; UI</h2>
+    </div>
+    <div class="text-wrap mb8">
+      <p>In order to simplify the complexity of interactions, I redistributed the UI controls based on product&rsquo;s personas, and made different UI panels on-demand.</p>
+    </div>
+    <div class="narrow-img"><img src="assets/data-viz-simplification/streamline-lead.jpg" alt="Streamlined Workflows &amp; UI" width="1014" height="491" loading="lazy"></div>
+    <div class="carousel w80 with-thumbs inset mt12" data-carousel="thumbs" role="region" aria-roledescription="carousel" aria-label="Streamlined workflow detail slides">
+      <div class="car-stage">
+      <div class="car-viewport">
+        <div class="car-track">
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="1 of 10"><img src="assets/data-viz-simplification/streamline-01.jpg" alt="Workflow Detail 1" width="850" height="590" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="2 of 10"><img src="assets/data-viz-simplification/streamline-02.jpg" alt="Workflow Detail 2" width="850" height="590" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="3 of 10"><img src="assets/data-viz-simplification/streamline-03.jpg" alt="Workflow Detail 3" width="850" height="590" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="4 of 10"><img src="assets/data-viz-simplification/streamline-04.jpg" alt="Workflow Detail 4" width="850" height="590" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="5 of 10"><img src="assets/data-viz-simplification/streamline-05.jpg" alt="Workflow Detail 5" width="850" height="590" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="6 of 10"><img src="assets/data-viz-simplification/streamline-06.jpg" alt="Workflow Detail 6" width="850" height="590" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="7 of 10"><img src="assets/data-viz-simplification/streamline-07.jpg" alt="Workflow Detail 7" width="850" height="590" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="8 of 10"><img src="assets/data-viz-simplification/streamline-08.jpg" alt="Workflow Detail 8" width="850" height="590" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="9 of 10"><img src="assets/data-viz-simplification/streamline-09.jpg" alt="Workflow Detail 9" width="850" height="590" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="10 of 10"><img src="assets/data-viz-simplification/streamline-10.jpg" alt="Workflow Detail 10" width="850" height="590" loading="lazy"></div>
+        </div>
+      </div>
+      <button class="car-btn prev" type="button" aria-label="Previous slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+      <button class="car-btn next" type="button" aria-label="Next slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+      </div>
+      <div class="car-thumbs"></div>
+    </div>
+
+  </section>
+
+  <div class="container"><div class="divider"></div></div>
+
+  <section class="container block" aria-labelledby="reskin-h">
+    <div class="sec-head">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z"/><path d="M12 5a3 3 0 1 1 5.997.125 4 4 0 0 1 2.526 5.77 4 4 0 0 1-.556 6.588A4 4 0 1 1 12 18Z"/><path d="M15 13a4.5 4.5 0 0 1-3-4 4.5 4.5 0 0 1-3 4"/><path d="M17.599 6.5a3 3 0 0 0 .399-1.375"/><path d="M6.003 5.125A3 3 0 0 0 6.401 6.5"/><path d="M3.477 10.896a4 4 0 0 1 .585-.396"/><path d="M19.938 10.5a4 4 0 0 1 .585.396"/><path d="M6 18a4 4 0 0 1-1.967-.516"/><path d="M19.967 17.484A4 4 0 0 1 18 18"/></svg>
+      <h2 id="reskin-h">2. Reskin UI to Reduce Visual Complexity</h2>
+    </div>
+    <div class="carousel w80 with-thumbs inset" data-carousel="thumbs" role="region" aria-roledescription="carousel" aria-label="Reskin UI design slides">
+      <div class="car-stage">
+      <div class="car-viewport">
+        <div class="car-track">
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="1 of 7"><img src="assets/data-viz-simplification/reskin-01.jpg" alt="Reskin UI Design 1" width="850" height="590" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="2 of 7"><img src="assets/data-viz-simplification/reskin-02.jpg" alt="Reskin UI Design 2" width="850" height="590" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="3 of 7"><img src="assets/data-viz-simplification/reskin-03.jpg" alt="Reskin UI Design 3" width="850" height="590" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="4 of 7"><img src="assets/data-viz-simplification/reskin-04.jpg" alt="Reskin UI Design 4" width="850" height="590" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="5 of 7"><img src="assets/data-viz-simplification/reskin-05.jpg" alt="Reskin UI Design 5" width="850" height="590" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="6 of 7"><img src="assets/data-viz-simplification/reskin-06.jpg" alt="Reskin UI Design 6" width="850" height="590" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="7 of 7"><img src="assets/data-viz-simplification/reskin-07.jpg" alt="Reskin UI Design 7" width="850" height="590" loading="lazy"></div>
+        </div>
+      </div>
+      <button class="car-btn prev" type="button" aria-label="Previous slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+      <button class="car-btn next" type="button" aria-label="Next slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+      </div>
+      <div class="car-thumbs"></div>
+    </div>
+
+  </section>
+
+  <div class="container"><div class="divider"></div></div>
+
+  <section class="container block" aria-labelledby="affordance-h">
+    <div class="sec-head">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"/><circle cx="12" cy="12" r="3"/></svg>
+      <h2 id="affordance-h">3. Enhance Affordance &amp; Visual Feedback</h2>
+    </div>
+    <div class="text-wrap mb8">
+      <p>In order to increase self-learnability and provide scaffolding to novice users, I enhanced the affordance of the UI, and visual feedback from interactions.</p>
+    </div>
+    <div class="carousel w80 with-thumbs inset" data-carousel="thumbs" role="region" aria-roledescription="carousel" aria-label="Affordance and visual feedback slides">
+      <div class="car-stage">
+      <div class="car-viewport">
+        <div class="car-track">
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="1 of 6"><img src="assets/data-viz-simplification/affordance-01.jpg" alt="Affordance &amp; Visual Feedback 1" width="850" height="590" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="2 of 6"><img src="assets/data-viz-simplification/affordance-02.jpg" alt="Affordance &amp; Visual Feedback 2" width="850" height="590" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="3 of 6"><img src="assets/data-viz-simplification/affordance-03.jpg" alt="Affordance &amp; Visual Feedback 3" width="850" height="590" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="4 of 6"><img src="assets/data-viz-simplification/affordance-04.jpg" alt="Affordance &amp; Visual Feedback 4" width="850" height="590" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="5 of 6"><img src="assets/data-viz-simplification/affordance-05.jpg" alt="Affordance &amp; Visual Feedback 5" width="850" height="590" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="6 of 6"><img src="assets/data-viz-simplification/affordance-06.jpg" alt="Affordance &amp; Visual Feedback 6" width="850" height="590" loading="lazy"></div>
+        </div>
+      </div>
+      <button class="car-btn prev" type="button" aria-label="Previous slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+      <button class="car-btn next" type="button" aria-label="Next slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+      </div>
+      <div class="car-thumbs"></div>
+    </div>
+
+  </section>
+
+  <div class="container"><div class="divider"></div></div>
+
+  <section class="container block" aria-labelledby="onboard-h">
+    <div class="sec-head">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+      <h2 id="onboard-h">4. Provide On-board Education &amp; In-App Help</h2>
+    </div>
+    <div class="text-wrap mb8">
+      <p>Last but not least, I created the data visualization recipe infographic, chart templates, provided contextual in-app helps for scaffolding.</p>
+    </div>
+    <div class="narrow-img"><img src="assets/data-viz-simplification/onboard-lead.jpg" alt="Data Visualization Recipe Infographic" width="1024" height="768" loading="lazy"></div>
+    <div class="carousel w80 with-thumbs inset mt12" data-carousel="thumbs" role="region" aria-roledescription="carousel" aria-label="On-board education and in-app help slides">
+      <div class="car-stage">
+      <div class="car-viewport">
+        <div class="car-track">
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="1 of 5"><img src="assets/data-viz-simplification/onboard-01.jpg" alt="Chart Templates" width="850" height="590" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="2 of 5"><img src="assets/data-viz-simplification/onboard-02.jpg" alt="In-App Help" width="850" height="590" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="3 of 5"><img src="assets/data-viz-simplification/onboard-03.jpg" alt="On-board Education" width="850" height="590" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="4 of 5"><img src="assets/data-viz-simplification/onboard-04.jpg" alt="In-App Help" width="850" height="590" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="5 of 5"><img src="assets/data-viz-simplification/onboard-05.jpg" alt="In-App Help" width="850" height="590" loading="lazy"></div>
+        </div>
+      </div>
+      <button class="car-btn prev" type="button" aria-label="Previous slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+      <button class="car-btn next" type="button" aria-label="Next slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+      </div>
+      <div class="car-thumbs"></div>
+    </div>
+
+  </section>
+
+  <div class="container"><div class="divider"></div></div>
+
+  <section class="container block" aria-labelledby="final-h">
+    <div class="sec-head">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+      <h2 id="final-h">Final Design</h2>
+    </div>
+    <div class="text-wrap mb8">
+      <p>The final design showcasing the simplified data visualization interface with enhanced user experience and intuitive drag-and-drop functionality.</p>
+    </div>
+    <div class="carousel w80 with-thumbs inset" data-carousel="thumbs" role="region" aria-roledescription="carousel" aria-label="Final design slides">
+      <div class="car-stage">
+      <div class="car-viewport">
+        <div class="car-track">
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="1 of 8"><img src="assets/data-viz-simplification/hero.jpg" alt="Final Design - Discovery Board" width="1920" height="1413" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="2 of 8"><img src="assets/data-viz-simplification/final-02.jpg" alt="Final Design - New Visualization" width="1920" height="1413" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="3 of 8"><img src="assets/data-viz-simplification/final-03.jpg" alt="Final Design - Complete Dashboard" width="1920" height="1413" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="4 of 8"><img src="assets/data-viz-simplification/final-04.jpg" alt="Final Design - Enhanced UI" width="1920" height="1413" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="5 of 8"><img src="assets/data-viz-simplification/final-05.jpg" alt="Final Design - Simplified Workflows" width="1920" height="1413" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="6 of 8"><img src="assets/data-viz-simplification/final-06.jpg" alt="Final Design - Reskin UI" width="1920" height="1413" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="7 of 8"><img src="assets/data-viz-simplification/final-07.jpg" alt="Final Design - Enhanced Affordance" width="1920" height="1413" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="8 of 8"><img src="assets/data-viz-simplification/final-08.jpg" alt="Final Design - On-board Education" width="1920" height="1413" loading="lazy"></div>
+        </div>
+      </div>
+      <button class="car-btn prev" type="button" aria-label="Previous slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+      <button class="car-btn next" type="button" aria-label="Next slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+      </div>
+      <div class="car-thumbs"></div>
+    </div>
+
+  </section>
+
+  <div class="container"><div class="divider"></div></div>
 </main>
 
-<footer class="site-footer"><p>&copy;2027 www.jolamux.com All Rights Reserved</p></footer>
+<footer class="site-footer">
+  <div class="container"><p>&copy;2027 www.jolamux.com All Rights Reserved</p></div>
+</footer>
 
-<button class="to-top" id="toTop" aria-label="Back to top">
-  <svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.3-2 5-2 5s3.7-.5 5-2c.7-.9.7-2.1-.1-3-.8-.8-2-.9-2.9 0z"/><path d="M12 15l-3-3a22 22 0 0 1 2-4A12.7 12.7 0 0 1 22 2c0 2.7-.8 7.5-6 11a22.4 22.4 0 0 1-4 2z"/><path d="M9 12 4.5 10.5C6 7 8.5 4.5 12 3.5L13.5 8M12 15l1.5 4.5c2-1.5 4.5-4 6-6.5"/></svg>
+<button class="to-top" id="toTop" type="button" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.3-2 5-2 5s3.7-.5 5-2c.7-.9.7-2.1-.1-3-.8-.8-2-.9-2.9 0z"/><path d="M12 15l-3-3a22 22 0 0 1 2-4A12.7 12.7 0 0 1 22 2c0 2.7-.8 7.5-6 11a22.4 22.4 0 0 1-4 2z"/><path d="M9 12 4.5 10.5C6 7 8.5 4.5 12 3.5L13.5 8M12 15l1.5 4.5c2-1.5 4.5-4 6-6.5"/></svg>
 </button>
-
 <script src="script.js"></script>
-<script>
-(function(){
-  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  document.getElementById('toTop').addEventListener('click', function(){
-    window.scrollTo({top: 0, behavior: reduced ? 'auto' : 'smooth'});
-  });
-})();
-</script>
 </body>
 </html>

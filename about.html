@@ -1,18 +1,17 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<meta name="color-scheme" content="light" />
-<meta name="description" content="Jo Lam (Xu Lin) — Product Design Lead (UX/UI/AI): experience at Meta, Airbnb, Workday and Alibaba, education, and superpowers." />
-<link rel="icon" href="data:," />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>About — Jo Lam Portfolio</title>
+<link rel="icon" href="assets/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;0,800;1,700;1,800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="pg-about">
 
 <header class="site-header">
   <div class="header-inner">
@@ -22,12 +21,13 @@
       <a href="uxui.html" title="UX/UI case studies">UX/UI</a><span class="sep" aria-hidden="true">|</span>
       <a href="ar.html" title="Augmented Reality case studies">AR</a><span class="sep" aria-hidden="true">|</span>
       <a href="infographics.html" title="Infographics gallery">Infographics</a><span class="sep" aria-hidden="true">|</span>
-      <a href="about.html" class="active" aria-current="page">About</a>
+      <a href="#" class="active" aria-current="page">About</a>
+      <span class="nav-underline" aria-hidden="true"></span>
     </nav>
   </div>
 </header>
 
-<main class="wrap about">
+<main class="wrap">
 
   <!-- Résumé header -->
   <div class="resume-head">
@@ -35,7 +35,7 @@
       <h1>Jo Lam <span class="aka">(Xu Lin)</span></h1>
       <p class="role">Product Design Lead (UX/UI/AI)</p>
       <p class="place">San Francisco, California&nbsp; (650)-921-7861</p>
-      <p class="resume-cta"><a class="btn btn-primary" href="assets/Jo_Lam_Resume-2026.pdf" download>Download Jo's Resume</a></p>
+      <a class="btn" href="assets/Jo_Lam_Resume-2026.pdf" download>Download Jo's Resume</a>
     </div>
     <ul class="resume-links">
       <li><a href="https://www.jolamux.com/">www.jolamux.com</a></li>
@@ -79,7 +79,7 @@
 
     <article class="job">
       <div>
-        <h3><img class="company-icon icon-workday" src="assets/company-workday.png" alt="">Workday</h3>
+        <h3><img class="company-icon company-icon--workday" src="assets/company-workday.png" alt="">Workday</h3>
         <p class="job-role">Senior Product Designer</p>
         <p class="job-when">7/2013—12/2019<br>San Mateo, California</p>
       </div>
@@ -90,7 +90,7 @@
 
     <article class="job">
       <div>
-        <h3><img class="company-icon icon-alibaba" src="assets/company-alibaba.png" alt="">Alibaba</h3>
+        <h3><img class="company-icon company-icon--alibaba" src="assets/company-alibaba.png" alt="">Alibaba</h3>
         <p class="job-role">Senior UI Designer</p>
         <p class="job-when">10/2008—7/2011<br>Hangzhou, China</p>
       </div>
@@ -173,15 +173,6 @@
 <button class="to-top" id="toTop" aria-label="Back to top">
   <svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.3-2 5-2 5s3.7-.5 5-2c.7-.9.7-2.1-.1-3-.8-.8-2-.9-2.9 0z"/><path d="M12 15l-3-3a22 22 0 0 1 2-4A12.7 12.7 0 0 1 22 2c0 2.7-.8 7.5-6 11a22.4 22.4 0 0 1-4 2z"/><path d="M9 12 4.5 10.5C6 7 8.5 4.5 12 3.5L13.5 8M12 15l1.5 4.5c2-1.5 4.5-4 6-6.5"/></svg>
 </button>
-
 <script src="script.js"></script>
-<script>
-(function(){
-  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  document.getElementById('toTop').addEventListener('click', function(){
-    window.scrollTo({top: 0, behavior: reduced ? 'auto' : 'smooth'});
-  });
-})();
-</script>
 </body>
 </html>

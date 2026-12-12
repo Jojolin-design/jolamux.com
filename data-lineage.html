@@ -1,166 +1,228 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<meta name="color-scheme" content="light" />
-<meta name="description" content="Data Lineage &amp; Data Flow Design — UX/UI case study by Jo Lam: end-to-end design process of an interactive data lineage and data flow orchestration UI." />
-<link rel="icon" href="data:," />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Data Lineage &amp; Data Flow Design — Jo Lam Portfolio</title>
+<meta name="description" content="Data Lineage &amp; Data Flow Design — UX/UI case study by Jo Lam: end-to-end design process of an interactive data lineage and data flow orchestration UI.">
+<link rel="icon" href="assets/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;0,800;1,700;1,800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="pg-data-lineage">
 
 <header class="site-header">
-  <div class="header-inner">
-    <a class="logo" href="index.html" aria-label="JOLAMUX — home"><img src="assets/logo.png" alt="JOLAMUX" width="262" height="61"></a>
-    <nav class="main-nav" aria-label="Main">
-      <a href="index.html">Home</a><span class="sep" aria-hidden="true">|</span>
-      <a href="uxui.html" class="active" aria-current="page">UX/UI</a><span class="sep" aria-hidden="true">|</span>
-      <a href="ar.html">AR</a><span class="sep" aria-hidden="true">|</span>
-      <a href="infographics.html">Infographics</a><span class="sep" aria-hidden="true">|</span>
-      <a href="about.html">About</a>
-    </nav>
-  </div>
+  <a class="logo" href="index.html" aria-label="JOLAMUX — back to homepage"><img src="assets/logo.png" alt="JOLAMUX" width="262" height="61"></a>
+  <nav class="main-nav" aria-label="Main" id="mainNav">
+    <span class="nav-item"><a href="index.html" data-nav="0">Home</a></span>
+    <span class="nav-item"><span class="sep" aria-hidden="true">|</span><a href="uxui.html" data-nav="1" aria-current="page">UX/UI</a></span>
+    <span class="nav-item"><span class="sep" aria-hidden="true">|</span><a href="ar.html" data-nav="2">AR</a></span>
+    <span class="nav-item"><span class="sep" aria-hidden="true">|</span><a href="infographics.html" data-nav="3">Infographics</a></span>
+    <span class="nav-item"><span class="sep" aria-hidden="true">|</span><a href="about.html" data-nav="4">About</a></span>
+    <span class="nav-indicator" id="navIndicator" aria-hidden="true"></span>
+  </nav>
 </header>
 
-<main class="wrap">
+<main>
+  <div class="container crumb-wrap">
+    <nav class="crumb" aria-label="Breadcrumb">
+      <a href="uxui.html">UX/UI</a>
+      <span aria-hidden="true">&gt;</span>
+      <span aria-current="page">Data Lineage</span>
+    </nav>
+  </div>
 
-  <section class="detail" aria-labelledby="p3-h">
-    <div class="back-row"><a class="back-btn" href="uxui.html">← Back to all UX/UI projects</a></div>
-    <p class="crumb"><a href="uxui.html">UX/UI</a> &gt; <b>Data Lineage &amp; Data Flow</b></p>
-
-    <div class="detail-hero">
-      <div>
-        <img class="proj-logo" src="assets/p3-logo.png" alt="Data Lineage Logo">
-        <h1 id="p3-h" tabindex="-1">Data Lineage &amp; Data Flow</h1>
-        <p class="lede">End-to-end design process of an interactive data lineage and data flow orchestration UI. This project focuses on visualizing complex data pipelines and making data flow tracking accessible to both technical and non-technical users.</p>
+  <section class="container hero" aria-labelledby="page-title">
+    <div class="hero-flex">
+      <div class="hero-left">
+        <div class="hero-logo"><img src="assets/p3-logo.png" alt="Data Lineage Logo"></div>
+        <h1 id="page-title">Data Lineage &amp; Data Flow</h1>
+        <p>End-to-end design process of an interactive data lineage and data flow orchestration UI. This project focuses on visualizing complex data pipelines and making data flow tracking accessible to both technical and non-technical users.</p>
       </div>
-      <figure class="proj-art">
+      <div class="hero-right">
         <img src="assets/data-lineage/hero.png" alt="Data Lineage Interface">
-      </figure>
-    </div>
-
-    <h2>Design Problem</h2>
-    <p>How to provide visibility of data set dependency?</p>
-    <figure class="sketch-fig">
-      <img src="assets/data-lineage/design-problem.png" alt="Design Problem - Data Set Dependencies">
-    </figure>
-
-    <h2>Design Process &amp; Stakeholders</h2>
-    <div class="carousel" data-carousel data-dots>
-      <div class="car-stage">
-        <div class="carousel-track">
-          <figure class="slide"><img src="assets/data-lineage/design-process.png" alt="Design Process"></figure>
-          <figure class="slide"><img src="assets/data-lineage/stakeholders.png" alt="Stakeholders"></figure>
-        </div>
-        <button class="carousel-btn prev" aria-label="Previous slide">&#8249;</button>
-        <button class="carousel-btn next" aria-label="Next slide">&#8250;</button>
       </div>
-      <div class="carousel-dots"></div>
     </div>
-
-    <h2>Ideation</h2>
-    <p>Exploring various visualization approaches and interaction patterns to represent data lineage. Early sketches and wireframes helped establish the foundation for the final design.</p>
-    <div class="carousel" data-carousel data-thumbs>
-      <div class="car-stage">
-        <div class="carousel-track">
-          <figure class="slide"><img src="assets/data-lineage/ideation-1.png" alt="Ideation Sketch 1"></figure>
-          <figure class="slide"><img src="assets/data-lineage/ideation-2.png" alt="Ideation Sketch 2"></figure>
-          <figure class="slide"><img src="assets/data-lineage/ideation-3.png" alt="Ideation Sketch 3"></figure>
-          <figure class="slide"><img src="assets/data-lineage/ideation-4.png" alt="Ideation Sketch 4"></figure>
-          <figure class="slide"><img src="assets/data-lineage/ideation-5.png" alt="Ideation Sketch 5"></figure>
-          <figure class="slide"><img src="assets/data-lineage/ideation-6.png" alt="Ideation Sketch 6"></figure>
-        </div>
-        <button class="carousel-btn prev" aria-label="Previous slide">&#8249;</button>
-        <button class="carousel-btn next" aria-label="Next slide">&#8250;</button>
-      </div>
-      <div class="carousel-thumbs"></div>
-    </div>
-
-    <h2>Low-Fidelity Wireframing</h2>
-    <p>Translating ideation concepts into structured wireframes to test layout, hierarchy, and user flow patterns before moving to high-fidelity designs.</p>
-    <div class="carousel" data-carousel data-dots>
-      <div class="car-stage">
-        <div class="carousel-track">
-          <figure class="slide"><img src="assets/data-lineage/wireframe-1.png" alt="Wireframe 1"></figure>
-          <figure class="slide"><img src="assets/data-lineage/wireframe-2.png" alt="Wireframe 2"></figure>
-        </div>
-        <button class="carousel-btn prev" aria-label="Previous slide">&#8249;</button>
-        <button class="carousel-btn next" aria-label="Next slide">&#8250;</button>
-      </div>
-      <div class="carousel-dots"></div>
-    </div>
-
-    <h2>First Version of Design</h2>
-    <p>The initial high-fidelity design iteration bringing together research insights, wireframes, and user feedback into a functional interface for data lineage exploration.</p>
-    <div class="carousel" data-carousel data-dots>
-      <div class="car-stage">
-        <div class="carousel-track">
-          <figure class="slide"><img src="assets/data-lineage/first-1.png" alt="First Version Design 1"></figure>
-          <figure class="slide"><img src="assets/data-lineage/first-2.png" alt="First Version Design 2"></figure>
-          <figure class="slide"><img src="assets/data-lineage/first-3.png" alt="First Version Design 3"></figure>
-          <figure class="slide"><img src="assets/data-lineage/first-4.png" alt="First Version Design 4"></figure>
-          <figure class="slide"><img src="assets/data-lineage/first-5.png" alt="First Version Design 5"></figure>
-          <figure class="slide"><img src="assets/data-lineage/first-6.png" alt="First Version Design 6"></figure>
-          <figure class="slide"><img src="assets/data-lineage/first-7.png" alt="First Version Design 7"></figure>
-        </div>
-        <button class="carousel-btn prev" aria-label="Previous slide">&#8249;</button>
-        <button class="carousel-btn next" aria-label="Next slide">&#8250;</button>
-      </div>
-      <div class="carousel-dots"></div>
-    </div>
-
-    <h2>User Feedback Collection</h2>
-    <p>Gathering insights from diverse stakeholders to validate design decisions and identify areas for refinement through structured feedback sessions.</p>
-    <figure class="sketch-fig">
-      <img src="assets/data-lineage/user-feedback.png" alt="User Feedback Collection Process">
-    </figure>
-
-    <h2>Final Design</h2>
-    <p>The final design showcasing the complete data lineage visualization with enhanced user experience and comprehensive data flow representation.</p>
-    <div class="carousel" data-carousel data-thumbs>
-      <div class="car-stage">
-        <div class="carousel-track">
-          <figure class="slide"><img src="assets/data-lineage/final-01.png" alt="Final Design 1"></figure>
-          <figure class="slide"><img src="assets/data-lineage/final-02.png" alt="Final Design 2"></figure>
-          <figure class="slide"><img src="assets/data-lineage/final-03.png" alt="Final Design 3"></figure>
-          <figure class="slide"><img src="assets/data-lineage/final-04.png" alt="Final Design 4"></figure>
-          <figure class="slide"><img src="assets/data-lineage/final-05.png" alt="Final Design 5"></figure>
-          <figure class="slide"><img src="assets/data-lineage/final-06.png" alt="Final Design 6"></figure>
-          <figure class="slide"><img src="assets/data-lineage/final-07.png" alt="Final Design 7"></figure>
-          <figure class="slide"><img src="assets/data-lineage/final-08.png" alt="Final Design 8"></figure>
-          <figure class="slide"><img src="assets/data-lineage/final-09.png" alt="Final Design 9"></figure>
-          <figure class="slide"><img src="assets/data-lineage/final-10.png" alt="Final Design 10"></figure>
-        </div>
-        <button class="carousel-btn prev" aria-label="Previous slide">&#8249;</button>
-        <button class="carousel-btn next" aria-label="Next slide">&#8250;</button>
-      </div>
-      <div class="carousel-thumbs"></div>
-    </div>
-
-    <div class="back-row"><a class="back-btn" href="uxui.html">← Back to all UX/UI projects</a></div>
   </section>
 
+  <div class="container"><div class="divider"></div></div>
+
+  <section class="container block" aria-labelledby="problem-h">
+    <div class="sec-head">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+      <h2 id="problem-h">Design Problem</h2>
+    </div>
+    <div class="text-wrap mb8">
+      <p>How to provide visibility of data set dependency?</p>
+    </div>
+    <div class="problem-img"><img src="assets/data-lineage/design-problem.png" alt="Design Problem - Data Set Dependencies" loading="lazy"></div>
+  </section>
+
+  <div class="container"><div class="divider"></div></div>
+
+  <section class="container block" aria-labelledby="process-h">
+    <div class="sec-head mb8">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="8" height="8" x="3" y="3" rx="2"/><path d="M7 11v4a2 2 0 0 0 2 2h4"/><rect width="8" height="8" x="13" y="13" rx="2"/></svg>
+      <h2 id="process-h">Design Process &amp; Stakeholders</h2>
+    </div>
+    <div class="carousel narrow" data-carousel="dots" role="region" aria-roledescription="carousel" aria-label="Design process and stakeholders slides">
+      <div class="car-stage">
+      <div class="car-viewport">
+        <div class="car-track">
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="1 of 2"><img src="assets/data-lineage/design-process.png" alt="Design Process" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="2 of 2"><img src="assets/data-lineage/stakeholders.png" alt="Stakeholders" loading="lazy"></div>
+        </div>
+      </div>
+      <button class="car-btn prev" type="button" aria-label="Previous slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+      <button class="car-btn next" type="button" aria-label="Next slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+      </div>
+      <div class="car-dots"></div>
+    </div>
+  </section>
+
+  <div class="container"><div class="divider"></div></div>
+
+  <section class="container block" aria-labelledby="ideation-h">
+    <div class="sec-head">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622L7 20.657a2 2 0 0 0 .83-.5z"/><path d="m15 5 4 4"/></svg>
+      <h2 id="ideation-h">Ideation</h2>
+    </div>
+    <div class="text-wrap">
+      <p>Exploring various visualization approaches and interaction patterns to represent data lineage. Early sketches and wireframes helped establish the foundation for the final design.</p>
+    </div>
+    <div class="carousel w75 with-thumbs" data-carousel="thumbs" role="region" aria-roledescription="carousel" aria-label="Ideation sketch slides">
+      <div class="car-stage">
+      <div class="car-viewport">
+        <div class="car-track">
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="1 of 6"><img src="assets/data-lineage/ideation-1.png" alt="Ideation Sketch 1" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="2 of 6"><img src="assets/data-lineage/ideation-2.png" alt="Ideation Sketch 2" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="3 of 6"><img src="assets/data-lineage/ideation-3.png" alt="Ideation Sketch 3" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="4 of 6"><img src="assets/data-lineage/ideation-4.png" alt="Ideation Sketch 4" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="5 of 6"><img src="assets/data-lineage/ideation-5.png" alt="Ideation Sketch 5" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="6 of 6"><img src="assets/data-lineage/ideation-6.png" alt="Ideation Sketch 6" loading="lazy"></div>
+        </div>
+      </div>
+      <button class="car-btn prev" type="button" aria-label="Previous slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+      <button class="car-btn next" type="button" aria-label="Next slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+      </div>
+      <div class="car-thumbs"></div>
+    </div>
+  </section>
+
+  <div class="container"><div class="divider"></div></div>
+
+  <section class="container block" aria-labelledby="wireframe-h">
+    <div class="sec-head">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622L7 20.657a2 2 0 0 0 .83-.5z"/><path d="m15 5 4 4"/></svg>
+      <h2 id="wireframe-h">Low-Fidelity Wireframing</h2>
+    </div>
+    <div class="text-wrap">
+      <p>Translating ideation concepts into structured wireframes to test layout, hierarchy, and user flow patterns before moving to high-fidelity designs.</p>
+    </div>
+    <div class="carousel w75" data-carousel="dots" role="region" aria-roledescription="carousel" aria-label="Low-fidelity wireframe slides">
+      <div class="car-stage">
+      <div class="car-viewport">
+        <div class="car-track">
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="1 of 2"><img src="assets/data-lineage/wireframe-1.png" alt="Wireframe 1" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="2 of 2"><img src="assets/data-lineage/wireframe-2.png" alt="Wireframe 2" loading="lazy"></div>
+        </div>
+      </div>
+      <button class="car-btn prev" type="button" aria-label="Previous slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+      <button class="car-btn next" type="button" aria-label="Next slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+      </div>
+      <div class="car-dots"></div>
+    </div>
+  </section>
+
+  <div class="container"><div class="divider"></div></div>
+
+  <section class="container block" aria-labelledby="first-h">
+    <div class="sec-head">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
+      <h2 id="first-h">First Version of Design</h2>
+    </div>
+    <div class="text-wrap">
+      <p>The initial high-fidelity design iteration bringing together research insights, wireframes, and user feedback into a functional interface for data lineage exploration.</p>
+    </div>
+    <div class="carousel w75" data-carousel="dots" role="region" aria-roledescription="carousel" aria-label="First version of design slides">
+      <div class="car-stage">
+      <div class="car-viewport">
+        <div class="car-track">
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="1 of 7"><img src="assets/data-lineage/first-1.png" alt="First Version Design 1" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="2 of 7"><img src="assets/data-lineage/first-2.png" alt="First Version Design 2" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="3 of 7"><img src="assets/data-lineage/first-3.png" alt="First Version Design 3" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="4 of 7"><img src="assets/data-lineage/first-4.png" alt="First Version Design 4" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="5 of 7"><img src="assets/data-lineage/first-5.png" alt="First Version Design 5" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="6 of 7"><img src="assets/data-lineage/first-6.png" alt="First Version Design 6" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="7 of 7"><img src="assets/data-lineage/first-7.png" alt="First Version Design 7" loading="lazy"></div>
+        </div>
+      </div>
+      <button class="car-btn prev" type="button" aria-label="Previous slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+      <button class="car-btn next" type="button" aria-label="Next slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+      </div>
+      <div class="car-dots"></div>
+    </div>
+  </section>
+
+  <div class="container"><div class="divider"></div></div>
+
+  <section class="container block" aria-labelledby="feedback-h">
+    <div class="sec-head">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+      <h2 id="feedback-h">User Feedback Collection</h2>
+    </div>
+    <div class="text-wrap mb8">
+      <p>Gathering insights from diverse stakeholders to validate design decisions and identify areas for refinement through structured feedback sessions.</p>
+    </div>
+    <div class="feedback-img"><img src="assets/data-lineage/user-feedback.png" alt="User Feedback Collection Process" loading="lazy"></div>
+  </section>
+
+  <div class="container"><div class="divider"></div></div>
+
+  <section class="container block" aria-labelledby="final-h">
+    <div class="sec-head">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+      <h2 id="final-h">Final Design</h2>
+    </div>
+    <div class="text-wrap mb8">
+      <p>The final design showcasing the complete data lineage visualization with enhanced user experience and comprehensive data flow representation.</p>
+    </div>
+    <div class="carousel w80 with-thumbs" data-carousel="thumbs" role="region" aria-roledescription="carousel" aria-label="Final design slides">
+      <div class="car-stage">
+      <div class="car-viewport">
+        <div class="car-track">
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="1 of 10"><img src="assets/data-lineage/final-01.png" alt="Final Design 1" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="2 of 10"><img src="assets/data-lineage/final-02.png" alt="Final Design 2" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="3 of 10"><img src="assets/data-lineage/final-03.png" alt="Final Design 3" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="4 of 10"><img src="assets/data-lineage/final-04.png" alt="Final Design 4" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="5 of 10"><img src="assets/data-lineage/final-05.png" alt="Final Design 5" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="6 of 10"><img src="assets/data-lineage/final-06.png" alt="Final Design 6" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="7 of 10"><img src="assets/data-lineage/final-07.png" alt="Final Design 7" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="8 of 10"><img src="assets/data-lineage/final-08.png" alt="Final Design 8" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="9 of 10"><img src="assets/data-lineage/final-09.png" alt="Final Design 9" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="10 of 10"><img src="assets/data-lineage/final-10.png" alt="Final Design 10" loading="lazy"></div>
+        </div>
+      </div>
+      <button class="car-btn prev" type="button" aria-label="Previous slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+      <button class="car-btn next" type="button" aria-label="Next slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+      </div>
+      <div class="car-thumbs"></div>
+    </div>
+  </section>
+
+  <div class="container"><div class="divider"></div></div>
 </main>
 
-<footer class="site-footer"><p>&copy;2027 www.jolamux.com All Rights Reserved</p></footer>
+<footer class="site-footer">
+  <div class="container"><p>&copy;2027 www.jolamux.com All Rights Reserved</p></div>
+</footer>
 
-<button class="to-top" id="toTop" aria-label="Back to top">
-  <svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.3-2 5-2 5s3.7-.5 5-2c.7-.9.7-2.1-.1-3-.8-.8-2-.9-2.9 0z"/><path d="M12 15l-3-3a22 22 0 0 1 2-4A12.7 12.7 0 0 1 22 2c0 2.7-.8 7.5-6 11a22.4 22.4 0 0 1-4 2z"/><path d="M9 12 4.5 10.5C6 7 8.5 4.5 12 3.5L13.5 8M12 15l1.5 4.5c2-1.5 4.5-4 6-6.5"/></svg>
+<button class="to-top" id="toTop" type="button" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.3-2 5-2 5s3.7-.5 5-2c.7-.9.7-2.1-.1-3-.8-.8-2-.9-2.9 0z"/><path d="M12 15l-3-3a22 22 0 0 1 2-4A12.7 12.7 0 0 1 22 2c0 2.7-.8 7.5-6 11a22.4 22.4 0 0 1-4 2z"/><path d="M9 12 4.5 10.5C6 7 8.5 4.5 12 3.5L13.5 8M12 15l1.5 4.5c2-1.5 4.5-4 6-6.5"/></svg>
 </button>
-
 <script src="script.js"></script>
-<script>
-(function(){
-  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  document.getElementById('toTop').addEventListener('click', function(){
-    window.scrollTo({top: 0, behavior: reduced ? 'auto' : 'smooth'});
-  });
-})();
-</script>
 </body>
 </html>

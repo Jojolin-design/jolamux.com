@@ -1,142 +1,185 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<meta name="color-scheme" content="light" />
-<meta name="description" content="AR 3D Data Visualization Design — AR case study by Jo Lam: exploring an AR based 3D interaction paradigm on traditional GUI based data visualization platforms." />
-<link rel="icon" href="data:," />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>AR 3D Data Visualization Design — Jo Lam Portfolio</title>
+<meta name="description" content="AR 3D Data Visualization Design — AR case study by Jo Lam: exploring an AR based 3D interaction paradigm on traditional GUI based data visualization platforms.">
+<link rel="icon" href="assets/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;0,800;1,700;1,800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;0,800;1,400&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="pg-ar-data-visualization">
 
 <header class="site-header">
-  <div class="header-inner">
-    <a class="logo" href="index.html" aria-label="JOLAMUX — home"><img src="assets/logo.png" alt="JOLAMUX" width="262" height="61"></a>
-    <nav class="main-nav" aria-label="Main">
-      <a href="index.html">Home</a><span class="sep" aria-hidden="true">|</span>
-      <a href="uxui.html">UX/UI</a><span class="sep" aria-hidden="true">|</span>
-      <a href="ar.html" class="active" aria-current="page">AR</a><span class="sep" aria-hidden="true">|</span>
-      <a href="infographics.html">Infographics</a><span class="sep" aria-hidden="true">|</span>
-      <a href="about.html">About</a>
-    </nav>
-  </div>
+  <a class="logo" href="index.html" aria-label="JOLAMUX — back to homepage"><img src="assets/logo.png" alt="JOLAMUX" width="262" height="61"></a>
+  <nav class="main-nav" aria-label="Main" id="mainNav">
+    <span class="nav-item"><a href="index.html" data-nav="0">Home</a></span>
+    <span class="nav-item"><span class="sep" aria-hidden="true">|</span><a href="uxui.html" data-nav="1">UX/UI</a></span>
+    <span class="nav-item"><span class="sep" aria-hidden="true">|</span><a href="ar.html" data-nav="2" aria-current="page">AR</a></span>
+    <span class="nav-item"><span class="sep" aria-hidden="true">|</span><a href="infographics.html" data-nav="3">Infographics</a></span>
+    <span class="nav-item"><span class="sep" aria-hidden="true">|</span><a href="about.html" data-nav="4">About</a></span>
+    <span class="nav-indicator" id="navIndicator" aria-hidden="true"></span>
+  </nav>
 </header>
 
-<main class="wrap">
-
-  <section class="detail" aria-labelledby="ar3-h">
-    <div class="back-row"><a class="back-btn" href="ar.html">← Back to all AR projects</a></div>
-    <p class="crumb"><a href="ar.html">AR</a> &gt; <b>AR 3D Data Visualization Design</b></p>
-
-    <div class="detail-hero">
-      <div>
-        <img class="proj-logo" src="assets/ar3-logo.png" alt="AR 3D Data Visualization Logo">
-        <h1 id="ar3-h" tabindex="-1">AR 3D Data Visualization Design</h1>
-        <p class="lede">This is a proof-of-concept project, exploring AR based 3D interaction paradigm on traditional GUI based data visualization platforms, in order to enhance interactivity and collaboration.</p>
-      </div>
-      <figure class="proj-art">
-        <img src="assets/ar3-banner.jpg" alt="AR 3D data visualization scene — colourful 3D bar charts rising from a map beside a globe studded with cylindrical data markers, on a desk">
-      </figure>
+<main>
+  <section class="hero-band" aria-labelledby="page-title">
+    <div class="container">
+      <nav class="crumb" aria-label="Breadcrumb">
+        <a href="ar.html">AR Projects</a>
+        <span aria-hidden="true">&gt;</span>
+        <span aria-current="page">AR 3D Data Visualization Design</span>
+      </nav>
     </div>
-
-    <h2>Design Problem</h2>
-    <p>How Might We Design a More Intuitive and Interactive Data Analysis User Experience?</p>
-    <figure class="sketch-fig">
-      <img src="assets/ar-data-visualization/problem.png" alt="Design Problem">
-    </figure>
-
-    <h2>Video Demo</h2>
-    <div class="video-embed">
-      <iframe referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/CJB6leJZHJg" title="AR 3D Data Visualization Demo" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-    </div>
-      <p class="watch-yt"><a href="https://www.youtube.com/watch?v=CJB6leJZHJg" target="_blank" rel="noopener">Watch on YouTube</a></p>
-
-    <h2>Ideation Sketching</h2>
-    <p>3D UI and 3D environment design require a lot of delicate thinking between the elements and interactions. I love to use sketching for diverging different ideas.</p>
-    <div class="carousel" data-carousel data-thumbs>
-      <div class="car-stage">
-        <div class="carousel-track">
-          <figure class="slide"><img src="assets/ar-data-visualization/ideation-1.jpg" alt="Ideation Sketch 1"></figure>
-          <figure class="slide"><img src="assets/ar-data-visualization/ideation-2.jpg" alt="Ideation Sketch 2"></figure>
-          <figure class="slide"><img src="assets/ar-data-visualization/ideation-3.jpg" alt="Ideation Sketch 3"></figure>
-          <figure class="slide"><img src="assets/ar-data-visualization/ideation-6.jpg" alt="Ideation Sketch 6"></figure>
-          <figure class="slide"><img src="assets/ar-data-visualization/ideation-7.jpg" alt="Ideation Sketch 7"></figure>
+    <div class="container hero">
+      <div class="hero-flex">
+        <div class="hero-left">
+          <div class="hero-logo"><img src="assets/ar3-logo.png" alt="AR 3D Data Visualization Logo" width="220" height="75"></div>
+          <h1 id="page-title">AR 3D Data Visualization Design</h1>
+          <p>This is a proof-of-concept project, exploring AR based 3D interaction paradigm on traditional GUI based data visualization platforms, in order to enhance interactivity and collaboration.</p>
         </div>
-        <button class="carousel-btn prev" aria-label="Previous slide">&#8249;</button>
-        <button class="carousel-btn next" aria-label="Next slide">&#8250;</button>
       </div>
-      <div class="carousel-thumbs"></div>
     </div>
-
-    <h2>3D Modeling of UI and Data Charts</h2>
-    <p>For the POC perspective, I only chose two data visualization types to model: Bar Chart and Geo-Map. Meanwhile, I also created a bunch of 3D UI elements, like icons, and controls.</p>
-    <div class="carousel" data-carousel data-thumbs>
-      <div class="car-stage">
-        <div class="carousel-track">
-          <figure class="slide"><img src="assets/ar-data-visualization/modeling-1.jpg" alt="3D Modeling 1"></figure>
-          <figure class="slide"><img src="assets/ar-data-visualization/modeling-2.jpg" alt="3D Modeling 2"></figure>
-        </div>
-        <button class="carousel-btn prev" aria-label="Previous slide">&#8249;</button>
-        <button class="carousel-btn next" aria-label="Next slide">&#8250;</button>
-      </div>
-      <div class="carousel-thumbs"></div>
-    </div>
-
-    <h2>AR Implementation</h2>
-    <p>I used an AR platform service to upload my 3D models, and matched them with corresponding 2D QR codes.</p>
-    <figure class="sketch-fig">
-      <img src="assets/ar-data-visualization/ar-implementation.png" alt="AR Implementation">
-    </figure>
-    <div class="principles">
-      <div class="principle"><img src="assets/ar-data-visualization/ar-demo-1.jpg" alt="AR Demo 1"></div>
-      <div class="principle"><img src="assets/ar-data-visualization/ar-demo-2.jpg" alt="AR Demo 2"></div>
-      <div class="principle"><img src="assets/ar-data-visualization/ar-demo-3.jpg" alt="AR Demo 3"></div>
-    </div>
-
-    <h2>Final Design</h2>
-    <div class="carousel" data-carousel data-thumbs>
-      <div class="car-stage">
-        <div class="carousel-track">
-          <figure class="slide"><img src="assets/ar-data-visualization/final-1.jpg" alt="Final Design 1"></figure>
-          <figure class="slide"><img src="assets/ar-data-visualization/final-2.jpg" alt="Final Design 2"></figure>
-          <figure class="slide"><img src="assets/ar-data-visualization/final-3.jpg" alt="Final Design 3"></figure>
-          <figure class="slide"><img src="assets/ar-data-visualization/final-4.jpg" alt="Final Design 4"></figure>
-          <figure class="slide"><img src="assets/ar-data-visualization/final-5.jpg" alt="Final Design 5"></figure>
-          <figure class="slide"><img src="assets/ar-data-visualization/final-6.jpg" alt="Final Design 6"></figure>
-          <figure class="slide"><img src="assets/ar-data-visualization/final-7.jpg" alt="Final Design 7"></figure>
-          <figure class="slide"><img src="assets/ar-data-visualization/final-9.jpg" alt="Final Design 9"></figure>
-          <figure class="slide"><img src="assets/ar-data-visualization/final-10.jpg" alt="Final Design 10"></figure>
-        </div>
-        <button class="carousel-btn prev" aria-label="Previous slide">&#8249;</button>
-        <button class="carousel-btn next" aria-label="Next slide">&#8250;</button>
-      </div>
-      <div class="carousel-thumbs"></div>
-    </div>
-
-    <div class="back-row"><a class="back-btn" href="ar.html">← Back to all AR projects</a></div>
   </section>
 
+  <div class="container"><div class="divider"></div></div>
+
+  <section class="container block" aria-labelledby="problem-h">
+    <div class="sec-head">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg>
+      <h2 id="problem-h">Design Problem</h2>
+    </div>
+    <div class="text-wrap">
+      <p>How Might We Design a More Intuitive and Interactive Data Analysis User Experience?</p>
+    </div>
+    <div class="problem-img"><img src="assets/ar-data-visualization/problem.png" alt="Design Problem" width="981" height="406" loading="lazy"></div>
+  </section>
+
+  <div class="container"><div class="divider"></div></div>
+
+  <section class="container block" aria-labelledby="video-h">
+    <div class="sec-head">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3"/></svg>
+      <h2 id="video-h">Video Demo</h2>
+    </div>
+    <div class="video-box">
+      <div class="video-frame"><iframe src="https://www.youtube.com/embed/CJB6leJZHJg" title="AR 3D Data Visualization Demo" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+      <p class="video-fallback"><a href="https://www.youtube.com/watch?v=CJB6leJZHJg" target="_blank" rel="noopener">Watch on YouTube</a></p>
+    </div>
+  </section>
+
+  <div class="container"><div class="divider"></div></div>
+
+  <section class="container block" aria-labelledby="ideation-h">
+    <div class="sec-head">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"/><path d="m15 5 4 4"/></svg>
+      <h2 id="ideation-h">Ideation Sketching</h2>
+    </div>
+    <div class="text-wrap">
+      <p>3D UI and 3D environment design require a lot of delicate thinking between the elements and interactions. I love to use sketching for diverging different ideas.</p>
+    </div>
+    <div class="carousel w80" data-carousel="thumbs" role="region" aria-roledescription="carousel" aria-label="Ideation sketch slides">
+      <div class="car-stage">
+      <div class="car-viewport">
+        <div class="car-track">
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="1 of 5"><img src="assets/ar-data-visualization/ideation-1.jpg" alt="Ideation Sketch 1" width="1024" height="576" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="2 of 5"><img src="assets/ar-data-visualization/ideation-2.jpg" alt="Ideation Sketch 2" width="1024" height="576" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="3 of 5"><img src="assets/ar-data-visualization/ideation-3.jpg" alt="Ideation Sketch 3" width="1024" height="576" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="4 of 5"><img src="assets/ar-data-visualization/ideation-6.jpg" alt="Ideation Sketch 6" width="1024" height="576" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="5 of 5"><img src="assets/ar-data-visualization/ideation-7.jpg" alt="Ideation Sketch 7" width="1024" height="576" loading="lazy"></div>
+        </div>
+      </div>
+      <button class="car-btn prev" type="button" aria-label="Previous slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+      <button class="car-btn next" type="button" aria-label="Next slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+      </div>
+      <div class="car-thumbs"></div>
+    </div>
+  </section>
+
+  <div class="container"><div class="divider"></div></div>
+
+  <section class="container block" aria-labelledby="modeling-h">
+    <div class="sec-head">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg>
+      <h2 id="modeling-h">3D Modeling of UI and Data Charts</h2>
+    </div>
+    <div class="text-wrap">
+      <p>For the POC perspective, I only chose two data visualization types to model: Bar Chart and Geo-Map. Meanwhile, I also created a bunch of 3D UI elements, like icons, and controls.</p>
+    </div>
+    <div class="carousel w80" data-carousel="thumbs" role="region" aria-roledescription="carousel" aria-label="3D modeling slides">
+      <div class="car-stage">
+      <div class="car-viewport">
+        <div class="car-track">
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="1 of 2"><img class="w68" src="assets/ar-data-visualization/modeling-1.jpg" alt="3D Modeling 1" width="832" height="545" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="2 of 2"><img class="w68" src="assets/ar-data-visualization/modeling-2.jpg" alt="3D Modeling 2" width="832" height="547" loading="lazy"></div>
+        </div>
+      </div>
+      <button class="car-btn prev" type="button" aria-label="Previous slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+      <button class="car-btn next" type="button" aria-label="Next slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+      </div>
+      <div class="car-thumbs"></div>
+    </div>
+  </section>
+
+  <div class="container"><div class="divider"></div></div>
+
+  <section class="container block" aria-labelledby="impl-h">
+    <div class="sec-head">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></svg>
+      <h2 id="impl-h">AR Implementation</h2>
+    </div>
+    <div class="text-wrap">
+      <p>I used an AR platform service to upload my 3D models, and matched them with corresponding 2D QR codes.</p>
+    </div>
+    <div class="impl-img"><img src="assets/ar-data-visualization/ar-implementation.png" alt="AR Implementation" width="998" height="367" loading="lazy"></div>
+    <div class="demo-row">
+      <div class="demo-card"><img src="assets/ar-data-visualization/ar-demo-1.jpg" alt="AR Demo 1" width="318" height="209" loading="lazy"></div>
+      <div class="demo-card"><img src="assets/ar-data-visualization/ar-demo-2.jpg" alt="AR Demo 2" width="322" height="209" loading="lazy"></div>
+      <div class="demo-card"><img src="assets/ar-data-visualization/ar-demo-3.jpg" alt="AR Demo 3" width="287" height="209" loading="lazy"></div>
+    </div>
+  </section>
+
+  <div class="container"><div class="divider"></div></div>
+
+  <section class="container block" aria-labelledby="final-h">
+    <div class="sec-head">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg>
+      <h2 id="final-h">Final Design</h2>
+    </div>
+    <div class="carousel w80" data-carousel="thumbs" role="region" aria-roledescription="carousel" aria-label="Final design slides">
+      <div class="car-stage">
+      <div class="car-viewport">
+        <div class="car-track">
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="1 of 9"><img class="w68" src="assets/ar-data-visualization/final-1.jpg" alt="Final Design 1" width="800" height="455" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="2 of 9"><img class="w68" src="assets/ar-data-visualization/final-2.jpg" alt="Final Design 2" width="800" height="455" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="3 of 9"><img class="w68" src="assets/ar-data-visualization/final-3.jpg" alt="Final Design 3" width="800" height="455" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="4 of 9"><img class="w68" src="assets/ar-data-visualization/final-4.jpg" alt="Final Design 4" width="800" height="455" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="5 of 9"><img class="w68" src="assets/ar-data-visualization/final-5.jpg" alt="Final Design 5" width="800" height="455" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="6 of 9"><img class="w68" src="assets/ar-data-visualization/final-6.jpg" alt="Final Design 6" width="800" height="455" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="7 of 9"><img class="w68" src="assets/ar-data-visualization/final-7.jpg" alt="Final Design 7" width="800" height="455" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="8 of 9"><img class="w68" src="assets/ar-data-visualization/final-9.jpg" alt="Final Design 9" width="800" height="455" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="9 of 9"><img class="w68" src="assets/ar-data-visualization/final-10.jpg" alt="Final Design 10" width="800" height="455" loading="lazy"></div>
+        </div>
+      </div>
+      <button class="car-btn prev" type="button" aria-label="Previous slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+      <button class="car-btn next" type="button" aria-label="Next slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+      </div>
+      <div class="car-thumbs"></div>
+    </div>
+  </section>
 </main>
 
-<footer>©2027 www.jolamux.com All Rights Reserved</footer>
+<footer class="site-footer">
+  <div class="container"><p>&copy;2027 www.jolamux.com All Rights Reserved</p></div>
+</footer>
 
-<button class="to-top" id="toTop" aria-label="Back to top">
-  <svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.3-2 5-2 5s3.7-.5 5-2c.7-.9.7-2.1-.1-3-.8-.8-2-.9-2.9 0z"/><path d="M12 15l-3-3a22 22 0 0 1 2-4A12.7 12.7 0 0 1 22 2c0 2.7-.8 7.5-6 11a22.4 22.4 0 0 1-4 2z"/><path d="M9 12 4.5 10.5C6 7 8.5 4.5 12 3.5L13.5 8M12 15l1.5 4.5c2-1.5 4.5-4 6-6.5"/></svg>
+<button class="to-top" id="toTop" type="button" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.3-2 5-2 5s3.7-.5 5-2c.7-.9.7-2.1-.1-3-.8-.8-2-.9-2.9 0z"/><path d="M12 15l-3-3a22 22 0 0 1 2-4A12.7 12.7 0 0 1 22 2c0 2.7-.8 7.5-6 11a22.4 22.4 0 0 1-4 2z"/><path d="M9 12 4.5 10.5C6 7 8.5 4.5 12 3.5L13.5 8M12 15l1.5 4.5c2-1.5 4.5-4 6-6.5"/></svg>
 </button>
-
 <script src="script.js"></script>
-<script>
-(function(){
-  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  document.getElementById('toTop').addEventListener('click', function(){
-    window.scrollTo({top: 0, behavior: reduced ? 'auto' : 'smooth'});
-  });
-})();
-</script>
 </body>
 </html>

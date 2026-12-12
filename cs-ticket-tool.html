@@ -1,124 +1,158 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<meta name="color-scheme" content="light" />
-<meta name="description" content="AI/ML Powered Customer Support Ticket Analysis Tool — UX/UI case study by Jo Lam: designing the ML powered customer support (CS) ticket analysis tool with the AI/ML engineering team." />
-<link rel="icon" href="data:," />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>AI Powered CS Ticket Tool — Jo Lam Portfolio</title>
+<meta name="description" content="AI/ML Powered Customer Support Ticket Analysis Tool — UX/UI case study by Jo Lam: designing the ML powered customer support (CS) ticket analysis tool with the AI/ML engineering team.">
+<link rel="icon" href="assets/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;0,800;1,700;1,800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="pg-cs-ticket-tool">
 
 <header class="site-header">
-  <div class="header-inner">
-    <a class="logo" href="index.html" aria-label="JOLAMUX — home"><img src="assets/logo.png" alt="JOLAMUX" width="262" height="61"></a>
-    <nav class="main-nav" aria-label="Main">
-      <a href="index.html">Home</a><span class="sep" aria-hidden="true">|</span>
-      <a href="uxui.html" class="active" aria-current="page">UX/UI</a><span class="sep" aria-hidden="true">|</span>
-      <a href="ar.html">AR</a><span class="sep" aria-hidden="true">|</span>
-      <a href="infographics.html">Infographics</a><span class="sep" aria-hidden="true">|</span>
-      <a href="about.html">About</a>
-    </nav>
-  </div>
+  <a class="logo" href="index.html" aria-label="JOLAMUX — back to homepage"><img src="assets/logo.png" alt="JOLAMUX" width="262" height="61"></a>
+  <nav class="main-nav" aria-label="Main" id="mainNav">
+    <span class="nav-item"><a href="index.html" data-nav="0">Home</a></span>
+    <span class="nav-item"><span class="sep" aria-hidden="true">|</span><a href="uxui.html" data-nav="1" aria-current="page">UX/UI</a></span>
+    <span class="nav-item"><span class="sep" aria-hidden="true">|</span><a href="ar.html" data-nav="2">AR</a></span>
+    <span class="nav-item"><span class="sep" aria-hidden="true">|</span><a href="infographics.html" data-nav="3">Infographics</a></span>
+    <span class="nav-item"><span class="sep" aria-hidden="true">|</span><a href="about.html" data-nav="4">About</a></span>
+    <span class="nav-indicator" id="navIndicator" aria-hidden="true"></span>
+  </nav>
 </header>
 
-<main class="wrap">
+<main>
+  <div class="container crumb-wrap">
+    <nav class="crumb" aria-label="Breadcrumb">
+      <a href="uxui.html">UX/UI</a>
+      <span aria-hidden="true">&gt;</span>
+      <span aria-current="page">AI Powered CS Ticket Tool</span>
+    </nav>
+  </div>
 
-  <section class="detail" aria-labelledby="p4-h">
-    <div class="back-row"><a class="back-btn" href="uxui.html">← Back to all UX/UI projects</a></div>
-    <p class="crumb"><a href="uxui.html">UX/UI</a> &gt; <b>AI/ML Powered Customer Support Ticket Analysis Tool</b></p>
-
-    <div class="detail-hero">
-      <div>
-        <img class="proj-logo" src="assets/p4-logo.png" alt="CS Deep Dive Logo">
-        <h1 id="p4-h" tabindex="-1">AI/ML Powered Customer Support Ticket Analysis Tool</h1>
-        <p class="lede">Case study of how I collaborated with the AI/ML engineering team to design the ML powered customer support (CS) ticket analysis tool, to facilitate product specialists&rsquo; manual ticket analysis processes, and reduce cost for the company.</p>
+  <section class="container hero" aria-labelledby="page-title">
+    <div class="hero-flex">
+      <div class="hero-left">
+        <div class="hero-logo"><img src="assets/p4-logo.png" alt="CS Deep Dive Logo" width="250" height="65"></div>
+        <h1 id="page-title">AI/ML Powered Customer Support Ticket Analysis Tool</h1>
+        <p>Case study of how I collaborated with the AI/ML engineering team to design the ML powered customer support (CS) ticket analysis tool, to facilitate product specialists&rsquo; manual ticket analysis processes, and reduce cost for the company.</p>
       </div>
-      <figure class="proj-art">
-        <img src="assets/cs-ticket-tool/hero.jpg" alt="CS Ticket Tool Interface">
-      </figure>
-    </div>
-
-    <h2>Design Problem</h2>
-    <p>How to increase CS ticket analysis efficiency and boost confidence of findings.</p>
-    <figure class="sketch-fig">
-      <img src="assets/cs-ticket-tool/design-problem.jpg" alt="Design Problem - CS Ticket Analysis">
-    </figure>
-
-    <h2>Design Process &amp; Stakeholders</h2>
-    <div class="carousel" data-carousel data-dots>
-      <div class="car-stage">
-        <div class="carousel-track">
-          <figure class="slide"><img src="assets/cs-ticket-tool/design-process.png" alt="Design Process"></figure>
-          <figure class="slide"><img src="assets/cs-ticket-tool/stakeholders.png" alt="Stakeholders"></figure>
-        </div>
-        <button class="carousel-btn prev" aria-label="Previous slide">&#8249;</button>
-        <button class="carousel-btn next" aria-label="Next slide">&#8250;</button>
+      <div class="hero-right">
+        <img src="assets/cs-ticket-tool/hero.jpg" alt="CS Ticket Tool Interface" width="2756" height="1801">
       </div>
-      <div class="carousel-dots"></div>
     </div>
-
-    <h2>User Flow Analysis</h2>
-    <p>Based on the ideas generated, I created a ML diagram mapped with the user workflow low-fidelity mockup. My researcher and I interviewed a dozen target users, and we mapped the feedback back to the diagram.</p>
-    <figure class="sketch-fig">
-      <img src="assets/cs-ticket-tool/user-flow.jpg" alt="User Flow Diagram">
-    </figure>
-
-    <h2>Wireframing</h2>
-    <figure class="sketch-fig">
-      <img src="assets/cs-ticket-tool/wireframing.jpg" alt="Wireframing Iterations">
-    </figure>
-
-    <h2>Final Design</h2>
-    <p>The final design showcasing the complete data lineage visualization with enhanced user experience and comprehensive data flow representation.</p>
-    <div class="carousel" data-carousel data-thumbs>
-      <div class="car-stage">
-        <div class="carousel-track">
-          <figure class="slide"><img src="assets/cs-ticket-tool/final-01.jpg" alt="Final Design 1"></figure>
-          <figure class="slide"><img src="assets/cs-ticket-tool/final-02.jpg" alt="Final Design 2"></figure>
-          <figure class="slide"><img src="assets/cs-ticket-tool/final-03.jpg" alt="Final Design 3"></figure>
-          <figure class="slide"><img src="assets/cs-ticket-tool/final-04.jpg" alt="Final Design 4"></figure>
-          <figure class="slide"><img src="assets/cs-ticket-tool/final-05.jpg" alt="Final Design 5"></figure>
-          <figure class="slide"><img src="assets/cs-ticket-tool/final-06.jpg" alt="Final Design 6"></figure>
-          <figure class="slide"><img src="assets/cs-ticket-tool/final-07.jpg" alt="Final Design 7"></figure>
-          <figure class="slide"><img src="assets/cs-ticket-tool/final-08.jpg" alt="Final Design 8"></figure>
-          <figure class="slide"><img src="assets/cs-ticket-tool/final-09.jpg" alt="Final Design 9"></figure>
-          <figure class="slide"><img src="assets/cs-ticket-tool/final-10.jpg" alt="Final Design 10"></figure>
-          <figure class="slide"><img src="assets/cs-ticket-tool/final-11.jpg" alt="Final Design 11"></figure>
-          <figure class="slide"><img src="assets/cs-ticket-tool/final-12.jpg" alt="Final Design 12"></figure>
-          <figure class="slide"><img src="assets/cs-ticket-tool/final-13.jpg" alt="Final Design 13"></figure>
-          <figure class="slide"><img src="assets/cs-ticket-tool/final-14.jpg" alt="Final Design 14"></figure>
-        </div>
-        <button class="carousel-btn prev" aria-label="Previous slide">&#8249;</button>
-        <button class="carousel-btn next" aria-label="Next slide">&#8250;</button>
-      </div>
-      <div class="carousel-thumbs"></div>
-    </div>
-
-    <div class="back-row"><a class="back-btn" href="uxui.html">← Back to all UX/UI projects</a></div>
   </section>
 
+  <div class="container"><div class="divider"></div></div>
+
+  <section class="container block" aria-labelledby="problem-h">
+    <div class="sec-head">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg>
+      <h2 id="problem-h">Design Problem</h2>
+    </div>
+    <div class="text-wrap mb8">
+      <p>How to increase CS ticket analysis efficiency and boost confidence of findings.</p>
+    </div>
+    <div class="problem-img"><img src="assets/cs-ticket-tool/design-problem.jpg" alt="Design Problem - CS Ticket Analysis" width="3194" height="1476" loading="lazy"></div>
+  </section>
+
+  <div class="container"><div class="divider"></div></div>
+
+  <section class="container block" aria-labelledby="process-h">
+    <div class="sec-head mb8">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="8" height="8" x="3" y="3" rx="2"/><path d="M7 11v4a2 2 0 0 0 2 2h4"/><rect width="8" height="8" x="13" y="13" rx="2"/></svg>
+      <h2 id="process-h">Design Process &amp; Stakeholders</h2>
+    </div>
+    <div class="carousel narrow" data-carousel="dots" role="region" aria-roledescription="carousel" aria-label="Design process and stakeholders slides">
+      <div class="car-stage">
+      <div class="car-viewport">
+        <div class="car-track">
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="1 of 2"><img src="assets/cs-ticket-tool/design-process.png" alt="Design Process" width="1600" height="824" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="2 of 2"><img src="assets/cs-ticket-tool/stakeholders.png" alt="Stakeholders" width="1600" height="824" loading="lazy"></div>
+        </div>
+      </div>
+      <button class="car-btn prev" type="button" aria-label="Previous slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+      <button class="car-btn next" type="button" aria-label="Next slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+      </div>
+      <div class="car-dots"></div>
+    </div>
+  </section>
+
+  <div class="container"><div class="divider"></div></div>
+
+  <section class="container block" aria-labelledby="flow-h">
+    <div class="sec-head">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z"/><path d="M15 5.764v15"/><path d="M9 3.236v15"/></svg>
+      <h2 id="flow-h">User Flow Analysis</h2>
+    </div>
+    <div class="text-wrap mb8">
+      <p>Based on the ideas generated, I created a ML diagram mapped with the user workflow low-fidelity mockup. My researcher and I interviewed a dozen target users, and we mapped the feedback back to the diagram.</p>
+    </div>
+    <div class="narrow-img"><img src="assets/cs-ticket-tool/user-flow.jpg" alt="User Flow Diagram" width="2082" height="1637" loading="lazy"></div>
+  </section>
+
+  <div class="container"><div class="divider"></div></div>
+
+  <section class="container block" aria-labelledby="wireframing-h">
+    <div class="sec-head">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
+      <h2 id="wireframing-h">Wireframing</h2>
+    </div>
+    <div class="narrow-img"><img src="assets/cs-ticket-tool/wireframing.jpg" alt="Wireframing Iterations" width="2000" height="691" loading="lazy"></div>
+  </section>
+
+  <div class="container"><div class="divider"></div></div>
+
+  <section class="container block" aria-labelledby="final-h">
+    <div class="sec-head">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+      <h2 id="final-h">Final Design</h2>
+    </div>
+    <div class="text-wrap mb8">
+      <p>The final design showcasing the complete data lineage visualization with enhanced user experience and comprehensive data flow representation.</p>
+    </div>
+    <div class="carousel w80 with-thumbs" data-carousel="thumbs" role="region" aria-roledescription="carousel" aria-label="Final design slides">
+      <div class="car-stage">
+      <div class="car-viewport">
+        <div class="car-track">
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="1 of 14"><img src="assets/cs-ticket-tool/final-01.jpg" alt="Final Design 1" width="2756" height="1801" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="2 of 14"><img src="assets/cs-ticket-tool/final-02.jpg" alt="Final Design 2" width="2756" height="1801" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="3 of 14"><img src="assets/cs-ticket-tool/final-03.jpg" alt="Final Design 3" width="2756" height="1801" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="4 of 14"><img src="assets/cs-ticket-tool/final-04.jpg" alt="Final Design 4" width="2756" height="1801" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="5 of 14"><img src="assets/cs-ticket-tool/final-05.jpg" alt="Final Design 5" width="2756" height="1801" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="6 of 14"><img src="assets/cs-ticket-tool/final-06.jpg" alt="Final Design 6" width="2756" height="1801" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="7 of 14"><img src="assets/cs-ticket-tool/final-07.jpg" alt="Final Design 7" width="2756" height="1801" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="8 of 14"><img src="assets/cs-ticket-tool/final-08.jpg" alt="Final Design 8" width="2756" height="1801" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="9 of 14"><img src="assets/cs-ticket-tool/final-09.jpg" alt="Final Design 9" width="2756" height="1801" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="10 of 14"><img src="assets/cs-ticket-tool/final-10.jpg" alt="Final Design 10" width="2756" height="1801" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="11 of 14"><img src="assets/cs-ticket-tool/hero.jpg" alt="Final Design 11" width="2756" height="1801" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="12 of 14"><img src="assets/cs-ticket-tool/final-12.jpg" alt="Final Design 12" width="2756" height="1801" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="13 of 14"><img src="assets/cs-ticket-tool/final-13.jpg" alt="Final Design 13" width="2756" height="1801" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="14 of 14"><img src="assets/cs-ticket-tool/final-14.jpg" alt="Final Design 14" width="2756" height="1801" loading="lazy"></div>
+        </div>
+      </div>
+      <button class="car-btn prev" type="button" aria-label="Previous slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+      <button class="car-btn next" type="button" aria-label="Next slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+      </div>
+      <div class="car-thumbs"></div>
+    </div>
+  </section>
+
+  <div class="container"><div class="divider"></div></div>
 </main>
 
-<footer class="site-footer"><p>&copy;2027 www.jolamux.com All Rights Reserved</p></footer>
+<footer class="site-footer">
+  <div class="container"><p>&copy;2027 www.jolamux.com All Rights Reserved</p></div>
+</footer>
 
-<button class="to-top" id="toTop" aria-label="Back to top">
-  <svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.3-2 5-2 5s3.7-.5 5-2c.7-.9.7-2.1-.1-3-.8-.8-2-.9-2.9 0z"/><path d="M12 15l-3-3a22 22 0 0 1 2-4A12.7 12.7 0 0 1 22 2c0 2.7-.8 7.5-6 11a22.4 22.4 0 0 1-4 2z"/><path d="M9 12 4.5 10.5C6 7 8.5 4.5 12 3.5L13.5 8M12 15l1.5 4.5c2-1.5 4.5-4 6-6.5"/></svg>
+<button class="to-top" id="toTop" type="button" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.3-2 5-2 5s3.7-.5 5-2c.7-.9.7-2.1-.1-3-.8-.8-2-.9-2.9 0z"/><path d="M12 15l-3-3a22 22 0 0 1 2-4A12.7 12.7 0 0 1 22 2c0 2.7-.8 7.5-6 11a22.4 22.4 0 0 1-4 2z"/><path d="M9 12 4.5 10.5C6 7 8.5 4.5 12 3.5L13.5 8M12 15l1.5 4.5c2-1.5 4.5-4 6-6.5"/></svg>
 </button>
-
 <script src="script.js"></script>
-<script>
-(function(){
-  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  document.getElementById('toTop').addEventListener('click', function(){
-    window.scrollTo({top: 0, behavior: reduced ? 'auto' : 'smooth'});
-  });
-})();
-</script>
 </body>
 </html>

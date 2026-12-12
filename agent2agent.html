@@ -1,150 +1,203 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<meta name="color-scheme" content="light" />
-<meta name="description" content="Jo Lam (Xu Lin) — UX/UI case study: AI agent to agent experience design for data extraction, automating data discovery, access, and extraction workflows." />
-<link rel="icon" href="data:," />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>AI Agent to Agent Experience Design for Data Extraction — Jo Lam Portfolio</title>
+<meta name="description" content="Jo Lam (Xu Lin) — UX/UI case study: AI agent to agent experience design for data extraction, automating data discovery, access, and extraction workflows.">
+<link rel="icon" href="assets/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;0,800;1,700;1,800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="pg-agent2agent">
 
 <header class="site-header">
-  <div class="header-inner">
-    <a class="logo" href="index.html" aria-label="JOLAMUX — home"><img src="assets/logo.png" alt="JOLAMUX" width="262" height="61"></a>
-    <nav class="main-nav" aria-label="Main">
-      <a href="index.html">Home</a><span class="sep" aria-hidden="true">|</span>
-      <a href="uxui.html" class="active" aria-current="page">UX/UI</a><span class="sep" aria-hidden="true">|</span>
-      <a href="ar.html">AR</a><span class="sep" aria-hidden="true">|</span>
-      <a href="infographics.html">Infographics</a><span class="sep" aria-hidden="true">|</span>
-      <a href="about.html">About</a>
-    </nav>
-  </div>
+  <a class="logo" href="index.html" aria-label="JOLAMUX — back to homepage"><img src="assets/logo.png" alt="JOLAMUX" width="262" height="61"></a>
+  <nav class="main-nav" aria-label="Main" id="mainNav">
+    <span class="nav-item"><a href="index.html" data-nav="0">Home</a></span>
+    <span class="nav-item"><span class="sep" aria-hidden="true">|</span><a href="uxui.html" data-nav="1" aria-current="page">UX/UI</a></span>
+    <span class="nav-item"><span class="sep" aria-hidden="true">|</span><a href="ar.html" data-nav="2">AR</a></span>
+    <span class="nav-item"><span class="sep" aria-hidden="true">|</span><a href="infographics.html" data-nav="3">Infographics</a></span>
+    <span class="nav-item"><span class="sep" aria-hidden="true">|</span><a href="about.html" data-nav="4">About</a></span>
+    <span class="nav-indicator" id="navIndicator" aria-hidden="true"></span>
+  </nav>
 </header>
 
-<main class="wrap">
+<main>
+  <div class="container crumb-wrap">
+    <nav class="crumb" aria-label="Breadcrumb">
+      <a href="index.html">Home</a>
+      <span aria-hidden="true">/</span>
+      <a href="uxui.html">UX/UI</a>
+      <span aria-hidden="true">/</span>
+      <span aria-current="page">AI Agent to Agent</span>
+    </nav>
+  </div>
 
-  <section class="detail" aria-labelledby="p1-h">
-    <p class="crumb"><a href="index.html">Home</a> / <a href="uxui.html">UX/UI</a> / <b>AI Agent to Agent</b></p>
-
-    <div class="detail-hero">
-      <div>
-        <img class="proj-logo" src="assets/agent2agent/robots.png" alt="AI Data Agent to Agent Experience Design Logo">
-        <h1 id="p1-h" tabindex="-1">AI Agent to Agent Experience Design for Data Extraction</h1>
-        <p class="lede">Designing seamless agent-to-agent collaboration to automate data discovery, access, and extraction workflows — enabling intelligent, personalized ad campaign creation tailored to each advertiser's business goals and data ecosystem.</p>
+  <section class="container hero" aria-labelledby="page-title">
+    <div class="hero-flex">
+      <div class="hero-left">
+        <div class="hero-logo"><img src="assets/a2a-logo.png" alt="AI Data Agent to Agent Experience Design Logo"></div>
+        <h1 id="page-title">AI Agent to Agent Experience Design for Data Extraction</h1>
+        <p>Designing seamless agent-to-agent collaboration to automate data discovery, access, and extraction workflows — enabling intelligent, personalized ad campaign creation tailored to each advertiser's business goals and data ecosystem.</p>
       </div>
-      <figure class="proj-art">
+      <div class="hero-right">
         <img src="assets/agent2agent/hero.png" alt="AI Agent to Agent Experience Design Interface">
-      </figure>
-    </div>
-
-    <h2>Personas &amp; Design Challenges</h2>
-    <p>Our personas: Advertisers, Data Analysts, and Product Marketers. Advertisers seek intuitive tools for ad campaign creation. Data Analysts handle data integration, curation and compliance. Product Marketers optimize campaigns based on performance data.</p>
-    <p>User Pain Points:</p>
-    <ul>
-      <li><strong>Data Integration Complexity</strong> — Multiple data sources and complex data processes.</li>
-      <li><strong>Lack of Transparency</strong> — Unclear data lineage and governance.</li>
-      <li><strong>Limited Automation</strong> — Manual processes for data discovery and management.</li>
-    </ul>
-    <figure class="sketch-fig sketch-fig-full">
-      <img src="assets/agent2agent/personas.png" alt="Personas and Design Challenges">
-    </figure>
-
-    <h2>Journey Map</h2>
-    <figure class="sketch-fig sketch-fig-full">
-      <img src="assets/agent2agent/journey.png" alt="Journey Map">
-    </figure>
-
-    <h2>Design opportunity: agent to agent communication experience</h2>
-    <figure class="sketch-fig sketch-fig-sm">
-      <img src="assets/agent2agent/robots.png" alt="AI-Powered Automated Data Management">
-    </figure>
-
-    <h2>AI-Native Design Process</h2>
-    <p>AI-Native Design Process: 1. Data Discovery &nbsp;2. AI Evaluation &nbsp;3. Prototype &nbsp;4. Pilot Launch &nbsp;5. Validation</p>
-    <div class="carousel" data-carousel data-dots>
-      <div class="car-stage">
-        <div class="carousel-track">
-          <figure class="slide"><img src="assets/agent2agent/process-1.png" alt="AI-Native Design Process 1"></figure>
-          <figure class="slide"><img src="assets/agent2agent/process-2.png" alt="AI-Native Design Process 2"></figure>
-        </div>
-        <button class="carousel-btn prev" aria-label="Previous slide">&#8249;</button>
-        <button class="carousel-btn next" aria-label="Next slide">&#8250;</button>
       </div>
-      <div class="carousel-dots"></div>
     </div>
+  </section>
 
-    <h2>AI-Assisted Rapid Prototyping for Ideation</h2>
-    <p>I leveraged AI tools to generate initial ideas quickly, producing low-fidelity mockups to explore different design directions and validate concepts before refining them into high-fidelity prototypes.</p>
-    <figure class="sketch-fig">
-      <img src="assets/agent2agent/ideation.png" alt="AI-Assisted Rapid Prototyping for Ideation">
-    </figure>
+  <div class="container"><div class="divider"></div></div>
 
-    <h2>Final Design</h2>
-    <p>The final design showcases automated data management through the Signals Helper, Event Setup Tool, and Management Modal — providing intuitive interfaces that streamline the entire data lifecycle from discovery to governance.</p>
-    <div class="carousel" data-carousel data-dots data-thumbs>
+  <section class="container block" aria-labelledby="personas-h">
+    <div class="sec-head">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+      <h2 id="personas-h">Personas &amp; Design Challenges</h2>
+    </div>
+    <div class="text-wrap">
+      <p>Our personas: Advertisers, Data Analysts, and Product Marketers. Advertisers seek intuitive tools for ad campaign creation. Data Analysts handle data integration, curation and compliance. Product Marketers optimize campaigns based on performance data.</p>
+      <p>User Pain Points:</p>
+      <ul>
+        <li><strong>Data Integration Complexity</strong> — Multiple data sources and complex data processes.</li>
+        <li><strong>Lack of Transparency</strong> — Unclear data lineage and governance.</li>
+        <li><strong>Limited Automation</strong> — Manual processes for data discovery and management.</li>
+      </ul>
+    </div>
+    <div class="single-img full"><img src="assets/agent2agent/personas.png" alt="Personas and Design Challenges" loading="lazy"></div>
+  </section>
+
+  <div class="container"><div class="divider"></div></div>
+
+  <section class="container block" aria-labelledby="journey-h">
+    <div class="sec-head">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z"/><path d="M15 5.764v15"/><path d="M9 3.236v15"/></svg>
+      <h2 id="journey-h">Journey Map</h2>
+    </div>
+    <div class="single-img full"><img src="assets/agent2agent/journey.png" alt="Journey Map" loading="lazy"></div>
+  </section>
+
+  <div class="container"><div class="divider"></div></div>
+
+  <section class="container block" aria-labelledby="design-opportunity-h">
+    <div class="sec-head">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/></svg>
+      <h2 id="design-opportunity-h">Design opportunity: agent to agent communication experience</h2>
+    </div>
+    <div class="single-img automated-img"><img src="assets/a2a-logo.png" alt="Design opportunity: agent to agent communication experience" loading="lazy"></div>
+  </section>
+
+  <div class="container"><div class="divider"></div></div>
+
+  <section class="container block" aria-labelledby="process-h">
+    <div class="sec-head">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="8" height="8" x="3" y="3" rx="2"/><path d="M7 11v4a2 2 0 0 0 2 2h4"/><rect width="8" height="8" x="13" y="13" rx="2"/></svg>
+      <h2 id="process-h">AI-Native Design Process</h2>
+    </div>
+    <div class="text-wrap">
+      <p>AI-Native Design Process: 1. Data Discovery &nbsp;2. AI Evaluation &nbsp;3. Prototype &nbsp;4. Pilot Launch &nbsp;5. Validation</p>
+    </div>
+    <div class="carousel" data-carousel="dots" data-clickable role="region" aria-roledescription="carousel" aria-label="AI-native design process slides">
       <div class="car-stage">
-        <div class="carousel-track">
-          <figure class="slide"><img src="assets/agent2agent/final-01.png" alt="Final Design 1"></figure>
-          <figure class="slide"><img src="assets/agent2agent/final-02.png" alt="Final Design 2"></figure>
-          <figure class="slide"><img src="assets/agent2agent/final-03.png" alt="Final Design 3"></figure>
-          <figure class="slide"><img src="assets/agent2agent/final-04.png" alt="Final Design 4"></figure>
-          <figure class="slide"><img src="assets/agent2agent/final-05.png" alt="Final Design 5"></figure>
-          <figure class="slide"><img src="assets/agent2agent/final-06.png" alt="Final Design 6"></figure>
-          <figure class="slide"><img src="assets/agent2agent/final-07.png" alt="Final Design 7"></figure>
-          <figure class="slide"><img src="assets/agent2agent/final-08.png" alt="Final Design 8"></figure>
-          <figure class="slide"><img src="assets/agent2agent/final-09.png" alt="Final Design 9"></figure>
-          <figure class="slide"><img src="assets/agent2agent/final-10.png" alt="Final Design 10"></figure>
-          <figure class="slide"><img src="assets/agent2agent/final-11.png" alt="Final Design 11"></figure>
-          <figure class="slide"><img src="assets/agent2agent/final-12.png" alt="Final Design 12"></figure>
-          <figure class="slide"><img src="assets/agent2agent/final-13.png" alt="Final Design 13"></figure>
-          <figure class="slide"><img src="assets/agent2agent/final-14.png" alt="Final Design 14"></figure>
-          <figure class="slide"><img src="assets/agent2agent/final-15.png" alt="Final Design 15"></figure>
-          <figure class="slide"><img src="assets/agent2agent/final-16.png" alt="Final Design 16"></figure>
-          <figure class="slide"><img src="assets/agent2agent/final-17.png" alt="Final Design 17"></figure>
-          <figure class="slide"><img src="assets/agent2agent/final-18.png" alt="Final Design 18"></figure>
-          <figure class="slide"><img src="assets/agent2agent/final-19.png" alt="Final Design 19"></figure>
-          <figure class="slide"><img src="assets/agent2agent/final-20.png" alt="Final Design 20"></figure>
-          <figure class="slide"><img src="assets/agent2agent/final-21.png" alt="Final Design 21"></figure>
+      <div class="car-viewport">
+        <div class="car-track">
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="1 of 2"><img src="assets/agent2agent/process-1.png" alt="AI-Native Design Process 1" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="2 of 2"><img src="assets/agent2agent/process-2.png" alt="AI-Native Design Process 2" loading="lazy"></div>
         </div>
-        <button class="carousel-btn prev" aria-label="Previous slide">&#8249;</button>
-        <button class="carousel-btn next" aria-label="Next slide">&#8250;</button>
+      </div>
+      <button class="car-btn prev" type="button" aria-label="Previous slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+      <button class="car-btn next" type="button" aria-label="Next slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+      </div>
+      <div class="car-dots"></div>
+    </div>
+  </section>
+
+  <div class="container"><div class="divider"></div></div>
+
+  <section class="container block" aria-labelledby="ideation-h">
+    <div class="sec-head">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622L7 20.657a2 2 0 0 0 .83-.5z"/><path d="m15 5 4 4"/></svg>
+      <h2 id="ideation-h">AI-Assisted Rapid Prototyping for Ideation</h2>
+    </div>
+    <div class="text-wrap">
+      <p>I leveraged AI tools to generate initial ideas quickly, producing low-fidelity mockups to explore different design directions and validate concepts before refining them into high-fidelity prototypes.</p>
+    </div>
+    <div class="single-img"><img src="assets/agent2agent/ideation.png" alt="AI-Assisted Rapid Prototyping for Ideation" loading="lazy"></div>
+  </section>
+
+  <div class="container"><div class="divider"></div></div>
+
+  <section class="container block" aria-labelledby="final-h">
+    <div class="sec-head">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+      <h2 id="final-h">Final Design</h2>
+    </div>
+    <div class="text-wrap">
+      <p>The final design showcases automated data management through the Signals Helper, Event Setup Tool, and Management Modal — providing intuitive interfaces that streamline the entire data lifecycle from discovery to governance.</p>
+    </div>
+    <div class="carousel" data-carousel="both" role="region" aria-roledescription="carousel" aria-label="Final design slides">
+      <div class="car-stage">
+      <div class="car-viewport">
+        <div class="car-track">
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="1 of 21"><img src="assets/agent2agent/hero.png" alt="Final Design 1" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="2 of 21"><img src="assets/agent2agent/final-02.png" alt="Final Design 2" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="3 of 21"><img src="assets/agent2agent/final-03.png" alt="Final Design 3" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="4 of 21"><img src="assets/agent2agent/final-04.png" alt="Final Design 4" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="5 of 21"><img src="assets/agent2agent/final-05.png" alt="Final Design 5" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="6 of 21"><img src="assets/agent2agent/final-06.png" alt="Final Design 6" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="7 of 21"><img src="assets/agent2agent/final-07.png" alt="Final Design 7" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="8 of 21"><img src="assets/agent2agent/final-08.png" alt="Final Design 8" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="9 of 21"><img src="assets/agent2agent/final-09.png" alt="Final Design 9" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="10 of 21"><img src="assets/agent2agent/final-10.png" alt="Final Design 10" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="11 of 21"><img src="assets/agent2agent/final-11.png" alt="Final Design 11" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="12 of 21"><img src="assets/agent2agent/final-12.png" alt="Final Design 12" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="13 of 21"><img src="assets/agent2agent/final-13.png" alt="Final Design 13" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="14 of 21"><img src="assets/agent2agent/final-14.png" alt="Final Design 14" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="15 of 21"><img src="assets/agent2agent/final-15.png" alt="Final Design 15" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="16 of 21"><img src="assets/agent2agent/final-16.png" alt="Final Design 16" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="17 of 21"><img src="assets/agent2agent/final-17.png" alt="Final Design 17" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="18 of 21"><img src="assets/agent2agent/final-18.png" alt="Final Design 18" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="19 of 21"><img src="assets/agent2agent/final-19.png" alt="Final Design 19" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="20 of 21"><img src="assets/agent2agent/final-20.png" alt="Final Design 20" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="21 of 21"><img src="assets/agent2agent/final-21.png" alt="Final Design 21" loading="lazy"></div>
+        </div>
+      </div>
+      <button class="car-btn prev" type="button" aria-label="Previous slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+      <button class="car-btn next" type="button" aria-label="Next slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
       </div>
       <div class="car-count" aria-live="polite">1 / 21</div>
-      <div class="carousel-dots"></div>
-      <div class="carousel-thumbs"></div>
+      <div class="car-dots"></div>
+      <div class="car-thumbs"></div>
     </div>
+  </section>
 
-    <h2>Final Video Demo</h2>
-    <p>Watch the demo to see the AI-native experience in action.</p>
-    <div class="video-embed">
-      <iframe referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/DD_az_Oz8Fo" title="Agent2Agent Experience Design" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+  <div class="container"><div class="divider"></div></div>
+
+  <section class="container block" aria-labelledby="video-h">
+    <div class="sec-head">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 10 6-3v10l-6-3"/><rect width="14" height="12" x="2" y="6" rx="2"/></svg>
+      <h2 id="video-h">Final Video Demo</h2>
     </div>
-      <p class="watch-yt"><a href="https://www.youtube.com/watch?v=DD_az_Oz8Fo" target="_blank" rel="noopener">Watch on YouTube</a></p>
-
+    <div class="text-wrap">
+      <p>Watch the demo to see the AI-native experience in action.</p>
+    </div>
+    <div class="video-wrap">
+      <div class="video-frame"><iframe src="https://www.youtube.com/embed/DD_az_Oz8Fo" title="Agent2Agent Experience Design" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+      <p class="video-fallback"><a href="https://www.youtube.com/watch?v=DD_az_Oz8Fo" target="_blank" rel="noopener">Watch on YouTube</a></p>
+    </div>
   </section>
 
 </main>
 
-<footer>©2027 www.jolamux.com All Rights Reserved</footer>
+<footer class="site-footer">
+  <div class="container"><p>&copy;2027 www.jolamux.com All Rights Reserved</p></div>
+</footer>
 
-<button class="to-top" id="toTop" aria-label="Back to top">
-  <svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.3-2 5-2 5s3.7-.5 5-2c.7-.9.7-2.1-.1-3-.8-.8-2-.9-2.9 0z"/><path d="M12 15l-3-3a22 22 0 0 1 2-4A12.7 12.7 0 0 1 22 2c0 2.7-.8 7.5-6 11a22.4 22.4 0 0 1-4 2z"/><path d="M9 12 4.5 10.5C6 7 8.5 4.5 12 3.5L13.5 8M12 15l1.5 4.5c2-1.5 4.5-4 6-6.5"/></svg>
+<button class="to-top" id="toTop" type="button" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.3-2 5-2 5s3.7-.5 5-2c.7-.9.7-2.1-.1-3-.8-.8-2-.9-2.9 0z"/><path d="M12 15l-3-3a22 22 0 0 1 2-4A12.7 12.7 0 0 1 22 2c0 2.7-.8 7.5-6 11a22.4 22.4 0 0 1-4 2z"/><path d="M9 12 4.5 10.5C6 7 8.5 4.5 12 3.5L13.5 8M12 15l1.5 4.5c2-1.5 4.5-4 6-6.5"/></svg>
 </button>
-
 <script src="script.js"></script>
-<script>
-(function(){
-  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  document.getElementById('toTop').addEventListener('click', function(){
-    window.scrollTo({top: 0, behavior: reduced ? 'auto' : 'smooth'});
-  });
-})();
-</script>
 </body>
 </html>
