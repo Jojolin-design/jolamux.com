@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<meta name="description" content="Foodie AR Recipe Game — augmented reality case study by Jo Lam: a proof-of-concept AR dining experience and location based check-in game." />
+<link rel="icon" href="data:," />
+<title>Foodie AR Recipe Game — Jo Lam Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;0,800;1,700;1,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="index.html" aria-label="JOLAMUX — home"><img src="assets/logo.png" alt="JOLAMUX" width="262" height="61"></a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="index.html">Home</a><span class="sep" aria-hidden="true">|</span>
+      <a href="uxui.html">UX/UI</a><span class="sep" aria-hidden="true">|</span>
+      <a href="ar.html" class="active" aria-current="page">AR</a><span class="sep" aria-hidden="true">|</span>
+      <a href="infographics.html">Infographics</a><span class="sep" aria-hidden="true">|</span>
+      <a href="about.html">About</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="detail" aria-labelledby="foodie-h">
+    <div class="back-row"><a class="back-btn" href="ar.html">← Back to all AR projects</a></div>
+    <p class="crumb"><a href="ar.html">AR</a> &gt; <b>Foodie AR Recipe Game</b></p>
+
+    <div class="detail-hero">
+      <div>
+        <img class="proj-logo" src="assets/ar4-logo.png" alt="Foodie AR Recipe Game Logo">
+        <h1 id="foodie-h" tabindex="-1">Foodie AR Recipe Game</h1>
+        <p class="lede">Foodie AR is a proof-of-concept augmented reality dining experience and location based check-in game. It applies gamification to encourage players to visit different restaurants around the world and collect their unique recipes and food models.</p>
+      </div>
+      <figure class="proj-art">
+        <img src="assets/ar4-hero.jpg" alt="Foodie AR Recipe Game Interface">
+      </figure>
+    </div>
+
+    <h2>Demo Video</h2>
+    <div class="video-embed">
+      <iframe referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/Ftzjp4C4os4" title="Foodie AR Recipe Game Demo Video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+      <p class="watch-yt"><a href="https://www.youtube.com/watch?v=Ftzjp4C4os4" target="_blank" rel="noopener">Watch on YouTube</a></p>
+
+    <h2>Ideation Sketching</h2>
+    <p>For 3D UI and 3D environment related design, sketching is the most important method to visualize abstract concepts and ideas about a future product. Therefore, I spent a lot of time sketching different product usage scenarios.</p>
+    <div class="carousel" data-carousel data-thumbs>
+      <div class="car-stage">
+        <div class="carousel-track">
+          <figure class="slide"><img src="assets/foodie-ar-recipe-game/sketch-1.jpg" alt="Foodie AR Ideation Sketch 1 - Master Request Ideation"></figure>
+          <figure class="slide"><img src="assets/foodie-ar-recipe-game/sketch-2.jpg" alt="Foodie AR Ideation Sketch 2 - Master Request Ideation"></figure>
+          <figure class="slide"><img src="assets/foodie-ar-recipe-game/sketch-3.jpg" alt="Foodie AR Ideation Sketch 3 - Interactive Restaurant Menu"></figure>
+          <figure class="slide"><img src="assets/foodie-ar-recipe-game/sketch-4.jpg" alt="Foodie AR Ideation Sketch 4 - Interactive Restaurant Menu"></figure>
+          <figure class="slide"><img src="assets/foodie-ar-recipe-game/sketch-5.jpg" alt="Foodie AR Ideation Sketch 5 - Interactive Restaurant Menu"></figure>
+          <figure class="slide"><img src="assets/foodie-ar-recipe-game/sketch-6.jpg" alt="Foodie AR Ideation Sketch 6 - Interactive Restaurant Menu"></figure>
+          <figure class="slide"><img src="assets/foodie-ar-recipe-game/sketch-7.jpg" alt="Foodie AR Ideation Sketch 7 - Interactive Restaurant Menu"></figure>
+          <figure class="slide"><img src="assets/foodie-ar-recipe-game/sketch-8.jpg" alt="Foodie AR Ideation Sketch 8 - Interactive Restaurant Menu"></figure>
+          <figure class="slide"><img src="assets/foodie-ar-recipe-game/sketch-9.jpg" alt="Foodie AR Ideation Sketch 9 - Interactive Restaurant Menu"></figure>
+        </div>
+        <button class="carousel-btn prev" aria-label="Previous slide">&#8249;</button>
+        <button class="carousel-btn next" aria-label="Next slide">&#8250;</button>
+      </div>
+      <div class="carousel-thumbs"></div>
+    </div>
+
+    <h2>3D UI Modeling</h2>
+    <p>As a GUI designer, 3D interface is a brand new domain for me. The design challenge was how to translate GUI elements and interactions in 3D space.</p>
+    <figure class="sketch-fig">
+      <img src="assets/foodie-ar-recipe-game/ui-modeling.jpg" alt="3D UI Modeling - Translating GUI Elements to 3D Space">
+    </figure>
+    <div class="principles">
+      <div class="principle"><img src="assets/foodie-ar-recipe-game/ui-card-1.jpg" alt="3D UI Model - Restaurant Scene with Interactive Menu"><p>Interactive Restaurant Menu in 3D Space</p></div>
+      <div class="principle"><img src="assets/foodie-ar-recipe-game/ui-card-2.jpg" alt="3D UI Model - Food Item with AR Overlay"><p>AR Food Visualization Elements</p></div>
+      <div class="principle"><img src="assets/foodie-ar-recipe-game/ui-card-3.jpg" alt="3D UI Model - Cooking Step Instructions"><p>Step-by-Step Recipe Interface</p></div>
+    </div>
+
+    <h2>3D Food Modeling</h2>
+    <p>Modeling 3D food was relatively straightforward, comparing to the 3D UI design. How to scale up this manual and time-consuming process is the real question.</p>
+    <figure class="sketch-fig">
+      <img src="assets/foodie-ar-recipe-game/food-modeling.jpg" alt="3D Food Modeling - Sushi Boat with Various Food Items">
+    </figure>
+    <div class="principles">
+      <div class="principle"><img src="assets/foodie-ar-recipe-game/food-card-1.png" alt="3D Food Model - Ramen Bowl"><p>Detailed Ramen Bowl 3D Model</p></div>
+      <div class="principle"><img src="assets/foodie-ar-recipe-game/food-card-2.png" alt="3D Food Model - Pizza in Box"><p>Pizza 3D Model with Packaging</p></div>
+    </div>
+
+    <h2>AR Implementation</h2>
+    <p>I also prepared the AR implementation part by using an AR platform service, which enabled me to upload the 3D models and match with the 2D trackers.</p>
+    <figure class="sketch-fig">
+      <img src="assets/foodie-ar-recipe-game/ar-implementation.png" alt="AR Implementation - Augment AR Platform with 3D Model and 2D Tracker">
+    </figure>
+    <div class="principles">
+      <div class="principle"><img src="assets/foodie-ar-recipe-game/ar-demo-1.jpg" alt="AR Demo 1 - Foodie AR in Action"></div>
+      <div class="principle"><img src="assets/foodie-ar-recipe-game/ar-demo-2.jpg" alt="AR Demo 2 - Interactive Food Experience"></div>
+      <div class="principle"><img src="assets/foodie-ar-recipe-game/ar-demo-3.jpg" alt="AR Demo 3 - AR Recipe Visualization"></div>
+    </div>
+
+    <h2>Final Outcome</h2>
+    <p>The Foodie AR prototype successfully demonstrated the potential of augmented reality in enhancing food discovery and culinary education. User testing showed high engagement with the AR recipe features and positive feedback on the gamification elements.</p>
+    <div class="carousel" data-carousel data-thumbs>
+      <div class="car-stage">
+        <div class="carousel-track">
+          <figure class="slide"><img src="assets/ar4-hero.jpg" alt="Foodie AR Final Demo - Multiple 3D Food Items"></figure>
+          <figure class="slide"><img src="assets/foodie-ar-recipe-game/final-02.jpg" alt="Foodie AR Final Demo - Garlic Pork Ramen with Ratings"></figure>
+          <figure class="slide"><img src="assets/foodie-ar-recipe-game/final-03.jpg" alt="Foodie AR Final Demo - Restaurant Experience"></figure>
+          <figure class="slide"><img src="assets/foodie-ar-recipe-game/final-04.jpg" alt="Foodie AR Final Demo - Interactive Food Menu"></figure>
+          <figure class="slide"><img src="assets/foodie-ar-recipe-game/final-05.jpg" alt="Foodie AR Final Demo - AR Food Visualization"></figure>
+          <figure class="slide"><img src="assets/foodie-ar-recipe-game/final-06.jpg" alt="Foodie AR Final Demo - Gamified Achievement System"></figure>
+          <figure class="slide"><img src="assets/foodie-ar-recipe-game/final-07.jpg" alt="Foodie AR Final Demo - AR Food Visualization"></figure>
+          <figure class="slide"><img src="assets/foodie-ar-recipe-game/final-08.jpg" alt="Foodie AR Final Demo - AR Food Visualization"></figure>
+          <figure class="slide"><img src="assets/foodie-ar-recipe-game/final-09.jpg" alt="Foodie AR Final Demo - AR Food Visualization"></figure>
+          <figure class="slide"><img src="assets/foodie-ar-recipe-game/final-10.jpg" alt="Foodie AR Final Demo - AR Food Visualization"></figure>
+          <figure class="slide"><img src="assets/foodie-ar-recipe-game/final-11.jpg" alt="Foodie AR Final Demo - AR Food Visualization"></figure>
+          <figure class="slide"><img src="assets/foodie-ar-recipe-game/final-12.jpg" alt="Foodie AR Final Demo - AR Food Visualization"></figure>
+          <figure class="slide"><img src="assets/foodie-ar-recipe-game/final-13.jpg" alt="Foodie AR Final Demo - AR Food Visualization"></figure>
+          <figure class="slide"><img src="assets/foodie-ar-recipe-game/final-14.jpg" alt="Foodie AR Final Demo - AR Food Visualization"></figure>
+          <figure class="slide"><img src="assets/foodie-ar-recipe-game/final-15.jpg" alt="Foodie AR Final Demo - AR Food Visualization"></figure>
+          <figure class="slide"><img src="assets/foodie-ar-recipe-game/final-16.jpg" alt="Foodie AR Final Demo - AR Food Visualization"></figure>
+          <figure class="slide"><img src="assets/foodie-ar-recipe-game/final-17.jpg" alt="Foodie AR Final Demo - AR Food Visualization"></figure>
+        </div>
+        <button class="carousel-btn prev" aria-label="Previous slide">&#8249;</button>
+        <button class="carousel-btn next" aria-label="Next slide">&#8250;</button>
+      </div>
+      <div class="carousel-thumbs"></div>
+    </div>
+
+    <div class="back-row"><a class="back-btn" href="ar.html">← Back to all AR projects</a></div>
+  </section>
+
+</main>
+
+<footer>©2027 www.jolamux.com All Rights Reserved</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.3-2 5-2 5s3.7-.5 5-2c.7-.9.7-2.1-.1-3-.8-.8-2-.9-2.9 0z"/><path d="M12 15l-3-3a22 22 0 0 1 2-4A12.7 12.7 0 0 1 22 2c0 2.7-.8 7.5-6 11a22.4 22.4 0 0 1-4 2z"/><path d="M9 12 4.5 10.5C6 7 8.5 4.5 12 3.5L13.5 8M12 15l1.5 4.5c2-1.5 4.5-4 6-6.5"/></svg>
+</button>
+
+<script src="script.js"></script>
+<script>
+(function(){
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.getElementById('toTop').addEventListener('click', function(){
+    window.scrollTo({top: 0, behavior: reduced ? 'auto' : 'smooth'});
+  });
+})();
+</script>
+</body>
+</html>

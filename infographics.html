@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<meta name="description" content="Jo Lam (Xu Lin) — Infographics and graphic design gallery: data visualization infographics, AI agent explainers, t-shirt, sticker and illustration design. Click any piece to view it full screen." />
+<link rel="icon" href="data:," />
+<title>Infographics — Jo Lam Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;0,800;1,700;1,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+  /* Infographics page additions (gallery matches the live site:
+     centred 32px heading, 4-column grid, 4:3 cropped thumbnails) */
+  .gallery { padding: 50px 0; }
+  .gallery h1 { font-size: 32px; font-weight: 400; color: #111827; text-align: center; margin: 0 0 48px; }
+  .gallery-grid { display: grid; grid-template-columns: 1fr; gap: 32px; }
+  @media (min-width: 768px) { .gallery-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (min-width: 1024px) { .gallery-grid { grid-template-columns: repeat(4, 1fr); } }
+  .tile { display: block; width: 100%; background: none; border: none; padding: 0; margin: 0; font: inherit; cursor: pointer; text-align: center; }
+  .tile .thumb { display: block; overflow: hidden; border-radius: 8px; border: 1px solid #e5e7eb; aspect-ratio: 4/3; transition: box-shadow 0.3s ease, border-color 0.3s ease; }
+  .tile .thumb img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.3s ease; }
+  .tile:hover .thumb, .tile:focus-visible .thumb { box-shadow: 0 10px 15px -3px rgba(0,0,0,.1), 0 4px 6px -4px rgba(0,0,0,.1); border-color: #1C335F; }
+  .tile:hover .thumb img { transform: scale(1.05); }
+  .tile .t { display: block; margin-top: 16px; color: #374151; font-size: 16px; }
+  .divider { border-top: 2px dashed #d1d5db; margin: 0 0 50px; }
+  .gallery.last { padding-top: 0; }
+  .lightbox { position: fixed; inset: 0; background: rgba(0,0,0,.75); z-index: 100; display: flex; align-items: center; justify-content: center; padding: 16px; }
+  .lightbox[hidden] { display: none; }
+  .lb-stage { position: relative; max-width: 1280px; max-height: 100%; }
+  .lb-stage img { max-width: 100%; max-height: 90vh; object-fit: contain; margin: 0 auto; }
+  .lb-close { position: absolute; top: -52px; right: 0; width: 44px; height: 44px; background: none; border: none; color: #fff; cursor: pointer; display: flex; align-items: center; justify-content: center; padding: 0; }
+  .lb-close:hover { color: #d1d5db; }
+  .lb-close svg { width: 32px; height: 32px; }
+  body.lb-open { overflow: hidden; }
+  .to-top { position: fixed; right: 18px; bottom: 18px; width: 48px; height: 48px; border-radius: 10px; border: 1px solid #d9dfe6; background: #fff; color: #1b365d; cursor: pointer; box-shadow: 0 1px 3px rgba(27,54,93,.08), 0 8px 24px rgba(27,54,93,.06); display: flex; align-items: center; justify-content: center; z-index: 40; }
+  .to-top svg { width: 24px; height: 24px; stroke: currentColor; }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="index.html" aria-label="JOLAMUX — home"><img src="assets/logo.png" alt="JOLAMUX" width="262" height="61"></a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="index.html">Home</a><span class="sep" aria-hidden="true">|</span>
+      <a href="uxui.html">UX/UI</a><span class="sep" aria-hidden="true">|</span>
+      <a href="ar.html">AR</a><span class="sep" aria-hidden="true">|</span>
+      <a href="infographics.html" class="active" aria-current="page">Infographics</a><span class="sep" aria-hidden="true">|</span>
+      <a href="about.html">About</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="gallery" aria-labelledby="info-h">
+    <h1 id="info-h">Infographics</h1>
+    <div class="gallery-grid">
+      <button class="tile" type="button" data-full="assets/infographics/info-01.png" data-title="MCP, Multi Agents and Skills">
+        <span class="thumb"><img src="assets/infographics/thumbs/info-01-thumb.jpg" alt="MCP, Multi Agents and Skills" width="1539" height="2752" decoding="async"></span>
+        <span class="t">MCP, Multi Agents and Skills</span>
+      </button>
+      <button class="tile" type="button" data-full="assets/infographics/info-02.png" data-title="Agents and Skills">
+        <span class="thumb"><img src="assets/infographics/thumbs/info-02-thumb.jpg" alt="Agents and Skills" width="1536" height="2754" decoding="async"></span>
+        <span class="t">Agents and Skills</span>
+      </button>
+      <button class="tile" type="button" data-full="assets/infographics/info-03.png" data-title="MCP, Agent and Skills">
+        <span class="thumb"><img src="assets/infographics/thumbs/info-03-thumb.jpg" alt="MCP, Agent and Skills" width="1538" height="2754" decoding="async"></span>
+        <span class="t">MCP, Agent and Skills</span>
+      </button>
+      <button class="tile" type="button" data-full="assets/infographics/info-04.jpg" data-title="The 2028 Global Intelligence Crisis">
+        <span class="thumb"><img src="assets/infographics/thumbs/info-04-thumb.jpg" alt="The 2028 Global Intelligence Crisis" width="1544" height="8102" decoding="async"></span>
+        <span class="t">The 2028 Global Intelligence Crisis</span>
+      </button>
+      <button class="tile" type="button" data-full="assets/infographics/info-05.png" data-title="AI Agents Comparison">
+        <span class="thumb"><img src="assets/infographics/thumbs/info-05-thumb.jpg" alt="AI Agents Comparison" width="6690" height="11856" decoding="async"></span>
+        <span class="t">AI Agents Comparison</span>
+      </button>
+      <button class="tile" type="button" data-full="assets/infographics/info-06.jpg" data-title="Team Performance Dashboard">
+        <span class="thumb"><img src="assets/infographics/thumbs/info-06-thumb.jpg" alt="Team Performance Dashboard" width="1440" height="810" decoding="async"></span>
+        <span class="t">Team Performance Dashboard</span>
+      </button>
+      <button class="tile" type="button" data-full="assets/infographics/info-07.jpg" data-title="Data Visualization Taxonomy">
+        <span class="thumb"><img src="assets/infographics/thumbs/info-07-thumb.jpg" alt="Data Visualization Taxonomy" width="1440" height="900" decoding="async"></span>
+        <span class="t">Data Visualization Taxonomy</span>
+      </button>
+      <button class="tile" type="button" data-full="assets/infographics/info-08.jpg" data-title="Data Fields &amp; Recipes">
+        <span class="thumb"><img src="assets/infographics/thumbs/info-08-thumb.jpg" alt="Data Fields &amp; Recipes" width="1441" height="909" decoding="async"></span>
+        <span class="t">Data Fields &amp; Recipes</span>
+      </button>
+      <button class="tile" type="button" data-full="assets/infographics/info-09.jpg" data-title="Data Visualization Recipe Cards">
+        <span class="thumb"><img src="assets/infographics/thumbs/info-09-thumb.jpg" alt="Data Visualization Recipe Cards" width="1024" height="1552" decoding="async"></span>
+        <span class="t">Data Visualization Recipe Cards</span>
+      </button>
+      <button class="tile" type="button" data-full="assets/infographics/info-10.jpg" data-title="EthnoNote Data Synthesis">
+        <span class="thumb"><img src="assets/infographics/thumbs/info-10-thumb.jpg" alt="EthnoNote Data Synthesis" width="1024" height="2070" decoding="async"></span>
+        <span class="t">EthnoNote Data Synthesis</span>
+      </button>
+      <button class="tile" type="button" data-full="assets/infographics/info-11.jpg" data-title="Data Analysis Process">
+        <span class="thumb"><img src="assets/infographics/thumbs/info-11-thumb.jpg" alt="Data Analysis Process" width="1024" height="1403" decoding="async"></span>
+        <span class="t">Data Analysis Process</span>
+      </button>
+      <button class="tile" type="button" data-full="assets/infographics/info-12.jpg" data-title="Team Collaboration Toolkits">
+        <span class="thumb"><img src="assets/infographics/thumbs/info-12-thumb.jpg" alt="Team Collaboration Toolkits" width="1440" height="932" decoding="async"></span>
+        <span class="t">Team Collaboration Toolkits</span>
+      </button>
+      <button class="tile" type="button" data-full="assets/infographics/info-13.jpg" data-title="Indy Near Eastside Problem Statements">
+        <span class="thumb"><img src="assets/infographics/thumbs/info-13-thumb.jpg" alt="Indy Near Eastside Problem Statements" width="1024" height="978" decoding="async"></span>
+        <span class="t">Indy Near Eastside Problem Statements</span>
+      </button>
+      <button class="tile" type="button" data-full="assets/infographics/info-14.jpg" data-title="Design Thinking: Designer and People">
+        <span class="thumb"><img src="assets/infographics/thumbs/info-14-thumb.jpg" alt="Design Thinking: Designer and People" width="1441" height="935" decoding="async"></span>
+        <span class="t">Design Thinking: Designer and People</span>
+      </button>
+      <button class="tile" type="button" data-full="assets/infographics/info-15.jpg" data-title="Evolution of Designer">
+        <span class="thumb"><img src="assets/infographics/thumbs/info-15-thumb.jpg" alt="Evolution of Designer" width="1441" height="928" decoding="async"></span>
+        <span class="t">Evolution of Designer</span>
+      </button>
+      <button class="tile" type="button" data-full="assets/infographics/info-16.jpg" data-title="Human Factors Infographic Design">
+        <span class="thumb"><img src="assets/infographics/thumbs/info-16-thumb.jpg" alt="Human Factors Infographic Design" width="1442" height="898" decoding="async"></span>
+        <span class="t">Human Factors Infographic Design</span>
+      </button>
+      <button class="tile" type="button" data-full="assets/infographics/info-17.jpg" data-title="Individual, Social &amp; Cultural Human Factors">
+        <span class="thumb"><img src="assets/infographics/thumbs/info-17-thumb.jpg" alt="Individual, Social &amp; Cultural Human Factors" width="1441" height="845" decoding="async"></span>
+        <span class="t">Individual, Social &amp; Cultural Human Factors</span>
+      </button>
+      <button class="tile" type="button" data-full="assets/infographics/info-18.jpg" data-title="Human Development and People Centered Design">
+        <span class="thumb"><img src="assets/infographics/thumbs/info-18-thumb.jpg" alt="Human Development and People Centered Design" width="1440" height="780" decoding="async"></span>
+        <span class="t">Human Development and People Centered Design</span>
+      </button>
+      <button class="tile" type="button" data-full="assets/infographics/info-19.jpg" data-title="Design Leadership Components">
+        <span class="thumb"><img src="assets/infographics/thumbs/info-19-thumb.jpg" alt="Design Leadership Components" width="1440" height="911" decoding="async"></span>
+        <span class="t">Design Leadership Components</span>
+      </button>
+      <button class="tile" type="button" data-full="assets/infographics/info-20.jpg" data-title="Seven Action Logics of Leadership">
+        <span class="thumb"><img src="assets/infographics/thumbs/info-20-thumb.jpg" alt="Seven Action Logics of Leadership" width="1439" height="975" decoding="async"></span>
+        <span class="t">Seven Action Logics of Leadership</span>
+      </button>
+      <button class="tile" type="button" data-full="assets/infographics/info-21.jpg" data-title="EthnoQte Research Experience Prototyping">
+        <span class="thumb"><img src="assets/infographics/thumbs/info-21-thumb.jpg" alt="EthnoQte Research Experience Prototyping" width="1027" height="1523" decoding="async"></span>
+        <span class="t">EthnoQte Research Experience Prototyping</span>
+      </button>
+      <button class="tile" type="button" data-full="assets/infographics/info-22.jpg" data-title="EthnoQte Research Method &amp; Prototyping Timeline">
+        <span class="thumb"><img src="assets/infographics/thumbs/info-22-thumb.jpg" alt="EthnoQte Research Method &amp; Prototyping Timeline" width="1027" height="1544" decoding="async"></span>
+        <span class="t">EthnoQte Research Method &amp; Prototyping Timeline</span>
+      </button>
+      <button class="tile" type="button" data-full="assets/infographics/info-23.jpg" data-title="Collaborative Research Data Synthesis">
+        <span class="thumb"><img src="assets/infographics/thumbs/info-23-thumb.jpg" alt="Collaborative Research Data Synthesis" width="1440" height="910" decoding="async"></span>
+        <span class="t">Collaborative Research Data Synthesis</span>
+      </button>
+      <button class="tile" type="button" data-full="assets/infographics/info-24.jpg" data-title="Design Thinking Visualization: Design Leadership Pyramid">
+        <span class="thumb"><img src="assets/infographics/thumbs/info-24-thumb.jpg" alt="Design Thinking Visualization: Design Leadership Pyramid" width="1442" height="1012" decoding="async"></span>
+        <span class="t">Design Thinking Visualization: Design Leadership Pyramid</span>
+      </button>
+      <button class="tile" type="button" data-full="assets/infographics/info-25.jpg" data-title="Framework of Simplex &amp; Design Methods">
+        <span class="thumb"><img src="assets/infographics/thumbs/info-25-thumb.jpg" alt="Framework of Simplex &amp; Design Methods" width="1440" height="870" decoding="async"></span>
+        <span class="t">Framework of Simplex &amp; Design Methods</span>
+      </button>
+    </div>
+  </section>
+
+  <div class="divider" aria-hidden="true"></div>
+
+  <section class="gallery last" aria-labelledby="gd-h">
+    <h1 id="gd-h">Graphic Design</h1>
+    <div class="gallery-grid">
+      <button class="tile" type="button" data-full="assets/infographics/gd-01.png" data-title="Jo's AI Agent Michelangelo">
+        <span class="thumb"><img src="assets/infographics/thumbs/gd-01-thumb.jpg" alt="Jo's AI Agent Michelangelo" width="2752" height="1537" decoding="async"></span>
+        <span class="t">Jo's AI Agent Michelangelo</span>
+      </button>
+      <button class="tile" type="button" data-full="assets/infographics/gd-02.png" data-title="MyClaw vs Second Brain vs Metamate AI Assistants Comparison">
+        <span class="thumb"><img src="assets/infographics/thumbs/gd-02-thumb.jpg" alt="MyClaw vs Second Brain vs Metamate AI Assistants Comparison" width="2754" height="1537" decoding="async"></span>
+        <span class="t">MyClaw vs Second Brain vs Metamate AI Assistants Comparison</span>
+      </button>
+      <button class="tile" type="button" data-full="assets/infographics/gd-03.jpg" data-title="Platfora V3.0 GA T-shirt Design">
+        <span class="thumb"><img src="assets/infographics/thumbs/gd-03-thumb.jpg" alt="Platfora V3.0 GA T-shirt Design" width="1024" height="679" decoding="async"></span>
+        <span class="t">Platfora V3.0 GA T-shirt Design</span>
+      </button>
+      <button class="tile" type="button" data-full="assets/infographics/gd-04.jpg" data-title="Platfora UX Research T-shirt Design">
+        <span class="thumb"><img src="assets/infographics/thumbs/gd-04-thumb.jpg" alt="Platfora UX Research T-shirt Design" width="1024" height="679" decoding="async"></span>
+        <span class="t">Platfora UX Research T-shirt Design</span>
+      </button>
+      <button class="tile" type="button" data-full="assets/infographics/gd-05.jpg" data-title="Ragnar Runners T-shirt Design">
+        <span class="thumb"><img src="assets/infographics/thumbs/gd-05-thumb.jpg" alt="Ragnar Runners T-shirt Design" width="1024" height="679" decoding="async"></span>
+        <span class="t">Ragnar Runners T-shirt Design</span>
+      </button>
+      <button class="tile" type="button" data-full="assets/infographics/gd-06.jpg" data-title="Workday Data Analytics T-shirt Design">
+        <span class="thumb"><img src="assets/infographics/thumbs/gd-06-thumb.jpg" alt="Workday Data Analytics T-shirt Design" width="1024" height="649" decoding="async"></span>
+        <span class="t">Workday Data Analytics T-shirt Design</span>
+      </button>
+      <button class="tile" type="button" data-full="assets/infographics/gd-07.jpg" data-title="Workday Hackathon 2016 T-shirt Design">
+        <span class="thumb"><img src="assets/infographics/thumbs/gd-07-thumb.jpg" alt="Workday Hackathon 2016 T-shirt Design" width="1024" height="649" decoding="async"></span>
+        <span class="t">Workday Hackathon 2016 T-shirt Design</span>
+      </button>
+      <button class="tile" type="button" data-full="assets/infographics/gd-08.jpg" data-title="Platfora Hackathon T-shirt Design">
+        <span class="thumb"><img src="assets/infographics/thumbs/gd-08-thumb.jpg" alt="Platfora Hackathon T-shirt Design" width="1024" height="649" decoding="async"></span>
+        <span class="t">Platfora Hackathon T-shirt Design</span>
+      </button>
+      <button class="tile" type="button" data-full="assets/infographics/gd-09.jpg" data-title="Data Analytics Prism Stickers Design">
+        <span class="thumb"><img src="assets/infographics/thumbs/gd-09-thumb.jpg" alt="Data Analytics Prism Stickers Design" width="1024" height="649" decoding="async"></span>
+        <span class="t">Data Analytics Prism Stickers Design</span>
+      </button>
+      <button class="tile" type="button" data-full="assets/infographics/gd-10.jpg" data-title="Prism Analytics Badges &amp; Patches Design">
+        <span class="thumb"><img src="assets/infographics/thumbs/gd-10-thumb.jpg" alt="Prism Analytics Badges &amp; Patches Design" width="1024" height="649" decoding="async"></span>
+        <span class="t">Prism Analytics Badges &amp; Patches Design</span>
+      </button>
+      <button class="tile" type="button" data-full="assets/infographics/gd-11.jpg" data-title="Taobao UFD Workspace Pixel Art">
+        <span class="thumb"><img src="assets/infographics/thumbs/gd-11-thumb.jpg" alt="Taobao UFD Workspace Pixel Art" width="1024" height="1426" decoding="async"></span>
+        <span class="t">Taobao UFD Workspace Pixel Art</span>
+      </button>
+      <button class="tile" type="button" data-full="assets/infographics/gd-12.jpg" data-title="Dim Sum Icon Illustrations">
+        <span class="thumb"><img src="assets/infographics/thumbs/gd-12-thumb.jpg" alt="Dim Sum Icon Illustrations" width="1024" height="500" decoding="async"></span>
+        <span class="t">Dim Sum Icon Illustrations</span>
+      </button>
+      <button class="tile" type="button" data-full="assets/infographics/gd-13.jpg" data-title="Platfora Department Stickers Design">
+        <span class="thumb"><img src="assets/infographics/thumbs/gd-13-thumb.jpg" alt="Platfora Department Stickers Design" width="1024" height="500" decoding="async"></span>
+        <span class="t">Platfora Department Stickers Design</span>
+      </button>
+      <button class="tile" type="button" data-full="assets/infographics/gd-14.jpg" data-title="Platfora In-app Education Illustrations">
+        <span class="thumb"><img src="assets/infographics/thumbs/gd-14-thumb.jpg" alt="Platfora In-app Education Illustrations" width="1024" height="1881" decoding="async"></span>
+        <span class="t">Platfora In-app Education Illustrations</span>
+      </button>
+    </div>
+  </section>
+
+</main>
+
+<footer>©2027 www.jolamux.com All Rights Reserved</footer>
+
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Full view">
+  <div class="lb-stage">
+    <button class="lb-close" id="lbClose" type="button" aria-label="Close">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+    <img id="lbImg" alt="">
+  </div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.3-2 5-2 5s3.7-.5 5-2c.7-.9.7-2.1-.1-3-.8-.8-2-.9-2.9 0z"/><path d="M12 15l-3-3a22 22 0 0 1 2-4A12.7 12.7 0 0 1 22 2c0 2.7-.8 7.5-6 11a22.4 22.4 0 0 1-4 2z"/><path d="M9 12 4.5 10.5C6 7 8.5 4.5 12 3.5L13.5 8M12 15l1.5 4.5c2-1.5 4.5-4 6-6.5"/></svg>
+</button>
+
+<script src="script.js"></script>
+<script>
+(function(){
+  var lightbox = document.getElementById('lightbox');
+  var lbImg = document.getElementById('lbImg');
+  var lbClose = document.getElementById('lbClose');
+  var lastTile = null;
+
+  function openLightbox(tile){
+    lastTile = tile;
+    lbImg.src = tile.getAttribute('data-full');
+    lbImg.alt = tile.getAttribute('data-title');
+    lightbox.setAttribute('aria-label', tile.getAttribute('data-title') + ' — full view');
+    lightbox.hidden = false;
+    document.body.classList.add('lb-open');
+    lbClose.focus();
+  }
+
+  function closeLightbox(){
+    lightbox.hidden = true;
+    document.body.classList.remove('lb-open');
+    lbImg.removeAttribute('src');
+    if (lastTile) lastTile.focus();
+  }
+
+  var tiles = document.querySelectorAll('.tile');
+  for (var i = 0; i < tiles.length; i++) {
+    tiles[i].addEventListener('click', function(){ openLightbox(this); });
+  }
+  lbClose.addEventListener('click', closeLightbox);
+  lightbox.addEventListener('click', function(e){
+    if (e.target !== lbImg) closeLightbox();
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && !lightbox.hidden) closeLightbox();
+  });
+
+  document.getElementById('toTop').addEventListener('click', function(){
+    window.scrollTo({top: 0, behavior: 'smooth'});
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<meta name="description" content="Jo Lam (Xu Lin) — Augmented Reality case studies: Monopoly Architect AR board game, Deux Ex Machina AR voice UI chatbot, AR 3D data visualization, and the Foodie AR recipe game." />
+<link rel="icon" href="data:," />
+<title>AR — Jo Lam Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;0,800;1,700;1,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+  /* AR page additions (list layout matches the live site's 40% / 50% split) */
+  .project { grid-template-columns: minmax(280px, 4fr) 5fr; column-gap: 10%; }
+  .detail-logo { margin: 0 0 24px; }
+  .detail-logo img { width: 100%; height: auto; }
+  .detail-hero { margin: 18px 0 4px; }
+  .detail-hero img { width: 100%; height: auto; border-radius: 14px; }
+  .video-wrap { position: relative; width: 100%; max-width: 896px; margin: 18px 0 4px; aspect-ratio: 16/9; }
+  .video-wrap iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; border-radius: 14px; }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="index.html" aria-label="JOLAMUX — home"><img src="assets/logo.png" alt="JOLAMUX" width="262" height="61"></a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="index.html">Home</a><span class="sep" aria-hidden="true">|</span>
+      <a href="uxui.html">UX/UI</a><span class="sep" aria-hidden="true">|</span>
+      <a href="ar.html" class="active" aria-current="page">AR</a><span class="sep" aria-hidden="true">|</span>
+      <a href="infographics.html">Infographics</a><span class="sep" aria-hidden="true">|</span>
+      <a href="about.html">About</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- Project list — mirrors the live AR page: no intro heading, straight to project 1 -->
+  <div id="listView">
+
+    <article class="project" id="proj-ar1">
+      <div>
+        <figure class="proj-logo"><img src="assets/ar1-logo.png" alt="AR Architect Board Game Logo — Monopoly Architect-AR wordmark with the Monopoly mascot" width="325" height="135" style="max-width:300px"></figure>
+        <h2>AR Architect Board Game Design &amp; 3D Printing</h2>
+        <p>POC design of applying AR to traditional board game, where players can interact and build their own versions of Frank Lloyd Wright, Antoni Gaudí and Philip Johnson&rsquo;s renowned architectures, in the virtual 3D environment.</p>
+        <a class="btn" href="monopoly-architect-ar.html">Take a look</a>
+      </div>
+      <figure class="proj-art">
+        <img src="assets/ar1-illus.jpg" alt="AR Architect Board Game Illustration — hand-drawn Monopoly Architect-AR game box and board with a 3D-printed architect bust" width="683" height="435">
+      </figure>
+    </article>
+
+    <article class="project" id="proj-ar2">
+      <div>
+        <figure class="proj-logo"><img src="assets/ar2-logo.png" alt="AR Voice UI Chatbot Logo — her Deux Ex Machina, a low-poly virtual assistant character" width="280" height="160" style="max-width:293px"></figure>
+        <h2>AR and Voice UI Chatbot Assistant Design</h2>
+        <p>POC design of exploring new AR and 3D UI interaction patterns in Voice UI and virtual assistant chatbot.</p>
+        <a class="btn" href="deux-ex-machina.html">Take a look</a>
+      </div>
+      <figure class="proj-art">
+        <img src="assets/ar2-illus.jpg" alt="AR Voice UI Chatbot Illustration — hand-drawn virtual assistant character standing on a QR-code mat, surrounded by floating app icons" width="683" height="454">
+      </figure>
+    </article>
+
+    <article class="project" id="proj-ar3">
+      <div>
+        <figure class="proj-logo"><img src="assets/ar3-logo.png" alt="AR 3D Data Visualization Logo — DATA wordmark with a colourful 3D-headset icon" width="220" height="75" style="max-width:281px"></figure>
+        <h2>AR 3D Data Visualization Design</h2>
+        <p>Exploring AR based 3D interaction paradigm on Data Visualizations to enhance interactivity and collaboration.</p>
+        <a class="btn" href="ar-data-visualization.html">Take a look</a>
+      </div>
+      <figure class="proj-art">
+        <img src="assets/ar3-illus.jpg" alt="AR 3D Data Visualization Illustration — hand-drawn 3D bar charts rising from a map beside a globe covered in cylindrical charts" width="683" height="468">
+      </figure>
+    </article>
+
+    <article class="project" id="proj-ar4">
+      <div>
+        <figure class="proj-logo"><img src="assets/ar4-logo.png" alt="Foodie AR Recipe Game Logo — Foodie AR lettering made of a donut, pizza, fish and other foods" width="250" height="65" style="max-width:352px"></figure>
+        <h2>Foodie AR Recipe Game</h2>
+        <p>POC augmented reality dining experience and location based check-in game.</p>
+        <a class="btn" href="foodie-ar-recipe-game.html">Take a look</a>
+      </div>
+      <figure class="proj-art">
+        <img src="assets/ar4-illus.jpg" alt="Foodie AR Recipe Game Illustration — hand-drawn sushi boat, ramen bowl and pizza in a box" width="780" height="553">
+      </figure>
+    </article>
+
+  </div>
+
+  <!-- Detail views — open in place from "Take a look" (in the full site these become their own pages) -->
+
+  <section class="detail" id="detail-ar1" hidden aria-labelledby="ar1-h">
+    <div class="back-row"><button class="back-btn" type="button" data-back>← Back to all AR projects</button></div>
+    <p class="crumb">AR Projects &gt; <b>AR Architect Board Game Design</b></p>
+    <figure class="detail-logo"><img src="assets/ar1-logo.png" alt="AR Architect Board Game Logo — Monopoly Architect-AR wordmark with the Monopoly mascot" width="325" height="135" style="max-width:300px"></figure>
+    <h1 id="ar1-h" tabindex="-1">AR Architect Board Game Design &amp; 3D Printing</h1>
+    <p class="lede">Monopoly Architect AR is a proof-of-concept augmented reality board game design, integrating 3D printing, AR / MR and traditional board game elements together to provide a richer gaming experience for the next generation board game players. Here&rsquo;s the design process documentation.</p>
+    <figure class="detail-hero"><img src="assets/ar1-hero.png" alt="AR Architect Board Game Interface — the Monopoly Architect-AR board with a 3D Fallingwater model, architect bust playing pieces, property cards and the game box" width="678" height="522"></figure>
+
+    <h2>Final Video Demo</h2>
+    <div class="video-wrap"><iframe referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/OZsQFoTMab0" title="Monopoly Architect AR Demo Video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+      <p class="watch-yt"><a href="https://www.youtube.com/watch?v=OZsQFoTMab0" target="_blank" rel="noopener">Watch on YouTube</a></p>
+
+    <h2>Design Problem</h2>
+    <p>How might we enrich traditional board game experience with the latest technologies?</p>
+    <p class="slides-label">Slides</p>
+    <ul class="slides">
+      <li>Design Problem — Traditional vs Next-Gen Board Game Experience</li>
+    </ul>
+
+    <h2>The Greatest Architects</h2>
+    <p>Although I&rsquo;m a product and UX designer, I&rsquo;m a big fan of architecture design. I want to utilize the 3D printing design and technology to pay my tributes to the greatest architects in the world.</p>
+    <p class="slides-label">Slides</p>
+    <ul class="slides">
+      <li>The Greatest Architects — Antoni Gaudí, Zaha Hadid, Le Corbusier, Frank Lloyd Wright, Philip Johnson, I.M. Pei, Frank Gehry, Ludwig Mies van der Rohe</li>
+    </ul>
+
+    <h2>Ideation Sketching</h2>
+    <p>For 3D UI and 3D environment related design, sketching is the most important method to visualize abstract concepts and ideas about a future product. Therefore, I spent tons of time sketching the scenarios I&rsquo;m about to design.</p>
+    <p class="slides-label">Slides</p>
+    <ul class="slides">
+      <li>3D Printing Ideation Sketches — Frank Lloyd Wright &amp; M.C. Escher Inspiration</li>
+      <li>3D Printing Ideation Sketches — AR Environment &amp; Architecture Designs</li>
+      <li>3D Printing Ideation Sketches — Monopoly AR Game Flow &amp; Augmented Reality Concept</li>
+      <li>3D Printing Ideation — Monopoly Architect Tokens &amp; AR Board Game Concept</li>
+      <li>3D Printing Ideation — Monopoly Architecture Houses Design</li>
+      <li>3D Printing Ideation — Famous Architects &amp; Token Design Concepts</li>
+    </ul>
+
+    <h2>3D Modeling: Architectures</h2>
+    <p>Once the design solution was defined, I started to create individual artifacts and elements.</p>
+    <p class="slides-label">Slides</p>
+    <ul class="slides">
+      <li>3D Modeling Architectures in Maya and 3Ds Max</li>
+      <li>Fallingwater Architecture</li>
+      <li>Guggenheim Museum Architecture</li>
+      <li>Glass House Architecture</li>
+    </ul>
+
+    <h2>3D Modeling: Architects</h2>
+    <p>Once the design solution was defined, I started to create individual artifacts and elements.</p>
+    <p class="slides-label">Slides</p>
+    <ul class="slides">
+      <li>3D Modeling Architects Bust in Maya</li>
+      <li>3D Wireframe Modeling — Three Architect Busts</li>
+      <li>3D Wireframe Modeling — Architect Bust with Display Frame</li>
+      <li>3D Wireframe Modeling — Two Architect Busts Detail</li>
+      <li>Architect 1</li>
+      <li>Architect 2</li>
+      <li>Architect 3</li>
+      <li>Architect 4</li>
+    </ul>
+
+    <h2>AR Implementation</h2>
+    <p>I also prepare the AR implementation part, by using an AR platform service, which enabled me to upload the 3D models and match with the 2D QR codes.</p>
+    <p class="slides-label">Slides</p>
+    <ul class="slides">
+      <li>AR Implementation — Augment AR Platform with 3D Model and 2D Tracker</li>
+      <li>AR Demo 1</li>
+      <li>AR Demo 2</li>
+      <li>AR Demo 3</li>
+    </ul>
+
+    <h2>3D Printing Introduction</h2>
+    <p class="slides-label">Slides</p>
+    <ul class="slides">
+      <li>3D Printing Process — 3D Modeling, 3D Printing, Coloring, and Finish</li>
+    </ul>
+
+    <h2>3D Printing Process</h2>
+    <p>Here comes the fun part: 3D printing with the latest state-of-art 3D printers. But actually it was an trial and error repeated processes, until I got the desired outcome.</p>
+    <p class="slides-label">Slides</p>
+    <ul class="slides">
+      <li>MakerBot Replicator 2 3D Printer in Action</li>
+      <li>3D Printed Architectural Models — Building and Column</li>
+      <li>Final 3D Printed Architect Bust Model</li>
+    </ul>
+
+    <h2>Final Outcome</h2>
+    <p>After going through the entire design and development process, here&rsquo;s the final outcome of the Monopoly Architect AR board game, combining 3D printed game pieces with augmented reality technology.</p>
+    <p class="slides-label">Slides</p>
+    <ul class="slides">
+      <li>Monopoly Architect AR Board Game — Golden Architect Busts Surrounding Board</li>
+      <li>Monopoly Architect AR Board Game — Complete Setup with Architect Pieces</li>
+      <li>Monopoly Architect AR Property Cards — Glass House, Guggenheim Museum, Fallingwater</li>
+    </ul>
+    <div class="back-row"><button class="back-btn" type="button" data-back>← Back to all AR projects</button></div>
+  </section>
+
+  <section class="detail" id="detail-ar2" hidden aria-labelledby="ar2-h">
+    <div class="back-row"><button class="back-btn" type="button" data-back>← Back to all AR projects</button></div>
+    <p class="crumb">AR Projects &gt; <b>AR and Voice UI Chatbot Assistant Design</b></p>
+    <figure class="detail-logo"><img src="assets/ar2-logo.png" alt="AR Voice UI Chatbot Logo — her Deux Ex Machina, a low-poly virtual assistant character" width="280" height="160" style="max-width:225px"></figure>
+    <h1 id="ar2-h" tabindex="-1">AR and Voice UI Chatbot Assistant Design</h1>
+    <p class="lede">Deux Ex Machina is a proof-of-concept AR virtual assistant chatbot design, with advanced artificial intelligence, based on the concept of Samantha, a virtual voice UI character from the si-fi motion picture <i>Her</i> directed by Spike Jonze in 2013.</p>
+    <figure class="detail-hero"><img src="assets/ar2-banner.jpg" alt="Deux Ex Machina — the 3D virtual assistant character standing among oversized desk objects, with app icons floating around her" width="2033" height="660" loading="lazy"></figure>
+
+    <h2>Design Problem</h2>
+    <p>How Might We Enrich Virtual Assistant Chatbot User Experience?</p>
+    <p class="slides-label">Slides</p>
+    <ul class="slides">
+      <li>Design Problem</li>
+    </ul>
+
+    <h2>Video Demo</h2>
+    <div class="video-wrap"><iframe referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/zT8ZqBqFf3k" title="AR Voice UI Chatbot Demo" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+      <p class="watch-yt"><a href="https://www.youtube.com/watch?v=zT8ZqBqFf3k" target="_blank" rel="noopener">Watch on YouTube</a></p>
+
+    <h2>Ideation Sketching</h2>
+    <p>In order to explore the 3D UI and environment design opportunities, I always started by sketching as many ideas on paper as possible. This design method and practice really helps me visualize and rapidly prototype abstract concepts.</p>
+    <p class="slides-label">Slides</p>
+    <ul class="slides">
+      <li>Ideation Sketch 1</li>
+      <li>Ideation Sketch 2</li>
+      <li>Ideation Sketch 3</li>
+      <li>Ideation Sketch 4</li>
+      <li>Ideation Sketch 5</li>
+      <li>Ideation Sketch 6</li>
+    </ul>
+
+    <h2>3D Modeling</h2>
+    <p class="slides-label">Slides</p>
+    <ul class="slides">
+      <li>3D Modeling Process</li>
+    </ul>
+
+    <h2>AR Implementation</h2>
+    <p>I used an AR platform service to upload my 3D models, and matched them with corresponding 2D QR codes.</p>
+    <p class="slides-label">Slides</p>
+    <ul class="slides">
+      <li>AR Implementation</li>
+      <li>AR Demo 1</li>
+      <li>AR Demo 2</li>
+      <li>AR Demo 3</li>
+    </ul>
+
+    <h2>Final Design</h2>
+    <p class="slides-label">Slides</p>
+    <ul class="slides">
+      <li>Final Design 1</li>
+      <li>Final Design 2</li>
+      <li>Final Design 3</li>
+      <li>Final Design 4</li>
+      <li>Final Design 5</li>
+      <li>Final Design 6</li>
+      <li>Final Design 7</li>
+      <li>Final Design 8</li>
+    </ul>
+    <div class="back-row"><button class="back-btn" type="button" data-back>← Back to all AR projects</button></div>
+  </section>
+
+  <section class="detail" id="detail-ar3" hidden aria-labelledby="ar3-h">
+    <div class="back-row"><button class="back-btn" type="button" data-back>← Back to all AR projects</button></div>
+    <p class="crumb">AR Projects &gt; <b>AR 3D Data Visualization Design</b></p>
+    <figure class="detail-logo"><img src="assets/ar3-logo.png" alt="AR 3D Data Visualization Logo — DATA wordmark with a colourful 3D-headset icon" width="220" height="75" style="max-width:281px"></figure>
+    <h1 id="ar3-h" tabindex="-1">AR 3D Data Visualization Design</h1>
+    <p class="lede">This is a proof-of-concept project, exploring AR based 3D interaction paradigm on traditional GUI based data visualization platforms, in order to enhance interactivity and collaboration.</p>
+    <figure class="detail-hero"><img src="assets/ar3-banner.jpg" alt="AR 3D data visualization scene — colourful 3D bar charts rising from a map beside a globe studded with cylindrical data markers, on a desk" width="2033" height="599" loading="lazy"></figure>
+
+    <h2>Design Problem</h2>
+    <p>How Might We Design a More Intuitive and Interactive Data Analysis User Experience?</p>
+    <p class="slides-label">Slides</p>
+    <ul class="slides">
+      <li>Design Problem</li>
+    </ul>
+
+    <h2>Video Demo</h2>
+    <div class="video-wrap"><iframe referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/CJB6leJZHJg" title="AR 3D Data Visualization Demo" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+      <p class="watch-yt"><a href="https://www.youtube.com/watch?v=CJB6leJZHJg" target="_blank" rel="noopener">Watch on YouTube</a></p>
+
+    <h2>Ideation Sketching</h2>
+    <p>3D UI and 3D environment design require a lot of delicate thinking between the elements and interactions. I love to use sketching for diverging different ideas.</p>
+    <p class="slides-label">Slides</p>
+    <ul class="slides">
+      <li>Ideation Sketch 1</li>
+      <li>Ideation Sketch 2</li>
+      <li>Ideation Sketch 3</li>
+      <li>Ideation Sketch 6</li>
+      <li>Ideation Sketch 7</li>
+    </ul>
+
+    <h2>3D Modeling of UI and Data Charts</h2>
+    <p>For the POC perspective, I only chose two data visualization types to model: Bar Chart and Geo-Map. Meanwhile, I also created a bunch of 3D UI elements, like icons, and controls.</p>
+    <p class="slides-label">Slides</p>
+    <ul class="slides">
+      <li>3D Modeling 1</li>
+      <li>3D Modeling 2</li>
+    </ul>
+
+    <h2>AR Implementation</h2>
+    <p>I used an AR platform service to upload my 3D models, and matched them with corresponding 2D QR codes.</p>
+    <p class="slides-label">Slides</p>
+    <ul class="slides">
+      <li>AR Implementation</li>
+      <li>AR Demo 1</li>
+      <li>AR Demo 2</li>
+      <li>AR Demo 3</li>
+    </ul>
+
+    <h2>Final Design</h2>
+    <p class="slides-label">Slides</p>
+    <ul class="slides">
+      <li>Final Design 1</li>
+      <li>Final Design 2</li>
+      <li>Final Design 3</li>
+      <li>Final Design 4</li>
+      <li>Final Design 5</li>
+      <li>Final Design 6</li>
+      <li>Final Design 7</li>
+      <li>Final Design 8</li>
+      <li>Final Design 9</li>
+      <li>Final Design 10</li>
+    </ul>
+    <div class="back-row"><button class="back-btn" type="button" data-back>← Back to all AR projects</button></div>
+  </section>
+
+  <section class="detail" id="detail-ar4" hidden aria-labelledby="ar4-h">
+    <div class="back-row"><button class="back-btn" type="button" data-back>← Back to all AR projects</button></div>
+    <p class="crumb">AR Projects &gt; <b>Foodie AR Recipe Game</b></p>
+    <figure class="detail-logo"><img src="assets/ar4-logo.png" alt="Foodie AR Recipe Game Logo — Foodie AR lettering made of a donut, pizza, fish and other foods" width="250" height="65" style="max-width:300px"></figure>
+    <h1 id="ar4-h" tabindex="-1">Foodie AR Recipe Game</h1>
+    <p class="lede">Foodie AR is a proof-of-concept augmented reality dining experience and location based check-in game. It applies gamification to encourage players to visit different restaurants around the world and collect their unique recipes and food models.</p>
+    <figure class="detail-hero"><img src="assets/ar4-hero.jpg" alt="Foodie AR Recipe Game Interface — a tablet running the Augment AR app, showing 3D sushi, ramen and pizza models over a restaurant menu" width="800" height="455" loading="lazy"></figure>
+
+    <h2>Demo Video</h2>
+    <div class="video-wrap"><iframe referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/Ftzjp4C4os4" title="Foodie AR Recipe Game Demo Video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+      <p class="watch-yt"><a href="https://www.youtube.com/watch?v=Ftzjp4C4os4" target="_blank" rel="noopener">Watch on YouTube</a></p>
+
+    <h2>Ideation Sketching</h2>
+    <p>For 3D UI and 3D environment related design, sketching is the most important method to visualize abstract concepts and ideas about a future product. Therefore, I spent a lot of time sketching different product usage scenarios.</p>
+    <p class="slides-label">Slides</p>
+    <ul class="slides">
+      <li>Foodie AR Ideation Sketch 1 — Master Request Ideation</li>
+      <li>Foodie AR Ideation Sketch 2 — Master Request Ideation</li>
+      <li>Foodie AR Ideation Sketch 3 — Interactive Restaurant Menu</li>
+      <li>Foodie AR Ideation Sketch 4 — Interactive Restaurant Menu</li>
+      <li>Foodie AR Ideation Sketch 5 — Interactive Restaurant Menu</li>
+      <li>Foodie AR Ideation Sketch 6 — Interactive Restaurant Menu</li>
+      <li>Foodie AR Ideation Sketch 7 — Interactive Restaurant Menu</li>
+      <li>Foodie AR Ideation Sketch 8 — Interactive Restaurant Menu</li>
+      <li>Foodie AR Ideation Sketch 9 — Interactive Restaurant Menu</li>
+    </ul>
+
+    <h2>3D UI Modeling</h2>
+    <p>As a GUI designer, 3D interface is a brand new domain for me. The design challenge was how to translate GUI elements and interactions in 3D space.</p>
+    <p class="slides-label">Slides</p>
+    <ul class="slides">
+      <li>3D UI Modeling — Translating GUI Elements to 3D Space</li>
+      <li>3D UI Model — Restaurant Scene with Interactive Menu</li>
+      <li>3D UI Model — Food Item with AR Overlay</li>
+      <li>3D UI Model — Cooking Step Instructions</li>
+    </ul>
+
+    <h2>3D Food Modeling</h2>
+    <p>Modeling 3D food was relatively straightforward, comparing to the 3D UI design. How to scale up this manual and time-consuming process is the real question.</p>
+    <p class="slides-label">Slides</p>
+    <ul class="slides">
+      <li>3D Food Modeling — Sushi Boat with Various Food Items</li>
+      <li>3D Food Model — Ramen Bowl</li>
+      <li>3D Food Model — Pizza in Box</li>
+    </ul>
+
+    <h2>AR Implementation</h2>
+    <p>I also prepared the AR implementation part by using an AR platform service, which enabled me to upload the 3D models and match with the 2D trackers.</p>
+    <p class="slides-label">Slides</p>
+    <ul class="slides">
+      <li>AR Implementation — Augment AR Platform with 3D Model and 2D Tracker</li>
+      <li>AR Demo 1 — Foodie AR in Action</li>
+      <li>AR Demo 2 — Interactive Food Experience</li>
+      <li>AR Demo 3 — AR Recipe Visualization</li>
+    </ul>
+
+    <h2>Final Outcome</h2>
+    <p>The Foodie AR prototype successfully demonstrated the potential of augmented reality in enhancing food discovery and culinary education. User testing showed high engagement with the AR recipe features and positive feedback on the gamification elements.</p>
+    <p class="slides-label">Slides</p>
+    <ul class="slides">
+      <li>Foodie AR Final Demo — Multiple 3D Food Items</li>
+      <li>Foodie AR Final Demo — Garlic Pork Ramen with Ratings</li>
+      <li>Foodie AR Final Demo — Restaurant Experience</li>
+      <li>Foodie AR Final Demo — Interactive Food Menu</li>
+      <li>Foodie AR Final Demo — Gamified Achievement System</li>
+      <li>Foodie AR Final Demo — AR Food Visualization</li>
+    </ul>
+    <div class="back-row"><button class="back-btn" type="button" data-back>← Back to all AR projects</button></div>
+  </section>
+
+</main>
+
+<footer>©2027 www.jolamux.com All Rights Reserved</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.3-2 5-2 5s3.7-.5 5-2c.7-.9.7-2.1-.1-3-.8-.8-2-.9-2.9 0z"/><path d="M12 15l-3-3a22 22 0 0 1 2-4A12.7 12.7 0 0 1 22 2c0 2.7-.8 7.5-6 11a22.4 22.4 0 0 1-4 2z"/><path d="M9 12 4.5 10.5C6 7 8.5 4.5 12 3.5L13.5 8M12 15l1.5 4.5c2-1.5 4.5-4 6-6.5"/></svg>
+</button>
+
+<script src="script.js"></script>
+<script>
+(function(){
+  var listView = document.getElementById('listView');
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var lastProject = null;
+
+  function showDetail(id){
+    var detail = document.getElementById('detail-' + id);
+    if (!detail) return;
+    lastProject = document.getElementById('proj-' + id);
+    listView.hidden = true;
+    var open = document.querySelector('.detail:not([hidden])');
+    if (open && open !== detail) open.hidden = true;
+    detail.hidden = false;
+    window.scrollTo({top: 0, behavior: reduced ? 'auto' : 'smooth'});
+    var h = detail.querySelector('h1');
+    if (h) h.focus({preventScroll: true});
+    document.title = h.textContent.trim() + ' — Jo Lam Portfolio';
+  }
+
+  function showList(){
+    var open = document.querySelector('.detail:not([hidden])');
+    if (open) open.hidden = true;
+    listView.hidden = false;
+    document.title = 'AR — Jo Lam Portfolio';
+    if (lastProject) {
+      lastProject.scrollIntoView({behavior: reduced ? 'auto' : 'smooth', block: 'start'});
+      var btn = lastProject.querySelector('[data-detail]');
+      if (btn) btn.focus({preventScroll: true});
+    } else {
+      window.scrollTo({top: 0, behavior: reduced ? 'auto' : 'smooth'});
+    }
+  }
+
+  var i, btns = document.querySelectorAll('[data-detail]');
+  for (i = 0; i < btns.length; i++) {
+    btns[i].addEventListener('click', function(){
+      showDetail(this.getAttribute('data-detail'));
+    });
+  }
+  var backs = document.querySelectorAll('[data-back]');
+  for (i = 0; i < backs.length; i++) {
+    backs[i].addEventListener('click', showList);
+  }
+
+  document.getElementById('toTop').addEventListener('click', function(){
+    window.scrollTo({top: 0, behavior: reduced ? 'auto' : 'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
