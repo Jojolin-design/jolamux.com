@@ -65,7 +65,7 @@ if (document.body.classList.contains("pg-index")) {
   carousel.addEventListener('touchend', function(e){ if (startX === null) return; var dx = e.changedTouches[0].clientX - startX; if (Math.abs(dx) > 40) { go(dx < 0 ? idx+1 : idx-1); restart(); } startX = null; }, {passive:true});
   go(0); restart();
 
-  // "See more" expands the extra hero paragraph in place with a smooth
+  // "Read more" expands the extra hero paragraph in place with a smooth
   // height/opacity transition; clicking again collapses it.
   var seeMoreBtn = document.getElementById('seeMoreBtn');
   var heroMore = document.getElementById('heroMore');
@@ -74,7 +74,7 @@ if (document.body.classList.contains("pg-index")) {
       var open = heroMore.classList.toggle('open');
       seeMoreBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
       heroMore.setAttribute('aria-hidden', open ? 'false' : 'true');
-      seeMoreBtn.textContent = open ? 'See less' : 'See more';
+      seeMoreBtn.textContent = open ? 'Read less' : 'Read more';
     });
   }
 
@@ -269,7 +269,24 @@ if (document.body.classList.contains("pg-uxui")) {
   var accessCopy = document.getElementById('accessCopy');
   var accessSubmit = document.getElementById('accessSubmit');
   var accessGo = document.getElementById('accessGo');
+  var accessEye = document.getElementById('accessEye');
   var pendingHref = null;
+
+  function setAccessCodeVisible(visible) {
+    accessInput.type = visible ? 'text' : 'password';
+    if (accessEye) {
+      accessEye.setAttribute('aria-pressed', visible ? 'true' : 'false');
+      accessEye.setAttribute('aria-label', visible ? 'Hide access code' : 'Show access code');
+      accessEye.querySelector('.eye-off-icon').hidden = visible;
+      accessEye.querySelector('.eye-icon').hidden = !visible;
+    }
+  }
+  if (accessEye) {
+    accessEye.addEventListener('click', function(){
+      setAccessCodeVisible(accessInput.type === 'password');
+      accessInput.focus();
+    });
+  }
   var accessTrigger = null;
 
   function openAccessModal(link) {
@@ -278,6 +295,7 @@ if (document.body.classList.contains("pg-uxui")) {
     accessProject.textContent = link.getAttribute('data-project') || '';
     accessCopy.textContent = 'Enter the access code to view this project.';
     accessInput.value = '';
+    setAccessCodeVisible(false);
     accessInput.disabled = false;
     accessInput.removeAttribute('aria-invalid');
     accessError.hidden = true;
@@ -296,6 +314,7 @@ if (document.body.classList.contains("pg-uxui")) {
     document.body.classList.remove('modal-open');
     pendingHref = null;
     accessInput.value = '';
+    setAccessCodeVisible(false);
     accessInput.disabled = false;
     accessInput.removeAttribute('aria-invalid');
     accessError.hidden = true;

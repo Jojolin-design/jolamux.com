@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Building user control and trust in an automated AI data-management ecosystem — Jo Lam Portfolio</title>
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+body.pg-ai-data-management{--ink:#333333;
+    --navy:#1C335F;
+    --body:#374151;
+    --body-soft:#4b5563;
+    --accent:#015CBA;
+    --dot-off:#DBDBDB;
+    --line:#e5e7eb;}
+body.pg-ai-data-management *{box-sizing:border-box}
+body.pg-ai-data-management{scroll-behavior:smooth}
+body.pg-ai-data-management{margin:0;font-family:"Open Sans","Segoe UI","Helvetica Neue",Arial,sans-serif;font-size:16px;color:var(--body);background:#fff;line-height:1.6;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+body.pg-ai-data-management img{max-width:100%;display:block}
+body.pg-ai-data-management button{font:inherit}
+body.pg-ai-data-management .container{max-width:1280px;margin:0 auto;padding-left:24px;padding-right:24px}
+body.pg-ai-data-management .site-header{width:100%;display:flex;justify-content:space-between;align-items:flex-end;gap:16px;padding:14px max(24px,calc((100% - 1280px)/2 + 24px)) 0;border-bottom:1px solid #e3ecf4;position:sticky;top:0;background:rgba(255,255,255,.75);z-index:20}
+body.pg-ai-data-management .logo{display:flex;align-items:center;padding-bottom:14px;flex:none}
+body.pg-ai-data-management .logo img{height:46px;width:auto}
+body.pg-ai-data-management .main-nav{position:relative;display:flex;align-items:center;gap:8px;padding-bottom:16px}
+body.pg-ai-data-management .main-nav .nav-item{display:flex;align-items:center;gap:8px}
+body.pg-ai-data-management .main-nav a{padding:0;min-height:36px;display:flex;align-items:center;color:var(--navy);font-size:20px;cursor:pointer;white-space:nowrap;text-decoration:none}
+body.pg-ai-data-management .main-nav .sep{color:#999999;font-size:20px}
+body.pg-ai-data-management .nav-indicator{position:absolute;bottom:0;height:3px;background:var(--navy);transition:left .3s ease,width .3s ease;pointer-events:none}
+@media (max-width:640px){body.pg-ai-data-management .site-header{flex-wrap:wrap}
+body.pg-ai-data-management .main-nav a{font-size:17px}
+body.pg-ai-data-management .main-nav .sep{font-size:17px}
+body.pg-ai-data-management .logo img{height:38px}}
+body.pg-ai-data-management .crumb-wrap{padding-top:20px}
+body.pg-ai-data-management .crumb{display:flex;align-items:center;gap:8px;color:var(--ink);font-size:16px;padding:8px 0 16px;flex-wrap:wrap}
+body.pg-ai-data-management .crumb a{color:var(--ink);text-decoration:none;cursor:pointer;transition:color .15s;padding:6px 0}
+body.pg-ai-data-management .crumb a:hover{color:var(--accent);text-decoration:underline}
+body.pg-ai-data-management .hero{padding-top:20px;padding-bottom:50px}
+body.pg-ai-data-management .hero-flex{display:flex;align-items:flex-start;gap:5%}
+body.pg-ai-data-management .hero-left{width:35%}
+body.pg-ai-data-management .hero-right{width:60%}
+body.pg-ai-data-management .hero-logo{margin-bottom:24px}
+body.pg-ai-data-management .hero-logo img{width:100%;height:auto;max-width:329px}
+body.pg-ai-data-management h1{color:var(--ink);font-size:24px;font-weight:400;margin:0;line-height:1.35}
+body.pg-ai-data-management .hero-left p{margin:24px 0;color:var(--body)}
+body.pg-ai-data-management .see-more{text-decoration:none;display:inline-block;padding:6px 0;min-height:36px;background:none;border:none;font:inherit;color:#1d6fb8;cursor:pointer;text-align:left}
+body.pg-ai-data-management .see-more:hover{text-decoration:underline}
+body.pg-ai-data-management .more-text{display:grid;grid-template-rows:0fr;opacity:0;transition:grid-template-rows .5s ease, opacity .5s ease}
+body.pg-ai-data-management .more-text.open{grid-template-rows:1fr;opacity:1}
+body.pg-ai-data-management .more-text-inner{overflow:hidden;min-height:0}
+body.pg-ai-data-management .more-text p{margin:0 0 16px}
+body.pg-ai-data-management .hero-right img{width:100%;height:auto}
+@media (max-width:1023px){body.pg-ai-data-management .hero-flex{flex-direction:column}
+body.pg-ai-data-management .hero-left,body.pg-ai-data-management .hero-right{width:100%}
+body.pg-ai-data-management .hero-right{margin-top:32px}}
+body.pg-ai-data-management .divider{border-top:1px dashed #d1d5db}
+body.pg-ai-data-management section.block{padding-top:50px;padding-bottom:50px}
+body.pg-ai-data-management .sec-head{display:flex;align-items:center;gap:12px;margin-bottom:24px}
+body.pg-ai-data-management .sec-head.mb8{margin-bottom:32px}
+body.pg-ai-data-management .sec-head svg{width:32px;height:32px;color:var(--ink);flex:none}
+body.pg-ai-data-management h2{color:var(--ink);font-size:24px;font-weight:400;margin:0;line-height:1.35}
+body.pg-ai-data-management h3{color:#111827;font-weight:400}
+body.pg-ai-data-management .block p{margin:0 0 16px}
+body.pg-ai-data-management .block p:last-child{margin-bottom:0}
+body.pg-ai-data-management .text-wrap{margin-bottom:32px}
+body.pg-ai-data-management .text-wrap p{margin:0 0 16px}
+body.pg-ai-data-management .text-wrap p:last-child{margin-bottom:0}
+body.pg-ai-data-management .text-wrap ul{margin:0 0 16px;padding-left:22px}
+body.pg-ai-data-management .text-wrap li{margin-bottom:6px}
+body.pg-ai-data-management .carousel{max-width:80%;margin:0 auto}
+@media (max-width:768px){body.pg-ai-data-management .carousel{max-width:100%}}
+body.pg-ai-data-management .carousel.prev-workflow-carousel{max-width:75%}
+@media (max-width:768px){body.pg-ai-data-management .carousel.prev-workflow-carousel{max-width:100%}}
+body.pg-ai-data-management .car-stage{position:relative}
+body.pg-ai-data-management .car-viewport{overflow:hidden}
+body.pg-ai-data-management .car-track{display:flex;transition:transform .45s ease}
+body.pg-ai-data-management .car-slide{min-width:100%;padding:4px}
+body.pg-ai-data-management .car-slide img{width:100%;height:auto}
+body.pg-ai-data-management .carousel[data-click-advance] .car-slide{cursor:pointer}
+body.pg-ai-data-management .car-question{margin:0 0 24px}
+body.pg-ai-data-management .car-btn{position:absolute;top:50%;transform:translateY(-50%);width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background-color .15s,color .15s,opacity .15s;z-index:2}
+body.pg-ai-data-management .car-btn svg{width:16px;height:16px}
+body.pg-ai-data-management .car-btn:hover:not(:disabled){background:#dfe5ec;color:var(--navy)}
+body.pg-ai-data-management .car-btn:disabled{opacity:.35;cursor:default}
+body.pg-ai-data-management .car-btn.prev{left:-48px}
+body.pg-ai-data-management .car-btn.next{right:-48px}
+@media (max-width:900px){body.pg-ai-data-management .car-btn.prev{left:6px}
+body.pg-ai-data-management .car-btn.next{right:6px}
+body.pg-ai-data-management .car-btn{background:rgba(255,255,255,.92)}}
+body.pg-ai-data-management .car-count{text-align:center;font-size:14px;color:var(--body-soft);margin-top:16px}
+body.pg-ai-data-management .car-dots{display:flex;justify-content:center;align-items:center;gap:4px;margin-top:20px;flex-wrap:wrap}
+body.pg-ai-data-management .car-dots button{width:32px;height:32px;min-width:32px;border-radius:50%;border:none;padding:0;cursor:pointer;background:transparent;display:flex;align-items:center;justify-content:center}
+body.pg-ai-data-management .car-dots button::after{content:"";width:18px;height:18px;border-radius:50%;background:var(--dot-off);transition:background-color .2s}
+body.pg-ai-data-management .car-dots button.active::after{background:var(--accent)}
+body.pg-ai-data-management .car-thumbs{display:flex;justify-content:center;align-items:center;gap:16px;margin-top:32px;flex-wrap:wrap}
+body.pg-ai-data-management .car-thumbs button{border:2px solid var(--dot-off);background:#fff;padding:0;cursor:pointer;overflow:hidden;transition:border-color .2s;line-height:0;min-height:36px}
+body.pg-ai-data-management .car-thumbs button.active{border-color:var(--accent)}
+body.pg-ai-data-management .car-thumbs img{width:96px;height:auto;opacity:1;transition:opacity .2s}
+body.pg-ai-data-management .car-thumbs button:hover img{opacity:.8}
+body.pg-ai-data-management .single-img{max-width:80%;margin:0 auto}
+@media (max-width:768px){body.pg-ai-data-management .single-img{max-width:100%}}
+body.pg-ai-data-management .single-img img{width:100%;height:auto}
+body.pg-ai-data-management .video-wrap{width:80%;margin:0 auto}
+@media (max-width:768px){body.pg-ai-data-management .video-wrap{width:100%}}
+body.pg-ai-data-management .video-frame{position:relative;padding-bottom:56.25%;height:0}
+body.pg-ai-data-management .video-frame iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:none}
+body.pg-ai-data-management .video-link{text-align:center;margin-top:12px}
+body.pg-ai-data-management .video-link a{color:var(--accent);text-decoration:none}
+body.pg-ai-data-management .video-link a:hover{text-decoration:underline}
+body.pg-ai-data-management footer.site-footer{background:#fff;border-top:1px solid var(--line);padding:24px 0}
+body.pg-ai-data-management footer.site-footer p{text-align:center;color:#999999;margin:0;font-size:16px}
+body.pg-ai-data-management .to-top{position:fixed;right:20px;bottom:calc(20px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));width:48px;height:48px;border-radius:50%;border:1px solid #d9dfe6;background:#fff;color:var(--navy);cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(31,42,54,.18);transition:background-color .25s ease;z-index:30}
+body.pg-ai-data-management .to-top:hover{background:#dfe5ec}
+body.pg-ai-data-management .to-top svg{width:22px;height:22px;transform:rotate(-45deg)}
+@media (prefers-reduced-motion: reduce){body.pg-ai-data-management{scroll-behavior:auto}
+body.pg-ai-data-management .car-track,body.pg-ai-data-management .nav-indicator,body.pg-ai-data-management .to-top{transition:none}}
+
+</style>
+</head>
+<body class="pg-ai-data-management">
+
+<header class="site-header">
+  <a class="logo" href="index.html" aria-label="JOLAMUX — back to homepage"><img src="assets/logo.png" alt="JOLAMUX" width="262" height="61"></a>
+  <nav class="main-nav" aria-label="Main" id="mainNav">
+    <span class="nav-item"><a href="index.html" data-nav="0">Home</a></span>
+    <span class="nav-item"><span class="sep" aria-hidden="true">|</span><a href="uxui.html" data-nav="1" aria-current="page">UX/UI</a></span>
+    <span class="nav-item"><span class="sep" aria-hidden="true">|</span><a href="ar.html" data-nav="2">AR</a></span>
+    <span class="nav-item"><span class="sep" aria-hidden="true">|</span><a href="infographics.html" data-nav="3">Infographics</a></span>
+    <span class="nav-item"><span class="sep" aria-hidden="true">|</span><a href="about.html" data-nav="4">About</a></span>
+    <span class="nav-indicator" id="navIndicator" aria-hidden="true"></span>
+  </nav>
+</header>
+
+<main>
+  <div class="container crumb-wrap">
+    <nav class="crumb" aria-label="Breadcrumb">
+      <a href="index.html">Home</a>
+      <span aria-hidden="true">/</span>
+      <a href="uxui.html">UX/UI</a>
+      <span aria-hidden="true">/</span>
+      <span aria-current="page">Building user control and trust in an automated AI data-management ecosystem</span>
+    </nav>
+  </div>
+
+  <section class="container hero" aria-labelledby="page-title">
+    <div class="hero-flex">
+      <div class="hero-left">
+        <div class="hero-logo"><img src="assets/ai-data-management/hero-illus.png" alt="Illustration of an advertiser with coffee beside a friendly AI robot holding a checklist tablet, with Purchase, Add to Cart, and Lead event icons, a control toggle, and a trust shield"></div>
+        <h1 id="page-title">Building user control and trust in an automated AI data-management ecosystem</h1>
+        <p>AI Events is an AI-powered Meta Pixel feature that automatically detects, sets up, and manages missing standard conversion events — like Purchase, Add to Cart, and Lead — so advertisers don't have to configure them manually.</p>
+        <div class="more-text" id="heroMore" aria-hidden="true">
+          <div class="more-text-inner">
+            <p>This case study covers my end-to-end design for how advertisers adopt, monitor, and, when needed, take control of AI Events, staying informed and in control at every step.</p>
+          </div>
+        </div>
+        <button class="see-more" id="seeMoreBtn" type="button" aria-expanded="false" aria-controls="heroMore">Read more</button>
+      </div>
+      <div class="hero-right">
+        <img src="assets/ai-data-management/hero.png" alt="Building user control and trust in an automated AI data-management ecosystem Interface">
+      </div>
+    </div>
+  </section>
+
+  <div class="container"><div class="divider"></div></div>
+
+  <section class="container block" aria-labelledby="previous-workflow-h">
+    <div class="sec-head">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="6" x2="20" y2="6"/><circle cx="9" cy="6" r="2"/><line x1="4" y1="12" x2="20" y2="12"/><circle cx="15" cy="12" r="2"/><line x1="4" y1="18" x2="20" y2="18"/><circle cx="7" cy="18" r="2"/></svg>
+      <h2 id="previous-workflow-h">The previous workflow of setting events manually</h2>
+    </div>
+    <div class="carousel prev-workflow-carousel" data-carousel="dots" data-click-advance role="region" aria-roledescription="carousel" aria-label="Previous workflow of setting events manually slides">
+      <div class="car-stage">
+      <div class="car-viewport">
+        <div class="car-track">
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="1 of 6"><img src="assets/ai-data-management/est-1.png" alt="Previous workflow 1: Set up a new pixel, add events using the event setup tool" style="aspect-ratio:23/15;object-fit:contain;background:#fff" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="2 of 6"><img src="assets/ai-data-management/est-2.png" alt="Previous workflow 2: Set up events dialog, enter the website URL" style="aspect-ratio:23/15;object-fit:contain;background:#fff" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="3 of 6"><img src="assets/ai-data-management/est-3.png" alt="Previous workflow 3: Meta Event Setup Tool on the website, track a new button or a URL" style="aspect-ratio:23/15;object-fit:contain;background:#fff" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="4 of 6"><img src="assets/ai-data-management/est-4.png" alt="Previous workflow 4: Click on a highlighted button to set up the event" style="aspect-ratio:23/15;object-fit:contain;background:#fff" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="5 of 6"><img src="assets/ai-data-management/est-5.png" alt="Previous workflow 5: Set up the Add to Cart event with value and currency" style="aspect-ratio:23/15;object-fit:contain;background:#fff" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="6 of 6"><img src="assets/ai-data-management/est-6.png" alt="Previous workflow 6: Track an event using a URL" style="aspect-ratio:23/15;object-fit:contain;background:#fff" loading="lazy"></div>
+        </div>
+      </div>
+      <button class="car-btn prev" type="button" aria-label="Previous slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+      <button class="car-btn next" type="button" aria-label="Next slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+      </div>
+      <div class="car-dots"></div>
+    </div>
+  </section>
+
+  <div class="container"><div class="divider"></div></div>
+
+  <section class="container block" aria-labelledby="personas-h">
+    <div class="sec-head">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+      <h2 id="personas-h">Advertiser Problem</h2>
+    </div>
+    <div class="text-wrap">
+      <ul>
+        <li><strong>Setup never finished:</strong><br>Many advertisers install Meta Pixel but never complete event setup — it demands technical expertise, manual configuration, and ongoing maintenance.</li>
+        <li><strong>Signals go missing:</strong><br>Valuable conversion signals go uncaptured, limiting ad measurement and optimization.</li>
+        <li><strong>Ads perform worse:</strong><br>Without those events and signals shared with Meta, ads are delivered to less accurate, less desirable audiences — and advertisers waste money.</li>
+        <li><strong>AI Events fixes it:</strong><br>Meta AI automatically detects, adds, and manages the missing events on the advertiser's behalf.</li>
+      </ul>
+    </div>
+    <div class="single-img"><img src="assets/ai-data-management/advertiser-problem-infographic.webp" alt="Advertiser Problem infographic: Pixel setup never finished, signals go missing, ads perform worse, and AI Events fixes it" loading="lazy"></div>
+  </section>
+
+  <div class="container"><div class="divider"></div></div>
+
+  <section class="container block" aria-labelledby="technical-solution-h">
+    <div class="sec-head">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="10" y="10" width="4" height="4"/><line x1="9" y1="2" x2="9" y2="6"/><line x1="15" y1="2" x2="15" y2="6"/><line x1="9" y1="18" x2="9" y2="22"/><line x1="15" y1="18" x2="15" y2="22"/><line x1="2" y1="9" x2="6" y2="9"/><line x1="2" y1="15" x2="6" y2="15"/><line x1="18" y1="9" x2="22" y2="9"/><line x1="18" y1="15" x2="22" y2="15"/></svg>
+      <h2 id="technical-solution-h">Technical Solution</h2>
+    </div>
+    <div class="text-wrap"><p>With AI Events, once an advertiser sets up Meta Pixel, Meta AI automatically detects, adds, and manages events on their behalf. No more manual setup or upkeep.</p></div>
+    <div class="single-img"><img src="assets/ai-data-management/design-challenge-monitor-take-control.webp" alt="Technical Solution infographic: AI manages events, monitor anytime, review and edit, and take control whenever you want" loading="lazy"></div>
+  </section>
+
+  <div class="container"><div class="divider"></div></div>
+
+  <section class="container block" aria-labelledby="design-principles-h">
+    <div class="sec-head">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+      <h2 id="design-principles-h">Design Principles</h2>
+    </div>
+    <div class="text-wrap"><ul><li>How do we give advertisers full transparency, trust, and control over AI-managed events?</li><li>How do we design an experience that lets advertisers monitor AI Events and take control whenever they want?</li></ul></div>
+    <div class="single-img"><img src="assets/ai-data-management/design-challenge-transparency-trust-control.webp" alt="Design Principles infographic: See everything, understand why, build trust, and stay in control of AI-managed events" loading="lazy"></div>
+  </section>
+
+  <div class="container"><div class="divider"></div></div>
+
+  <section class="container block" aria-labelledby="process-h">
+    <div class="sec-head">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="8" height="8" x="3" y="3" rx="2"/><path d="M7 11v4a2 2 0 0 0 2 2h4"/><rect width="8" height="8" x="13" y="13" rx="2"/></svg>
+      <h2 id="process-h">AI-Native Design Process</h2>
+    </div>
+    <div class="carousel" style="max-width:100%" data-carousel="dots" data-click-advance role="region" aria-roledescription="carousel" aria-label="AI-native design process slides">
+      <div class="car-stage">
+      <div class="car-viewport">
+        <div class="car-track">
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="1 of 2"><img src="assets/agent2agent/process-1.png" alt="AI-Native Design Process 1" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="2 of 2"><img src="assets/agent2agent/process-2.png" alt="AI-Native Design Process 2" loading="lazy"></div>
+        </div>
+      </div>
+      <button class="car-btn prev" type="button" aria-label="Previous slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+      <button class="car-btn next" type="button" aria-label="Next slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+      </div>
+      <div class="car-dots"></div>
+    </div>
+  </section>
+
+  <div class="container"><div class="divider"></div></div>
+
+  <section class="container block" aria-labelledby="ideation-h">
+    <div class="sec-head">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622L7 20.657a2 2 0 0 0 .83-.5z"/><path d="m15 5 4 4"/></svg>
+      <h2 id="ideation-h">AI-Assisted Rapid Prototyping for Ideation</h2>
+    </div>
+    <div class="text-wrap">
+      <p>I leveraged AI tools to generate initial ideas quickly, producing low-fidelity mockups to explore different design directions and validate concepts before refining them into high-fidelity prototypes.</p>
+    </div>
+    <div class="carousel" data-carousel="dots" data-click-advance role="region" aria-roledescription="carousel" aria-label="AI-assisted rapid prototyping for ideation slides">
+      <div class="car-stage">
+      <div class="car-viewport">
+        <div class="car-track">
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="1 of 6"><img src="assets/ai-data-management/ai-events-prototype-1.png" alt="AI Events prototype 1: Automatically add missing Meta pixel events, Get started" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="2 of 6"><img src="assets/ai-data-management/ai-events-prototype-2.png" alt="AI Events prototype 2: Edit Pixel Events, missing events list" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="3 of 6"><img src="assets/ai-data-management/ai-events-prototype-3.png" alt="AI Events prototype 3: Edit Pixel Events, existing events list" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="4 of 6"><img src="assets/ai-data-management/ai-events-prototype-4.png" alt="AI Events prototype 4: Add missing events automatically" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="5 of 6"><img src="assets/ai-data-management/ai-events-prototype-5.png" alt="AI Events prototype 5: Events successfully added" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="6 of 6"><img src="assets/ai-data-management/ai-events-prototype-6.png" alt="AI Events prototype 6: Confirm removing events from Events Manager" loading="lazy"></div>
+        </div>
+      </div>
+      <button class="car-btn prev" type="button" aria-label="Previous slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+      <button class="car-btn next" type="button" aria-label="Next slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+      </div>
+      <div class="car-dots"></div>
+    </div>
+  </section>
+
+  <div class="container"><div class="divider"></div></div>
+
+  <section class="container block" aria-labelledby="video-h">
+    <div class="sec-head">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 10 6-3v10l-6-3"/><rect width="14" height="12" x="2" y="6" rx="2"/></svg>
+      <h2 id="video-h">Final Video Demo</h2>
+    </div>
+    <div class="text-wrap">
+      <p>Watch the demo to see the AI-native experience in action.</p>
+    </div>
+    <div class="video-wrap">
+      <div class="video-frame"><iframe src="https://www.youtube.com/embed/6A40UzacKXA" title="AI events Design" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+      <p class="video-link"><a href="https://www.youtube.com/watch?v=6A40UzacKXA" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+    </div>
+  </section>
+
+  <div class="container"><div class="divider"></div></div>
+
+  <section class="container block" aria-labelledby="final-h">
+    <div class="sec-head">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+      <h2 id="final-h">Final Design</h2>
+    </div>
+    <div class="text-wrap">
+      <p>The final design showcases automated data management through the Signals Helper, Event Setup Tool, and Management Modal — providing intuitive interfaces that streamline the entire data lifecycle from discovery to governance.</p>
+    </div>
+    <div class="carousel" data-carousel="dots thumbs" role="region" aria-roledescription="carousel" aria-label="Final design slides">
+      <div class="car-stage">
+      <div class="car-viewport">
+        <div class="car-track">
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="1 of 15"><img src="assets/ai-data-management/hero.png" alt="Final Design 1"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="2 of 15"><img src="assets/ai-data-management/final-02.png" alt="Final Design 2" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="3 of 15"><img src="assets/ai-data-management/final-03.png" alt="Final Design 3" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="4 of 15"><img src="assets/ai-data-management/final-04.png" alt="Final Design 4" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="5 of 15"><img src="assets/ai-data-management/final-05.png" alt="Final Design 5" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="6 of 15"><img src="assets/ai-data-management/final-06.png" alt="Final Design 6" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="7 of 15"><img src="assets/ai-data-management/final-07.png" alt="Final Design 7" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="8 of 15"><img src="assets/ai-data-management/final-08.png" alt="Final Design 8" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="9 of 15"><img src="assets/ai-data-management/final-09.png" alt="Final Design 9" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="10 of 15"><img src="assets/ai-data-management/final-10.png" alt="Final Design 10" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="11 of 15"><img src="assets/ai-data-management/final-11.png" alt="Final Design 11" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="12 of 15"><img src="assets/ai-data-management/final-12.png" alt="Final Design 12" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="13 of 15"><img src="assets/ai-data-management/final-13.png" alt="Final Design 13" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="14 of 15"><img src="assets/ai-data-management/final-14.png" alt="Final Design 14" loading="lazy"></div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="15 of 15"><img src="assets/ai-data-management/final-15.png" alt="Final Design 15" loading="lazy"></div>
+        </div>
+      </div>
+      <button class="car-btn prev" type="button" aria-label="Previous slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+      <button class="car-btn next" type="button" aria-label="Next slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+      </div>
+      <div class="car-count" aria-live="polite">1 / 15</div>
+      <div class="car-dots"></div>
+      <div class="car-thumbs"></div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container"><p>&copy;2027 www.jolamux.com All Rights Reserved</p></div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.3-2 5-2 5s3.7-.5 5-2c.7-.9.7-2.1-.1-3-.8-.8-2-.9-2.9 0z"/><path d="M12 15l-3-3a22 22 0 0 1 2-4A12.7 12.7 0 0 1 22 2c0 2.7-.8 7.5-6 11a22.4 22.4 0 0 1-4 2z"/><path d="M9 12 4.5 10.5C6 7 8.5 4.5 12 3.5L13.5 8M12 15l1.5 4.5c2-1.5 4.5-4 6-6.5"/></svg>
+</button>
+<script>
+if (document.body.classList.contains("pg-ai-data-management")) {
+(function(){
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* Nav: sliding underline follows hover, returns to the active item (UX/UI).
+     The logo always leads back to the homepage; the UX/UI nav item and
+     breadcrumb lead back to the UX/UI project catalog page. */
+  var nav = document.getElementById('mainNav');
+  var indicator = document.getElementById('navIndicator');
+  var btns = nav.querySelectorAll('[data-nav]');
+  var ACTIVE = 1;
+  function moveTo(btn){
+    if(!btn) return;
+    indicator.style.left = btn.offsetLeft + 'px';
+    indicator.style.width = btn.offsetWidth + 'px';
+  }
+  function toActive(){ moveTo(btns[ACTIVE]); }
+  for (var i = 0; i < btns.length; i++){
+    (function(btn){
+      btn.addEventListener('mouseenter', function(){ moveTo(btn); });
+      btn.addEventListener('focus', function(){ moveTo(btn); });
+    })(btns[i]);
+  }
+  nav.addEventListener('mouseleave', toActive);
+  window.addEventListener('resize', toActive);
+  window.addEventListener('load', toActive);
+  toActive();
+
+  /* Carousels: prev/next arrows (disabled at the ends, like the live
+     Embla carousels), dot and/or thumbnail navigation, a slide counter
+     where present, arrow keys, and swipe. */
+  function initCarousel(root){
+    var track = root.querySelector('.car-track');
+    var slides = root.querySelectorAll('.car-slide');
+    var prev = root.querySelector('.car-btn.prev');
+    var next = root.querySelector('.car-btn.next');
+    var modes = (root.getAttribute('data-carousel') || '').split(/\s+/);
+    var countEl = root.querySelector('.car-count');
+    var idx = 0, navGroups = [];
+    modes.forEach(function(mode){
+      var navBox = root.querySelector(mode === 'thumbs' ? '.car-thumbs' : '.car-dots');
+      if (!navBox) return;
+      var group = [];
+      for (var j = 0; j < slides.length; j++){
+        (function(n){
+          var b = document.createElement('button');
+          b.type = 'button';
+          b.setAttribute('aria-label', 'Go to slide ' + (n + 1));
+          if (mode === 'thumbs'){
+            var img = slides[n].querySelector('img').cloneNode();
+            img.alt = 'Thumbnail ' + (n + 1);
+            img.loading = 'lazy';
+            b.appendChild(img);
+          }
+          b.addEventListener('click', function(){ go(n); });
+          navBox.appendChild(b);
+          group.push(b);
+        })(j);
+      }
+      navGroups.push(group);
+    });
+    function render(){
+      track.style.transform = 'translateX(' + (-idx * 100) + '%)';
+      prev.disabled = idx === 0;
+      next.disabled = idx === slides.length - 1;
+      if (countEl) countEl.textContent = (idx + 1) + ' / ' + slides.length;
+      navGroups.forEach(function(group){
+        for (var k = 0; k < group.length; k++){
+          if (k === idx) group[k].classList.add('active'); else group[k].classList.remove('active');
+        }
+      });
+    }
+    function go(n){ idx = Math.max(0, Math.min(slides.length - 1, n)); render(); }
+    prev.addEventListener('click', function(){ go(idx - 1); });
+    next.addEventListener('click', function(){ go(idx + 1); });
+    if (root.hasAttribute('data-click-advance')){
+      for (var s = 0; s < slides.length; s++){
+        slides[s].addEventListener('click', function(){
+          go(idx === slides.length - 1 ? 0 : idx + 1);
+        });
+      }
+    }
+    root.addEventListener('keydown', function(e){
+      if (e.key === 'ArrowLeft'){ e.preventDefault(); go(idx - 1); }
+      if (e.key === 'ArrowRight'){ e.preventDefault(); go(idx + 1); }
+    });
+    var startX = null;
+    root.addEventListener('touchstart', function(e){ startX = e.touches[0].clientX; }, {passive:true});
+    root.addEventListener('touchend', function(e){
+      if (startX === null) return;
+      var dx = e.changedTouches[0].clientX - startX;
+      if (Math.abs(dx) > 40) go(idx + (dx < 0 ? 1 : -1));
+      startX = null;
+    }, {passive:true});
+    render();
+  }
+  var cars = document.querySelectorAll('[data-carousel]');
+  for (var c = 0; c < cars.length; c++) initCarousel(cars[c]);
+
+  document.getElementById('toTop').addEventListener('click', function(){
+    window.scrollTo({top: 0, behavior: reduced ? 'auto' : 'smooth'});
+  });
+})();
+}
+
+</script>
+<script>
+(function(){
+  var seeMoreBtn = document.getElementById('seeMoreBtn');
+  var heroMore = document.getElementById('heroMore');
+  if (seeMoreBtn && heroMore) {
+    seeMoreBtn.addEventListener('click', function(){
+      var open = heroMore.classList.toggle('open');
+      seeMoreBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      heroMore.setAttribute('aria-hidden', open ? 'false' : 'true');
+      seeMoreBtn.textContent = open ? 'Read less' : 'Read more';
+    });
+  }
+})();
+</script>
+</body>
+</html>

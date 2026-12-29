@@ -4,7 +4,6 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>UX/UI — Jo Lam Portfolio</title>
-<meta name="description" content="Jo Lam (Xu Lin) — UX/UI case studies: AI-assisted data analytics, data pipeline, data lineage, and ETL design at Meta and beyond.">
 <link rel="icon" href="assets/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -33,6 +32,18 @@
   <div id="listView">
 
     
+
+    <article class="project" id="proj-new1">
+      <div>
+        <figure class="proj-logo"><img src="assets/ai-data-management/hero-illus.png" width="1331" height="1060" style="max-width:311px" alt="Illustration of an advertiser with coffee beside a friendly AI robot holding a checklist tablet, with Purchase, Add to Cart, and Lead event icons, a control toggle, and a trust shield"></figure>
+        <h2>Building user control and trust in an automated AI data-management ecosystem</h2>
+        <p>This case study covers my end-to-end design for how advertisers adopt, monitor, and — when needed — take control of AI Events, staying informed and in control at every step.</p>
+        <a class="btn" href="ai-data-management.html" data-access-gate data-project="Building user control and trust in an automated AI data-management ecosystem" aria-haspopup="dialog"><svg class="lock-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>Take a look</a>
+      </div>
+      <figure class="proj-art sketch-frame">
+        <img src="assets/a2a-illus.png" alt="Building user control and trust in an automated AI data-management ecosystem Illustration">
+      </figure>
+    </article>
 
     <article class="project" id="proj-agent2agent">
       <div>
@@ -164,7 +175,10 @@
          so the code never appears in any URL. -->
     <form id="accessForm" novalidate>
       <label for="accessCode">Access code</label>
-      <input class="access-input" id="accessCode" type="password" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" aria-describedby="accessError">
+      <div class="access-field">
+        <input class="access-input" id="accessCode" type="password" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" aria-describedby="accessError">
+        <button class="access-eye" id="accessEye" type="button" aria-label="Show access code" aria-pressed="false"><svg class="eye-off-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9.88 9.88a3 3 0 1 0 4.24 4.24"/><path d="M10.73 5.08A10.43 10.43 0 0 1 12 5c7 0 10 7 10 7a13.16 13.16 0 0 1-1.67 2.68"/><path d="M6.61 6.61A13.526 13.526 0 0 0 2 12s3 7 10 7a9.74 9.74 0 0 0 5.39-1.61"/><line x1="2" x2="22" y1="2" y2="22"/></svg><svg class="eye-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" hidden><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></button>
+      </div>
       <p class="access-error" id="accessError" role="alert" hidden>That access code isn&rsquo;t correct. Please try again.</p>
       <div class="access-actions">
         <button class="btn access-cancel" type="button" data-access-close>Cancel</button>
