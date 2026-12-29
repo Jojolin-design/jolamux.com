@@ -336,7 +336,7 @@ body.pg-infographics a{color:var(--blue)}
 body.pg-infographics button,body.pg-infographics [role="button"],body.pg-infographics input,body.pg-infographics textarea,body.pg-infographics select,body.pg-infographics summary{min-height:2.25rem}
 body.pg-infographics :focus-visible{outline:3px solid var(--blue);outline-offset:2px;border-radius:4px}
 body.pg-infographics .site-header{position:sticky;top:0;left:0;right:0;z-index:50;width:100%;max-width:none;margin:0;background:rgba(255,255,255,0.75);border-bottom:1px solid var(--line);box-shadow:0 1px 6px rgba(27,54,93,.06)}
-body.pg-infographics .header-inner{width:100%;max-width:none;margin:0;padding:0 24px;display:flex;align-items:stretch;justify-content:space-between;gap:16px;flex-wrap:wrap}
+body.pg-infographics .header-inner{width:100%;margin:0 auto;padding:0 24px;display:flex;align-items:stretch;justify-content:space-between;gap:16px;flex-wrap:wrap}
 body.pg-infographics .logo{display:inline-flex;align-items:center;align-self:center;text-decoration:none;line-height:1;padding:10px 0;flex:none}
 body.pg-infographics .logo img{height:46px;width:auto;display:block}
 body.pg-infographics .main-nav{display:flex;align-items:stretch;flex-wrap:wrap;gap:2px;position:relative}
@@ -346,11 +346,11 @@ body.pg-infographics .main-nav a.active{font-weight:600}
 body.pg-infographics .nav-indicator{position:absolute;height:3px;background:var(--navy);border-radius:2px 2px 0 0;transition:left .3s ease,width .3s ease,top .3s ease;pointer-events:none}
 body.pg-infographics .main-nav .sep{color:var(--dotted);user-select:none}
 body.pg-infographics .wrap{width:100%;margin:0 auto;padding:0 24px}
-@media (min-width:640px){body.pg-infographics .wrap{max-width:640px}}
-@media (min-width:768px){body.pg-infographics .wrap{max-width:768px}}
-@media (min-width:1024px){body.pg-infographics .wrap{max-width:1024px}}
-@media (min-width:1280px){body.pg-infographics .wrap{max-width:1280px}}
-@media (min-width:1536px){body.pg-infographics .wrap{max-width:1536px}}
+@media (min-width:640px){body.pg-infographics .wrap,body.pg-infographics .header-inner{max-width:640px}}
+@media (min-width:768px){body.pg-infographics .wrap,body.pg-infographics .header-inner{max-width:768px}}
+@media (min-width:1024px){body.pg-infographics .wrap,body.pg-infographics .header-inner{max-width:1024px}}
+@media (min-width:1280px){body.pg-infographics .wrap,body.pg-infographics .header-inner{max-width:1280px}}
+@media (min-width:1536px){body.pg-infographics .wrap,body.pg-infographics .header-inner{max-width:1536px}}
 body.pg-infographics .gallery{padding:50px 0}
 body.pg-infographics .gallery h1{font-size:32px;font-weight:400;color:#111827;text-align:center;margin:0 0 48px}
 body.pg-infographics .gallery-grid{display:grid;grid-template-columns:1fr;gap:32px}
